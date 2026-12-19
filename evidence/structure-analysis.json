@@ -1,0 +1,201 @@
+{
+  "per_file": [
+    {
+      "file": "Emotional Viola Manual.pdf",
+      "cipher_bytes": 4771456,
+      "plain_bytes": 4771184,
+      "extra_bytes": 272,
+      "pkcs7_padding_expected": 16,
+      "body_multiple_of_16": true,
+      "cipher_head_hex": "e373cd5b2838f32b75bc1206c3717c828fa19da872a9985b5bba109bad9dd083",
+      "plain_head_hex": "255044462d312e360d25e2e3cfd30d0a3437342030206f626a0d3c3c2f46696c",
+      "cipher_last_block_before_trailer_hex": "8e423d2e7cefe62571d2b11cdc090b78",
+      "trailer_hexdump": [
+        "0048cd80  7d 37 5d fd 0a 66 bd 48 7c 42 a7 aa cd f8 be 17   }7]..f.H|B......",
+        "0048cd90  60 8f 00 d0 94 22 8e c4 bd ba 5b 9a 6b 22 64 d2   `....\"....[.k\"d.",
+        "0048cda0  64 b0 74 f1 25 ae df 2c 50 b2 27 b6 11 d7 5c 7f   d.t.%..,P.'...\\.",
+        "0048cdb0  25 ac 74 96 57 d8 d9 a6 c3 85 2e 74 4f 20 a5 bd   %.t.W......tO ..",
+        "0048cdc0  83 9c ac b9 10 83 b7 83 44 8f 51 4c 9e 0c b6 2a   ........D.QL...*",
+        "0048cdd0  e0 97 e7 2d db 97 be 19 e4 cf 6e e4 52 d2 d0 35   ...-......n.R..5",
+        "0048cde0  a3 13 64 9c 44 a3 ca 66 03 ea 5f 23 94 ac 9d 99   ..d.D..f.._#....",
+        "0048cdf0  d4 02 da 40 77 44 5c 13 6f ee 05 20 f6 2a fc 19   ...@wD\\.o.. .*..",
+        "0048ce00  47 22 24 6b cc 6a 53 25 8e 9b 45 8d 8b 05 7f 3a   G\"$k.jS%..E....:",
+        "0048ce10  c0 ec 28 dd fc 93 94 58 a9 aa 16 7c 4a c0 c1 4d   ..(....X...|J..M",
+        "0048ce20  b3 da d5 35 15 d2 9a da 45 2c 9b 1f d1 69 24 76   ...5....E,...i$v",
+        "0048ce30  94 78 b0 54 ae 5a 37 04 74 64 44 3c f8 3a bc d1   .x.T.Z7.tdD<.:..",
+        "0048ce40  b1 b9 b6 97 74 cd ae 1a a2 28 37 81 f5 6d 91 1c   ....t....(7..m..",
+        "0048ce50  e9 1b 35 61 85 d7 92 a0 dd 73 bd b1 81 e2 cb 79   ..5a.....s.....y",
+        "0048ce60  1f 59 c4 46 bf ca cc fb 2c 83 63 b8 e8 e6 7e 0f   .Y.F....,.c...~.",
+        "0048ce70  7a 41 4a 4c a7 be 6a 37 50 15 1e b7 47 36 23 98   zAJL..j7P...G6#."
+      ],
+      "trailer_entropy_bits_per_byte": 7.1878,
+      "trailer_entropy_per_32_bytes": [
+        4.875,
+        4.789,
+        4.726,
+        4.812,
+        4.938,
+        4.875,
+        4.875,
+        5.0
+      ],
+      "trailer_zero_bytes": 1,
+      "body_entropy_bits_per_byte": 7.9998,
+      "aligned_block_collisions_plain_vs_cipher": 0,
+      "stream_lag_repeats": [],
+      "stream_equal_fraction_lag_16": 0.00388,
+      "stream_entropy_bits_per_byte": 7.9998
+    },
+    {
+      "file": "Emotional Cello V.1.5 Manual.pdf",
+      "cipher_bytes": 6149120,
+      "plain_bytes": 6148858,
+      "extra_bytes": 262,
+      "pkcs7_padding_expected": 6,
+      "body_multiple_of_16": true,
+      "cipher_head_hex": "84b83ebb3bf21e3df870b991da82af5854153ae295f72337954fa0a3911adb59",
+      "plain_head_hex": "255044462d312e360d25e2e3cfd30d0a3938332030206f626a0d3c3c2f46696c",
+      "cipher_last_block_before_trailer_hex": "2b15bbccfae362df4a6a14588fd5f25c",
+      "trailer_hexdump": [
+        "005dd300  6b a3 46 09 e5 f9 f4 dd 0c 2e bb 5e c2 c4 54 ff   k.F........^..T.",
+        "005dd310  09 67 80 8b 81 ea f9 9d 18 02 c4 9f 02 c0 8c 8b   .g..............",
+        "005dd320  52 72 31 94 2a 25 2e ca ab a5 ab 7a 70 49 73 3e   Rr1.*%.....zpIs>",
+        "005dd330  80 66 03 6b f0 e5 6e 72 72 26 94 d1 0d 2a ad 50   .f.k..nrr&...*.P",
+        "005dd340  53 d8 67 7c ef 32 d4 0e 04 68 b3 26 b9 8d ec 4e   S.g|.2...h.&...N",
+        "005dd350  cd 71 ae 9e 43 87 41 88 a6 37 aa 4b a5 39 a2 58   .q..C.A..7.K.9.X",
+        "005dd360  1e 22 05 ea f2 b8 5c 88 f0 2f 84 26 0c 41 81 5d   .\"....\\../.&.A.]",
+        "005dd370  f2 06 f3 78 3e 14 7f 8d 8a 2b 44 73 79 c4 4c 7f   ...x>....+Dsy.L.",
+        "005dd380  98 a0 77 fd 4b 49 bd 5f c0 03 8f ce c1 88 b9 d3   ..w.KI._........",
+        "005dd390  06 4d 6d 5f b5 ef 52 9a 07 33 e2 3f 67 48 60 1e   .Mm_..R..3.?gH`.",
+        "005dd3a0  31 f6 92 26 a8 b4 cf fa 77 c9 1e d9 75 e4 3b 18   1..&....w...u.;.",
+        "005dd3b0  11 3a 18 f6 91 3b 17 72 9b 44 9f fb 5c 15 aa 1c   .:...;.r.D..\\...",
+        "005dd3c0  76 ae 81 3e 9d c2 38 d6 4d d9 11 49 c9 98 55 e1   v..>..8.M..I..U.",
+        "005dd3d0  80 84 49 a0 18 8d be 6c 29 7a ed 25 e0 af 88 4a   ..I....l)z.%...J",
+        "005dd3e0  53 a4 a6 bc e1 8f cb 58 86 97 54 cd 97 2f f1 af   S......X..T../..",
+        "005dd3f0  d9 e0 c7 d4 fa 60 6b 0e 5b f0 73 89 20 1d 36 1f   .....`k.[.s. .6."
+      ],
+      "trailer_entropy_bits_per_byte": 7.1941,
+      "trailer_entropy_per_32_bytes": [
+        4.688,
+        4.664,
+        5.0,
+        4.875,
+        4.938,
+        4.812,
+        4.938,
+        4.938
+      ],
+      "trailer_zero_bytes": 0,
+      "body_entropy_bits_per_byte": 7.9998,
+      "aligned_block_collisions_plain_vs_cipher": 0,
+      "stream_lag_repeats": [],
+      "stream_equal_fraction_lag_16": 0.0039,
+      "stream_entropy_bits_per_byte": 7.9998
+    },
+    {
+      "file": "Emotiona_Violin_Manual.pdf",
+      "cipher_bytes": 1081552,
+      "plain_bytes": 1081282,
+      "extra_bytes": 270,
+      "pkcs7_padding_expected": 14,
+      "body_multiple_of_16": true,
+      "cipher_head_hex": "9caaa1e6246af3b38f152e9c8f38eaf03a2518eba10d889c9aac2bf01f1123fc",
+      "plain_head_hex": "255044462d312e330a25c4e5f2e5eba7f3a0d0c4c60a342030206f626a0a3c3c",
+      "cipher_last_block_before_trailer_hex": "08334bc15db354b0900d0e35d3b884d7",
+      "trailer_hexdump": [
+        "00107fd0  08 3a 69 5c 1b 65 57 4f e4 46 c2 46 1e a0 8a de   .:i\\.eWO.F.F....",
+        "00107fe0  9a b2 43 28 af 24 b8 5f 40 9d f2 12 68 91 44 7e   ..C(.$._@...h.D~",
+        "00107ff0  2d 96 73 79 d3 72 12 a6 92 a1 2c 9b 7f 29 83 ca   -.sy.r....,..)..",
+        "00108000  5a fa b6 33 5d fa f0 41 16 7b 18 ea 5e 49 7c 50   Z..3]..A.{..^I|P",
+        "00108010  9f 37 be e1 45 c4 68 9b fe 7c 25 2f df 11 08 3e   .7..E.h..|%/...>",
+        "00108020  32 bb 49 43 c2 3f 77 9e d9 eb 45 e3 2e f7 6a 59   2.IC.?w...E...jY",
+        "00108030  e0 15 51 8c df bb 26 45 2d 98 0f 5f 9a af c5 de   ..Q...&E-.._....",
+        "00108040  7e f2 5e 11 d2 6b 12 7e af d5 36 84 9c c7 61 b8   ~.^..k.~..6...a.",
+        "00108050  6f 38 a7 a8 5c 9a 8d a6 c6 73 e6 0e 00 71 02 d9   o8..\\....s...q..",
+        "00108060  91 38 59 19 0b 03 36 b2 63 e9 6f 7f d8 95 37 50   .8Y...6.c.o...7P",
+        "00108070  15 1d 95 81 e8 40 d1 3d cb 72 00 c7 c3 ed f4 8b   .....@.=.r......",
+        "00108080  8b ff b9 b4 2b ba 33 83 0d 7d 0c 22 88 52 db 21   ....+.3..}.\".R.!",
+        "00108090  11 66 40 62 46 cd 14 dd 76 ea 14 76 71 88 4b 7b   .f@bF...v..vq.K{",
+        "001080a0  03 97 bf ef 74 5f df 3d a4 0d 36 f4 8b 47 f1 7f   ....t_.=..6..G..",
+        "001080b0  dd 17 b4 de 79 0e f3 f7 ad 12 1c fa ea 60 f1 a1   ....y........`..",
+        "001080c0  72 39 90 16 4a af de ba 40 c3 d5 ec 9b a0 74 28   r9..J...@.....t("
+      ],
+      "trailer_entropy_bits_per_byte": 7.2165,
+      "trailer_entropy_per_32_bytes": [
+        4.938,
+        4.938,
+        4.938,
+        4.875,
+        4.875,
+        4.938,
+        4.875,
+        4.938
+      ],
+      "trailer_zero_bytes": 2,
+      "body_entropy_bits_per_byte": 7.9998,
+      "aligned_block_collisions_plain_vs_cipher": 0,
+      "stream_lag_repeats": [],
+      "stream_equal_fraction_lag_16": 0.00395,
+      "stream_entropy_bits_per_byte": 7.9998
+    }
+  ],
+  "cross_file": [
+    {
+      "pair": [
+        "Emotional Viola Manual.pdf",
+        "Emotional Cello V.1.5 Manual.pdf"
+      ],
+      "plain_first_16_equal": true,
+      "cipher_first_16_equal": false,
+      "plain_first_16_hex": [
+        "255044462d312e360d25e2e3cfd30d0a",
+        "255044462d312e360d25e2e3cfd30d0a"
+      ],
+      "cipher_first_16_hex": [
+        "e373cd5b2838f32b75bc1206c3717c82",
+        "84b83ebb3bf21e3df870b991da82af58"
+      ],
+      "stream_equal_fraction": 0.00387,
+      "stream_equal_fraction_first_4096": 0.00195,
+      "cipher_trailer_equal_fraction": 0.0
+    },
+    {
+      "pair": [
+        "Emotional Viola Manual.pdf",
+        "Emotiona_Violin_Manual.pdf"
+      ],
+      "plain_first_16_equal": false,
+      "cipher_first_16_equal": false,
+      "plain_first_16_hex": [
+        "255044462d312e360d25e2e3cfd30d0a",
+        "255044462d312e330a25c4e5f2e5eba7"
+      ],
+      "cipher_first_16_hex": [
+        "e373cd5b2838f32b75bc1206c3717c82",
+        "9caaa1e6246af3b38f152e9c8f38eaf0"
+      ],
+      "stream_equal_fraction": 0.00388,
+      "stream_equal_fraction_first_4096": 0.00415,
+      "cipher_trailer_equal_fraction": 0.00391
+    },
+    {
+      "pair": [
+        "Emotional Cello V.1.5 Manual.pdf",
+        "Emotiona_Violin_Manual.pdf"
+      ],
+      "plain_first_16_equal": false,
+      "cipher_first_16_equal": false,
+      "plain_first_16_hex": [
+        "255044462d312e360d25e2e3cfd30d0a",
+        "255044462d312e330a25c4e5f2e5eba7"
+      ],
+      "cipher_first_16_hex": [
+        "84b83ebb3bf21e3df870b991da82af58",
+        "9caaa1e6246af3b38f152e9c8f38eaf0"
+      ],
+      "stream_equal_fraction": 0.00396,
+      "stream_equal_fraction_first_4096": 0.00488,
+      "cipher_trailer_equal_fraction": 0.00781
+    }
+  ]
+}

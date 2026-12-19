@@ -1,0 +1,83 @@
+[
+  {
+    "filename": "Emotional Viola Manual.pdf.cigoues",
+    "local_mtime": "2022-05-19T11:54:11.053831+08:00",
+    "encrypted": {
+      "bytes": 4771456,
+      "sha256": "95a66f4885b48e00215924fbc81dd90b36205b9f16858e27a67b2fe9edf6e85a",
+      "pdf_markers": {
+        "%PDF-": 0,
+        "startxref": 0,
+        "%%EOF": 0,
+        "endstream": 0
+      }
+    },
+    "published": {
+      "bytes": 4771184,
+      "sha256": "07a766931b0b4922b9604b89dbe5c38b9c66ef45f80f49e495603336d9c7800d",
+      "pdf_markers": {
+        "%PDF-": 1,
+        "startxref": 1,
+        "%%EOF": 1,
+        "endstream": 176
+      }
+    },
+    "extra_bytes": 272,
+    "expected_extra_if_padded_plus_256": 272,
+    "shares_any_16_consecutive_bytes": false
+  },
+  {
+    "filename": "Emotional Cello V.1.5 Manual.pdf.cigoues",
+    "local_mtime": "2022-05-19T11:54:11.032424+08:00",
+    "encrypted": {
+      "bytes": 6149120,
+      "sha256": "c0dc4f616793d2c74960e38b18fc83a2223b0fe6684f7d3c2faabbeaea1a4bd8",
+      "pdf_markers": {
+        "%PDF-": 0,
+        "startxref": 0,
+        "%%EOF": 0,
+        "endstream": 0
+      }
+    },
+    "published": {
+      "bytes": 6148858,
+      "sha256": "707d02089cff7dee369085a1392a4656fdde63a601c95d4332b978cff42f070a",
+      "pdf_markers": {
+        "%PDF-": 1,
+        "startxref": 1,
+        "%%EOF": 1,
+        "endstream": 304
+      }
+    },
+    "extra_bytes": 262,
+    "expected_extra_if_padded_plus_256": 262,
+    "shares_any_16_consecutive_bytes": false
+  },
+  {
+    "filename": "Emotiona_Violin_Manual.pdf.cigoues",
+    "local_mtime": "2022-05-19T11:54:11.067958+08:00",
+    "encrypted": {
+      "bytes": 1081552,
+      "sha256": "44803cfa28fe0d63638633f3bb93c053e424dc9624e7b2fa5d73656b6acd74f7",
+      "pdf_markers": {
+        "%PDF-": 0,
+        "startxref": 0,
+        "%%EOF": 0,
+        "endstream": 0
+      }
+    },
+    "published": {
+      "bytes": 1081282,
+      "sha256": "9bd55dca4f14a0ac4aac95c49f9011103f445c1f01aadb425d389c90056fd1b0",
+      "pdf_markers": {
+        "%PDF-": 1,
+        "startxref": 1,
+        "%%EOF": 1,
+        "endstream": 98
+      }
+    },
+    "extra_bytes": 270,
+    "expected_extra_if_padded_plus_256": 270,
+    "shares_any_16_consecutive_bytes": false
+  }
+]

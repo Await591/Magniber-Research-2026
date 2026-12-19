@@ -1,0 +1,59 @@
+180001507: push    rbp   ; 55
+180001508: jmp     loc_1800016CF   ; e9c2010000
+18000150d: xor     r14, 0D9A0h   ; 4981f6a0d90000
+180001514: jmp     loc_1800016AC   ; e993010000
+18000152b: push    r13   ; 4155
+18000152d: jmp     short loc_180001557   ; eb28
+18000153e: xor     r14, 0EFA8h   ; 4981f6a8ef0000
+180001545: jmp     loc_180001625   ; e9db000000
+180001557: push    r14   ; 4156
+180001559: jmp     loc_180001730   ; e9d2010000
+180001570: mov     rdi, 122C4Dh   ; 48c7c74d2c1200
+180001577: jmp     loc_180001743   ; e9c7010000
+180001588: mov     rcx, 0FFFFFFFFFFFFFFFFh   ; 48b9ffffffffffffffff
+180001592: jmp     short loc_1800015A4   ; eb10
+1800015a4: call    sub_180124887   ; e8de321200
+1800015a9: jmp     loc_18000163F   ; e991000000
+1800015bd: mov     rbp, rsp   ; 488bec
+1800015c0: jmp     loc_180001758   ; e993010000
+1800015d2: mov     r15, rsp   ; 4c8bfc
+1800015d5: jmp     loc_1800016E4   ; e90a010000
+1800015e6: mov     r14, 0EFE8h   ; 49c7c6e8ef0000
+1800015ed: jmp     loc_18000153E   ; e94cffffff
+180001602: xor     rbx, rbx   ; 4833db
+180001605: jmp     loc_180001570   ; e966ffffff
+180001614: xor     r8, r8   ; 4d33c0
+180001617: jmp     short loc_180001694   ; eb7b
+180001625: push    r14   ; 4156
+180001627: jmp     loc_180001712   ; e9e6000000
+18000163f: add     rsp, 10h   ; 4883c410
+180001643: jmp     short loc_180001655   ; eb10
+180001655: mov     rdi, [rbp-8]   ; 488b7df8
+180001659: jmp     loc_18000178A   ; e92c010000
+180001669: push    r12   ; 4154
+18000166b: jmp     loc_18000152B   ; e9bbfeffff
+18000167d: lea     r9, [rbp-10h]   ; 4c8d4df0
+180001681: jmp     short loc_180001614   ; eb91
+180001694: lea     rdx, [rbp-8]   ; 488d55f8
+180001698: jmp     loc_180001588   ; e9ebfeffff
+1800016ac: push    r14   ; 4156
+1800016ae: jmp     short loc_18000167D   ; ebcd
+1800016c1: push    rdi   ; 57
+1800016c2: jmp     short loc_180001669   ; eba5
+1800016cf: push    rbx   ; 53
+1800016d0: jmp     short loc_1800016FC   ; eb2a
+1800016e4: and     rsp, 0FFFFFFFFFFFFFFF0h   ; 4883e4f0
+1800016e8: jmp     loc_1800015BD   ; e9d0feffff
+1800016fc: push    rsi   ; 56
+1800016fd: jmp     short loc_1800016C1   ; ebc2
+180001712: mov     r14, 0C9A0h   ; 49c7c6a0c90000
+180001719: jmp     loc_18000150D   ; e9effdffff
+180001730: push    r15   ; 4157
+180001732: jmp     loc_1800015D2   ; e99bfeffff
+180001743: mov     [rbp-10h], rdi   ; 48897df0
+180001747: jmp     short loc_180001774   ; eb2b
+180001758: sub     rsp, 10h   ; 4883ec10
+18000175c: jmp     loc_180001602   ; e9a1feffff
+180001774: mov     [rbp-8], rbx   ; 48895df8
+180001778: jmp     loc_1800015E6   ; e969feffff
+18000178a: call    near ptr byte_1800012CC   ; e83dfbffff

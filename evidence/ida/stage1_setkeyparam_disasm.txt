@@ -1,0 +1,62 @@
+01bd1: call    sub_100015B0
+01bd6: add     al, 3
+01bd8: mov     [rdi], al
+01bda: add     rdi, r14
+01bdd: sub     rbx, r14
+01be0: jnz     short loc_10001BC7
+01be2: mov     r14, [rbp+150h+var_B8]
+01be9: lea     edi, [rbx+10h]
+01bec: lea     rax, [rbp+150h+var_CC]
+01bf3: mov     rdx, r12
+01bf6: mov     [rbp+150h+var_D8], 208h
+01bfd: mov     [rbp+150h+var_D4], 660Eh
+01c04: lea     ebx, [rdi-0Fh]
+01c07: mov     [rbp+150h+var_D0], edi
+01c0d: lea     rcx, [rbp+150h+var_CC]
+01c14: sub     rdx, rax
+01c17: mov     al, [rdx+rcx]
+01c1a: mov     [rcx], al
+01c1c: add     rcx, rbx
+01c1f: sub     rdi, rbx
+01c22: jnz     short loc_10001C17
+01c24: mov     rcx, [rbp+150h+var_148]
+01c28: lea     rax, [rsp+250h+var_1F0]
+01c2d: lea     r8d, [rdi+1Ch]
+01c31: mov     [rsp+250h+var_228], rax
+01c36: lea     rdx, [rbp+150h+var_D8]
+01c3a: xor     r9d, r9d
+01c3d: mov     dword ptr [rsp+250h+var_230], edi
+01c41: call    [rbp+150h+var_110]
+01c44: test    eax, eax
+01c46: jz      loc_10002418
+01c4c: mov     rcx, [rsp+250h+var_1F0]
+01c51: lea     r8, [rbp+150h+var_130]
+01c55: lea     edx, [rdi+4]
+01c58: xor     r9d, r9d
+01c5b: call    rsi
+01c5d: test    eax, eax
+01c5f: jz      loc_10002418
+01c65: mov     rcx, [rsp+250h+var_1F0]
+01c6a: xor     r9d, r9d
+01c6d: mov     r8, r15
+01c70: mov     edx, ebx
+01c72: call    rsi
+01c74: test    eax, eax
+01c76: jz      loc_10002418
+01c7c: mov     rcx, r13
+01c7f: lea     esi, [rdi+2]
+01c82: movzx   eax, word ptr [rcx]
+01c85: add     rcx, rsi
+01c88: test    ax, ax
+01c8b: jnz     short loc_10001C82
+01c8d: sub     rcx, r13
+01c90: xor     r8d, r8d
+01c93: mov     dword ptr [rsp+250h+var_228], 4
+01c9b: sar     rcx, 1
+01c9e: lea     r9, [rbp+150h+var_1D0]
+01ca2: lea     rdx, [rbp+150h+var_1C0]
+01ca6: lea     rbx, ds:8[rcx*2]
+01cae: or      rcx, 0FFFFFFFFFFFFFFFFh
+01cb2: mov     dword ptr [rsp+250h+var_230], 1000h
+01cba: mov     [rbp+150h+var_1D0], rbx
+01cbe: cmp     dword ptr ds:7FFE026Ch, 0Ah

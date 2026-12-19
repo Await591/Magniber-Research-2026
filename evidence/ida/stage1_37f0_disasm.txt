@@ -1,0 +1,37 @@
+03740: mov     [rsp+1C0h+var_144], 776877h
+03741: mov     [rsp+1C0h+var_17C], 2Eh ; '.'
+03748: mov     [rsp+1C0h+var_198], 7077616Ch
+03750: mov     [rsp+1C0h+var_194], 2E74736Fh
+03758: mov     [rsp+1C0h+var_190], 6F666E69h
+03760: mov     [rsp+1C0h+var_180], 2Fh ; '/'
+03767: mov     [rsp+1C0h+var_1A0], 265Eh
+0376e: mov     [rsp+1C0h+var_160], 20646D63h
+03776: mov     [rsp+1C0h+var_15C], 2220632Fh
+0377e: mov     [rsp+1C0h+var_158], 72617473h
+03786: mov     [rsp+1C0h+var_154], 74682074h
+0378e: mov     [rsp+1C0h+var_150], 2F3A7074h
+03796: mov     [rsp+1C0h+var_14C], 2Fh ; '/'
+0379d: mov     [rbp+0C0h+var_140], 20646D63h
+037a4: mov     [rbp+0C0h+var_13C], 2220632Fh
+037ab: mov     [rbp+0C0h+var_138], 72617473h
+037b2: mov     [rbp+0C0h+var_134], 696D2074h
+037b9: mov     [rbp+0C0h+var_130], 736F7263h
+037c0: mov     [rbp+0C0h+var_12C], 2D74666Fh
+037c7: mov     [rbp+0C0h+var_128], 65676465h
+037ce: mov     [rbp+0C0h+var_124], 7474683Ah
+037d5: mov     [rbp+0C0h+var_120], 2F2F3A70h
+037dc: mov     [rsp+1C0h+var_178], 22h ; '"'
+037e3: mov     [rsp+1C0h+var_170], 33323130h
+037eb: mov     [rsp+1C0h+var_16C], 37363534h
+037f3: mov     [rsp+1C0h+var_168], 3938h
+037fa: call    sub_10000008
+037ff: cmp     dword ptr ds:7FFE026Ch, 0Ah
+03807: mov     rbx, rax
+0380a: jnz     short loc_10003839
+0380c: lea     rdx, [rbp+0C0h+var_140]
+03810: mov     cl, [rdx]
+03812: inc     rdx
+03815: test    cl, cl
+03817: jnz     short loc_10003810
+03819: lea     rax, [rbp+0C0h+var_140]
+0381d: sub     rdx, rax

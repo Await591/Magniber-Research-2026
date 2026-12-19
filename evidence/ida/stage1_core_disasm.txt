@@ -1,0 +1,4001 @@
+00008: mov     [rsp+arg_0], rbx
+0000d: mov     [rsp+arg_8], rsi
+00012: push    rdi
+00013: sub     rsp, 10h
+00017: mov     rax, gs:60h
+00020: mov     esi, ecx
+00022: mov     rdx, [rax+18h]
+00026: mov     r9, [rdx+10h]
+0002a: mov     r8, [r9+30h]
+0002e: test    r8, r8
+00031: jz      loc_100000EF
+00037: movups  xmm0, xmmword ptr [r9+58h]
+0003c: movsxd  rax, dword ptr [r8+3Ch]
+00040: mov     r9, [r9]
+00043: mov     ebx, [rax+r8+88h]
+0004b: xor     edx, edx
+0004d: movdqu  [rsp+18h+var_18], xmm0
+00052: test    ebx, ebx
+00054: jz      short loc_1000002A
+00056: mov     rax, qword ptr [rsp+18h+var_18]
+0005a: shr     rax, 10h
+0005e: movzx   r10d, ax
+00062: test    r10d, r10d
+00065: jz      short loc_10000087
+00067: mov     rcx, qword ptr [rsp+18h+var_18+8]
+0006c: mov     r11d, r10d
+0006f: ror     edx, 0Dh
+00072: cmp     byte ptr [rcx], 61h ; 'a'
+00075: movsx   eax, byte ptr [rcx]
+00078: jl      short loc_1000007D
+0007a: add     edx, 0FFFFFFE0h
+0007d: add     edx, eax
+0007f: inc     rcx
+00082: dec     r11
+00085: jnz     short loc_1000006F
+00087: lea     r10, [r8+rbx]
+0008b: xor     ecx, ecx
+0008d: mov     edi, [r10+20h]
+00091: add     rdi, r8
+00094: cmp     [r10+18h], ecx
+00098: jbe     short loc_1000002A
+0009a: mov     ebx, [rdi]
+0009c: xor     r11d, r11d
+0009f: lea     rdi, [rdi+4]
+000a3: add     rbx, r8
+000a6: ror     r11d, 0Dh
+000aa: movsx   eax, byte ptr [rbx]
+000ad: inc     rbx
+000b0: add     r11d, eax
+000b3: cmp     byte ptr [rbx-1], 0
+000b7: jnz     short loc_100000A6
+000b9: lea     eax, [r11+rdx]
+000bd: cmp     eax, esi
+000bf: jz      short loc_100000CE
+000c1: inc     ecx
+000c3: cmp     ecx, [r10+18h]
+000c7: jb      short loc_1000009A
+000c9: jmp     loc_1000002A
+000ce: mov     eax, [r10+24h]
+000d2: add     ecx, ecx
+000d4: add     rax, r8
+000d7: movzx   eax, word ptr [rcx+rax]
+000db: mov     ecx, [r10+1Ch]
+000df: shl     eax, 2
+000e2: cdqe
+000e4: add     rax, r8
+000e7: mov     eax, [rcx+rax]
+000ea: add     rax, r8
+000ed: jmp     short loc_100000F1
+000ef: xor     eax, eax
+000f1: mov     rbx, [rsp+18h+arg_0]
+000f6: mov     rsi, [rsp+18h+arg_8]
+000fb: add     rsp, 10h
+000ff: pop     rdi
+00100: retn
+00101: align 4
+00104: push    rbp
+00106: push    rbx
+00107: push    rsi
+00108: push    rdi
+00109: push    r12
+0010b: push    r13
+0010d: push    r14
+0010f: push    r15
+00111: lea     rbp, [rsp-428h]
+00119: sub     rsp, 528h
+00120: xor     esi, esi
+00122: mov     [rsp+560h+var_510], rsi
+00127: mov     [rbp+460h+var_4D8], rsi
+0012b: mov     [rsp+560h+var_520], rsi
+00130: mov     [rbp+460h+arg_8], esi
+00136: mov     [rbp+460h+arg_0], esi
+0013c: call    sub_1000B223
+00141: mov     ecx, 7D6774Ch
+00146: mov     [rsp+560h+var_4F8], 640061h
+0014e: lea     r14d, [rsi+76h]
+00152: mov     r13, rax
+00155: mov     [rsp+560h+var_500], rax
+0015a: mov     [rsp+560h+var_4F4], 610076h
+00162: mov     [rsp+560h+var_4F0], 690070h
+0016a: mov     [rsp+560h+var_4EC], 320033h
+00172: mov     [rsp+560h+var_4E8], 64002Eh
+0017a: mov     [rsp+560h+var_4E4], 6C006Ch
+00182: mov     [rbp+460h+var_4E0], si
+00186: call    sub_10000008
+0018b: lea     rcx, [rsp+560h+var_4F8]
+00190: call    rax
+00192: or      r15, 0FFFFFFFFFFFFFFFFh
+00196: lea     ebx, [rsi+4]
+00199: mov     r12d, 1000h
+0019f: mov     [rsp+560h+var_508], r14
+001a4: xor     r8d, r8d
+001a7: cmp     dword ptr ds:7FFE026Ch, 0Ah
+001af: mov     dword ptr [rsp+560h+var_538], ebx
+001b3: lea     r9, [rsp+560h+var_508]
+001b8: mov     dword ptr [rsp+560h+var_540], r12d
+001bd: lea     rdx, [rsp+560h+var_510]
+001c2: mov     rcx, r15
+001c5: jnz     short loc_100001CE
+001c7: call    sub_10003A86
+001cc: jmp     short loc_100001D3
+001ce: call    sub_10003A91
+001d3: mov     r10, [rsp+560h+var_510]
+001d8: mov     rcx, [rsp+560h+var_508]
+001dd: xor     eax, eax
+001df: mov     rdi, r10
+001e2: lea     rdx, [r13+73h]
+001e6: rep stosb
+001e8: mov     rcx, r10
+001eb: call    sub_10000D94
+001f0: lea     rax, [rbp+460h+var_4B0]
+001f4: mov     r14d, 0Ah
+001fa: mov     [rbp+460h+var_4B0], 760074h
+00201: mov     [rbp+460h+var_4A8], r10
+00205: mov     [rbp+460h+var_458], 30h ; '0'
+0020c: mov     [rbp+460h+var_448], rax
+00210: mov     [rbp+460h+var_450], rsi
+00214: mov     [rbp+460h+var_440], 40h ; '@'
+0021b: mov     [rbp+460h+var_438], rsi
+0021f: mov     [rbp+460h+var_430], rsi
+00223: mov     cl, sil
+00226: cmp     ds:7FFE026Ch, r14d
+0022e: jnz     loc_100002E3
+00234: mov     eax, ds:7FFE0260h
+0023b: cmp     eax, 2800h
+00240: jnz     short loc_10000249
+00242: mov     cl, 0A7h
+00244: jmp     loc_100002E5
+00249: cmp     eax, 295Ah
+0024e: jnz     short loc_10000257
+00250: mov     cl, 0A8h
+00252: jmp     loc_100002E5
+00257: cmp     eax, 3839h
+0025c: jnz     short loc_10000265
+0025e: mov     cl, 0A9h
+00260: jmp     loc_100002E5
+00265: cmp     eax, 3AD7h
+0026a: jnz     short loc_10000270
+0026c: mov     cl, 0ACh
+0026e: jmp     short loc_100002E5
+00270: cmp     eax, 3FABh
+00275: jnz     short loc_1000027B
+00277: mov     cl, 0ADh
+00279: jmp     short loc_100002E5
+0027b: cmp     eax, 42EEh
+00280: jz      short loc_10000289
+00282: cmp     eax, 4563h
+00287: jnz     short loc_1000028D
+00289: mov     cl, 0AEh
+0028b: jmp     short loc_100002E5
+0028d: cmp     eax, 47BAh
+00292: jz      short loc_1000029B
+00294: cmp     eax, 47BBh
+00299: jnz     short loc_1000029F
+0029b: mov     cl, 0AFh
+0029d: jmp     short loc_100002E5
+0029f: cmp     eax, 4A61h
+002a4: jz      short loc_100002BB
+002a6: cmp     eax, 4A62h
+002ab: jz      short loc_100002BB
+002ad: cmp     eax, 4A63h
+002b2: jz      short loc_100002BB
+002b4: cmp     eax, 4A64h
+002b9: jnz     short loc_100002BF
+002bb: mov     cl, 0B3h
+002bd: jmp     short loc_100002E5
+002bf: cmp     eax, 55F0h
+002c4: jnz     short loc_100002CA
+002c6: mov     cl, 0B6h
+002c8: jmp     short loc_100002E5
+002ca: cmp     eax, 57DEh
+002cf: jz      short loc_100002DF
+002d1: cmp     eax, 57F6h
+002d6: jz      short loc_100002DF
+002d8: cmp     eax, 581Dh
+002dd: jnz     short loc_100002E5
+002df: mov     cl, 0B7h
+002e1: jmp     short loc_100002E5
+002e3: mov     cl, 9Ah
+002e5: xor     edx, edx
+002e7: call    sub_10000E80
+002ec: lea     r8, [rbp+460h+var_458]
+002f0: lea     rcx, [rsp+560h+var_518]
+002f5: xor     r9d, r9d
+002f8: mov     edx, 1F0001h
+002fd: call    rax
+002ff: mov     edi, 0C0000035h
+00304: cmp     eax, edi
+00306: jnz     loc_10000418
+0030c: mov     r13d, 7FFE026Ch
+00312: mov     [rbp+460h+var_460], 0FFFFFFFFFD050F80h
+0031a: xor     edx, edx
+0031c: mov     cl, 34h ; '4'
+0031e: cmp     [r13+0], r14d
+00322: jz      short loc_10000326
+00324: mov     cl, 31h ; '1'
+00326: call    sub_10000E80
+0032b: lea     rdx, [rbp+460h+var_460]
+0032f: xor     ecx, ecx
+00331: call    rax
+00333: mov     cl, sil
+00336: cmp     [r13+0], r14d
+0033a: jnz     loc_100003EF
+00340: mov     eax, ds:7FFE0260h
+00347: cmp     eax, 2800h
+0034c: jnz     short loc_10000355
+0034e: mov     cl, 0A7h
+00350: jmp     loc_100003F1
+00355: cmp     eax, 295Ah
+0035a: jnz     short loc_10000363
+0035c: mov     cl, 0A8h
+0035e: jmp     loc_100003F1
+00363: cmp     eax, 3839h
+00368: jnz     short loc_10000371
+0036a: mov     cl, 0A9h
+0036c: jmp     loc_100003F1
+00371: cmp     eax, 3AD7h
+00376: jnz     short loc_1000037C
+00378: mov     cl, 0ACh
+0037a: jmp     short loc_100003F1
+0037c: cmp     eax, 3FABh
+00381: jnz     short loc_10000387
+00383: mov     cl, 0ADh
+00385: jmp     short loc_100003F1
+00387: cmp     eax, 42EEh
+0038c: jz      short loc_10000395
+0038e: cmp     eax, 4563h
+00393: jnz     short loc_10000399
+00395: mov     cl, 0AEh
+00397: jmp     short loc_100003F1
+00399: cmp     eax, 47BAh
+0039e: jz      short loc_100003A7
+003a0: cmp     eax, 47BBh
+003a5: jnz     short loc_100003AB
+003a7: mov     cl, 0AFh
+003a9: jmp     short loc_100003F1
+003ab: cmp     eax, 4A61h
+003b0: jz      short loc_100003C7
+003b2: cmp     eax, 4A62h
+003b7: jz      short loc_100003C7
+003b9: cmp     eax, 4A63h
+003be: jz      short loc_100003C7
+003c0: cmp     eax, 4A64h
+003c5: jnz     short loc_100003CB
+003c7: mov     cl, 0B3h
+003c9: jmp     short loc_100003F1
+003cb: cmp     eax, 55F0h
+003d0: jnz     short loc_100003D6
+003d2: mov     cl, 0B6h
+003d4: jmp     short loc_100003F1
+003d6: cmp     eax, 57DEh
+003db: jz      short loc_100003EB
+003dd: cmp     eax, 57F6h
+003e2: jz      short loc_100003EB
+003e4: cmp     eax, 581Dh
+003e9: jnz     short loc_100003F1
+003eb: mov     cl, 0B7h
+003ed: jmp     short loc_100003F1
+003ef: mov     cl, 9Ah
+003f1: xor     edx, edx
+003f3: call    sub_10000E80
+003f8: lea     r8, [rbp+460h+var_458]
+003fc: lea     rcx, [rsp+560h+var_518]
+00401: xor     r9d, r9d
+00404: mov     edx, 1F0001h
+00409: call    rax
+0040b: cmp     eax, edi
+0040d: jz      loc_10000312
+00413: mov     r13, [rsp+560h+var_500]
+00418: mov     edi, 20h ; ' '
+0041d: lea     edx, [rdi-1Fh]
+00420: test    eax, eax
+00422: jns     loc_1000060E
+00428: mov     cl, sil
+0042b: cmp     ds:7FFE026Ch, r14d
+00433: jnz     loc_100004EC
+00439: mov     eax, ds:7FFE0260h
+00440: cmp     eax, 2800h
+00445: jnz     short loc_1000044E
+00447: mov     cl, 10h
+00449: jmp     loc_100004EE
+0044e: cmp     eax, 295Ah
+00453: jnz     short loc_1000045C
+00455: mov     cl, 13h
+00457: jmp     loc_100004EE
+0045c: cmp     eax, 3839h
+00461: jnz     short loc_1000046A
+00463: mov     cl, 15h
+00465: jmp     loc_100004EE
+0046a: cmp     eax, 3AD7h
+0046f: jnz     short loc_10000475
+00471: mov     cl, 19h
+00473: jmp     short loc_100004EE
+00475: cmp     eax, 3FABh
+0047a: jnz     short loc_10000480
+0047c: mov     cl, 1Bh
+0047e: jmp     short loc_100004EE
+00480: cmp     eax, 42EEh
+00485: jnz     short loc_1000048B
+00487: mov     cl, 1Dh
+00489: jmp     short loc_100004EE
+0048b: cmp     eax, 4563h
+00490: jnz     short loc_10000496
+00492: mov     cl, 1Eh
+00494: jmp     short loc_100004EE
+00496: cmp     eax, 47BAh
+0049b: jz      short loc_100004A4
+0049d: cmp     eax, 47BBh
+004a2: jnz     short loc_100004A8
+004a4: mov     cl, 1Fh
+004a6: jmp     short loc_100004EE
+004a8: cmp     eax, 4A61h
+004ad: jz      short loc_100004C4
+004af: cmp     eax, 4A62h
+004b4: jz      short loc_100004C4
+004b6: cmp     eax, 4A63h
+004bb: jz      short loc_100004C4
+004bd: cmp     eax, 4A64h
+004c2: jnz     short loc_100004C8
+004c4: mov     cl, 24h ; '$'
+004c6: jmp     short loc_100004EE
+004c8: cmp     eax, 55F0h
+004cd: jnz     short loc_100004D3
+004cf: mov     cl, 2Ah ; '*'
+004d1: jmp     short loc_100004EE
+004d3: cmp     eax, 57DEh
+004d8: jz      short loc_100004E8
+004da: cmp     eax, 57F6h
+004df: jz      short loc_100004E8
+004e1: cmp     eax, 581Dh
+004e6: jnz     short loc_100004EE
+004e8: mov     cl, 2Ch ; ','
+004ea: jmp     short loc_100004EE
+004ec: mov     cl, 0F6h
+004ee: call    sub_10000E80
+004f3: lea     r8, [rbp+460h+var_458]
+004f7: lea     rcx, [rsp+560h+var_518]
+004fc: mov     edx, 1F0001h
+00501: call    rax
+00503: test    eax, eax
+00505: js      loc_1000060E
+0050b: xor     edx, edx
+0050d: mov     cl, dil
+00510: cmp     ds:7FFE026Ch, r14d
+00518: jz      short loc_1000051C
+0051a: mov     cl, 1Dh
+0051c: call    sub_10000E80
+00521: mov     rcx, [rsp+560h+var_518]
+00526: xor     edx, edx
+00528: call    rax
+0052a: test    eax, eax
+0052c: js      loc_1000060E
+00532: mov     cl, sil
+00535: cmp     ds:7FFE026Ch, r14d
+0053d: jnz     loc_100005F2
+00543: mov     eax, ds:7FFE0260h
+0054a: cmp     eax, 2800h
+0054f: jnz     short loc_10000558
+00551: mov     cl, 0A7h
+00553: jmp     loc_100005F4
+00558: cmp     eax, 295Ah
+0055d: jnz     short loc_10000566
+0055f: mov     cl, 0A8h
+00561: jmp     loc_100005F4
+00566: cmp     eax, 3839h
+0056b: jnz     short loc_10000574
+0056d: mov     cl, 0A9h
+0056f: jmp     loc_100005F4
+00574: cmp     eax, 3AD7h
+00579: jnz     short loc_1000057F
+0057b: mov     cl, 0ACh
+0057d: jmp     short loc_100005F4
+0057f: cmp     eax, 3FABh
+00584: jnz     short loc_1000058A
+00586: mov     cl, 0ADh
+00588: jmp     short loc_100005F4
+0058a: cmp     eax, 42EEh
+0058f: jz      short loc_10000598
+00591: cmp     eax, 4563h
+00596: jnz     short loc_1000059C
+00598: mov     cl, 0AEh
+0059a: jmp     short loc_100005F4
+0059c: cmp     eax, 47BAh
+005a1: jz      short loc_100005AA
+005a3: cmp     eax, 47BBh
+005a8: jnz     short loc_100005AE
+005aa: mov     cl, 0AFh
+005ac: jmp     short loc_100005F4
+005ae: cmp     eax, 4A61h
+005b3: jz      short loc_100005CA
+005b5: cmp     eax, 4A62h
+005ba: jz      short loc_100005CA
+005bc: cmp     eax, 4A63h
+005c1: jz      short loc_100005CA
+005c3: cmp     eax, 4A64h
+005c8: jnz     short loc_100005CE
+005ca: mov     cl, 0B3h
+005cc: jmp     short loc_100005F4
+005ce: cmp     eax, 55F0h
+005d3: jnz     short loc_100005D9
+005d5: mov     cl, 0B6h
+005d7: jmp     short loc_100005F4
+005d9: cmp     eax, 57DEh
+005de: jz      short loc_100005EE
+005e0: cmp     eax, 57F6h
+005e5: jz      short loc_100005EE
+005e7: cmp     eax, 581Dh
+005ec: jnz     short loc_100005F4
+005ee: mov     cl, 0B7h
+005f0: jmp     short loc_100005F4
+005f2: mov     cl, 9Ah
+005f4: xor     edx, edx
+005f6: call    sub_10000E80
+005fb: lea     r8, [rbp+460h+var_458]
+005ff: lea     rcx, [rsp+560h+var_518]
+00604: xor     r9d, r9d
+00607: mov     edx, 1F0001h
+0060c: call    rax
+0060e: mov     r9d, 8000h
+00614: lea     r8, [rsp+560h+var_508]
+00619: lea     rdx, [rsp+560h+var_510]
+0061e: mov     rcx, r15
+00621: cmp     ds:7FFE026Ch, r14d
+00629: jnz     short loc_10000632
+0062b: call    sub_10003A9C
+00630: jmp     short loc_10000637
+00632: call    sub_10003AA7
+00637: xor     edx, edx
+00639: cmp     dword ptr ds:7FFE026Ch, 0Ah
+00641: mov     r14d, esi
+00644: mov     cl, 36h ; '6'
+00646: jz      short loc_1000064A
+00648: mov     cl, 33h ; '3'
+0064a: call    sub_10000E80
+0064f: xor     edx, edx
+00651: lea     r9, [rbp+460h+arg_10]
+00658: lea     ecx, [rdx+5]
+0065b: mov     rsi, rax
+0065e: xor     r8d, r8d
+00661: call    rsi
+00663: mov     eax, [rbp+460h+arg_10]
+00669: test    eax, eax
+0066b: jz      loc_100007BA
+00671: mov     [rbp+460h+var_4D0], rax
+00675: xor     r8d, r8d
+00678: cmp     dword ptr ds:7FFE026Ch, 0Ah
+00680: mov     dword ptr [rsp+560h+var_538], ebx
+00684: lea     r9, [rbp+460h+var_4D0]
+00688: lea     rdx, [rbp+460h+var_4D8]
+0068c: mov     rcx, r15
+0068f: mov     dword ptr [rsp+560h+var_540], r12d
+00694: jnz     short loc_1000069D
+00696: call    sub_10003A86
+0069b: jmp     short loc_100006A2
+0069d: call    sub_10003A91
+006a2: xor     r12d, r12d
+006a5: test    eax, eax
+006a7: js      loc_100007BD
+006ad: mov     rbx, [rbp+460h+var_4D8]
+006b1: mov     rcx, [rbp+460h+var_4D0]
+006b5: xor     eax, eax
+006b7: mov     rdi, rbx
+006ba: lea     r9, [rbp+460h+arg_10]
+006c1: mov     rdx, rbx
+006c4: rep stosb
+006c6: mov     r8d, [rbp+460h+arg_10]
+006cd: lea     ecx, [rax+5]
+006d0: call    rsi
+006d2: cmp     [rbp+460h+arg_10], r12d
+006d9: jz      loc_100007BD
+006df: test    eax, eax
+006e1: js      loc_100007BD
+006e7: test    rbx, rbx
+006ea: jz      loc_100007BD
+006f0: mov     esi, 7FFE026Ch
+006f5: cmp     r14d, 3
+006f9: jnb     loc_100007BD
+006ff: cmp     word ptr [rbx+38h], 6
+00704: jbe     loc_100007A8
+0070a: mov     rax, [rbx+50h]
+0070e: mov     [rsp+560h+var_500], r15
+00713: mov     [rbp+460h+var_4A0], 30h ; '0'
+0071a: mov     [rbp+460h+var_498], r12
+0071e: mov     [rbp+460h+var_488], r12d
+00722: mov     [rbp+460h+var_490], r12
+00726: mov     [rbp+460h+var_4C8], rax
+0072a: mov     [rbp+460h+var_480], r12
+0072e: mov     [rbp+460h+var_478], r12
+00732: mov     [rbp+460h+var_4C0], r12
+00736: xor     edx, edx
+00738: cmp     dword ptr [rsi], 0Ah
+0073b: mov     cl, 26h ; '&'
+0073d: jz      short loc_10000741
+0073f: mov     cl, 23h ; '#'
+00741: call    sub_10000E80
+00746: lea     r9, [rbp+460h+var_4C8]
+0074a: lea     r8, [rbp+460h+var_4A0]
+0074e: lea     rcx, [rsp+560h+var_500]
+00753: mov     edx, 1FFFFFh
+00758: call    rax
+0075a: mov     rdi, [rsp+560h+var_500]
+0075f: cmp     rdi, r15
+00762: jz      short loc_100007A8
+00764: xor     edx, edx
+00766: cmp     dword ptr [rsi], 0Ah
+00769: mov     cl, 19h
+0076b: jz      short loc_1000076F
+0076d: mov     cl, 16h
+0076f: call    sub_10000E80
+00774: mov     r9d, 8
+0077a: lea     r8, [rbp+460h+var_468]
+0077e: lea     edx, [r9+12h]
+00782: mov     rcx, rdi
+00785: mov     [rsp+560h+var_540], r12
+0078a: call    rax
+0078c: cmp     [rbp+460h+var_468], r12
+00790: jz      short loc_10000796
+00792: test    eax, eax
+00794: jns     short loc_100007A8
+00796: lea     rdx, [r13+0FA9h]
+0079d: mov     rcx, rdi
+007a0: call    sub_10000F38
+007a5: inc     r14d
+007a8: cmp     [rbx], r12d
+007ab: jz      short loc_100007BD
+007ad: mov     eax, [rbx]
+007af: add     rbx, rax
+007b2: jnz     loc_100006F5
+007b8: jmp     short loc_100007BD
+007ba: xor     r12d, r12d
+007bd: xor     edx, edx
+007bf: cmp     dword ptr ds:7FFE026Ch, 0Ah
+007c7: mov     cl, 19h
+007c9: jz      short loc_100007CD
+007cb: mov     cl, 16h
+007cd: call    sub_10000E80
+007d2: mov     r9d, 24h ; '$'
+007d8: lea     r8, [rbp+460h+var_370]
+007df: lea     edx, [r9-0Dh]
+007e3: mov     rcx, r15
+007e6: mov     [rsp+560h+var_540], r12
+007eb: call    rax
+007ed: mov     r14d, [rbp+460h+var_370]
+007f4: xor     eax, eax
+007f6: lea     rdi, [rbp+460h+var_240]
+007fd: mov     ecx, 200h
+00802: mov     ebx, r12d
+00805: rep stosb
+00807: lea     rdi, [rbp+460h+var_4A0]
+0080b: lea     ecx, [rax+34h]
+0080e: mov     esi, r12d
+00811: or      r15d, 0FFFFFFFFh
+00815: lea     r11d, [rax+1]
+00819: rep stosb
+0081b: bt      r14d, esi
+0081f: jnb     loc_10000904
+00825: lea     edi, [rsi+41h]
+00828: movzx   ecx, di
+0082b: call    sub_100013AC
+00830: mov     r8d, eax
+00833: test    eax, eax
+00835: jz      loc_100008FE
+0083b: mov     ecx, ebx
+0083d: mov     byte ptr [rbp+rcx*2+460h+var_4A0], dil
+00842: cmp     eax, r15d
+00845: jnb     loc_100008F3
+0084b: xor     eax, eax
+0084d: lea     rdi, [rbp+460h+var_4C8]
+00851: lea     ecx, [rax+18h]
+00854: rep stosb
+00856: lea     rdi, [rbp+460h+var_4C8]
+0085a: mov     eax, 0CCCCCCCDh
+0085f: mul     r8d
+00862: shr     edx, 3
+00865: lea     eax, [rdx+rdx*4]
+00868: add     eax, eax
+0086a: sub     r8d, eax
+0086d: movzx   ecx, word ptr [r13+r8*2+45h]
+00873: mov     r8d, edx
+00876: mov     [rdi], cx
+00879: lea     rdi, [rdi+2]
+0087d: test    edx, edx
+0087f: jnz     short loc_1000085A
+00881: lea     rdx, [rdi-2]
+00885: lea     rax, [rbp+460h+var_4C8]
+00889: mov     [rdi], r12w
+0088d: lea     rdi, [rbp+460h+var_4C8]
+00891: cmp     rdx, rax
+00894: jbe     short loc_100008AF
+00896: movzx   eax, word ptr [rdi]
+00899: movzx   ecx, word ptr [rdx]
+0089c: mov     [rdx], ax
+0089f: mov     [rdi], cx
+008a2: add     rdi, 2
+008a6: sub     rdx, 2
+008aa: cmp     rdx, rdi
+008ad: ja      short loc_10000896
+008af: lea     rcx, [rbp+460h+var_240]
+008b6: movzx   eax, word ptr [rcx]
+008b9: add     rcx, 2
+008bd: test    ax, ax
+008c0: jnz     short loc_100008B6
+008c2: lea     rax, [rbp+460h+var_240]
+008c9: mov     r11d, 1
+008cf: lea     rdx, [rbp+460h+var_4C8]
+008d3: sub     rcx, rax
+008d6: sar     rcx, 1
+008d9: cmp     rcx, r11
+008dc: lea     rcx, [rbp+460h+var_240]
+008e3: jz      short loc_100008EC
+008e5: call    sub_10000DCC
+008ea: jmp     short loc_100008F9
+008ec: call    sub_10000D94
+008f1: jmp     short loc_100008F9
+008f3: mov     r11d, 1
+008f9: add     ebx, r11d
+008fc: jmp     short loc_10000904
+008fe: mov     r11d, 1
+00904: add     esi, r11d
+00907: cmp     esi, 1Ah
+0090a: jb      loc_1000081B
+00910: xor     eax, eax
+00912: lea     rdi, [rbp+460h+var_340]
+00919: mov     ecx, 100h
+0091e: rep stosb
+00920: lea     rdi, [rbp+460h+var_3F0]
+00924: mov     esi, ebx
+00926: mov     ecx, 80h
+0092b: mov     word ptr [rbp+rsi*2+460h+var_4A0], r12w
+00931: lea     r8, [rbp+460h+var_240]
+00938: rep stosb
+0093a: movzx   eax, word ptr [r8]
+0093e: add     r8, 2
+00942: test    ax, ax
+00945: jnz     short loc_1000093A
+00947: lea     rax, [rbp+460h+var_240]
+0094e: mov     r9d, r12d
+00951: sub     r8, rax
+00954: mov     eax, 20h ; ' '
+00959: sar     r8, 1
+0095c: sub     r8d, r11d
+0095f: cmp     r8d, eax
+00962: cmova   r8d, eax
+00966: test    r8d, r8d
+00969: jz      loc_10000A13
+0096f: lea     r10d, [rax-1Eh]
+00973: lea     r14, [rbp+460h+var_3F0]
+00977: mov     r11, r12
+0097a: lea     r15d, [rax-1Fh]
+0097e: xor     edx, edx
+00980: lea     eax, [r10-1]
+00984: lea     r11, [r11+2]
+00988: div     r8d
+0098b: lea     eax, [r10+1]
+0098f: mov     edi, edx
+00991: xor     edx, edx
+00993: mov     dil, [rbp+rdi*2+460h+var_240]
+0099b: div     r8d
+0099e: mov     eax, r10d
+009a1: add     dil, [rbp+rdx*2+460h+var_240]
+009a9: xor     edx, edx
+009ab: add     r10d, r15d
+009ae: div     r8d
+009b1: add     dil, [rbp+rdx*2+460h+var_240]
+009b9: lea     edx, [r15+r9]
+009bd: add     dil, [rbp+r11+460h+var_242]
+009c5: movzx   eax, dil
+009c9: movzx   ecx, ax
+009cc: not     al
+009ce: not     cx
+009d1: imul    dx, cx
+009d5: and     edx, 0Fh
+009d8: movzx   ecx, word ptr [r13+rdx*2+12h]
+009de: mov     [rbp+r11+460h+var_342], cx
+009e7: lea     ecx, [r15+r9]
+009eb: add     r9d, r15d
+009ee: imul    cl
+009f0: mov     cl, al
+009f2: and     ecx, 0Fh
+009f5: mov     al, [rcx+r13+34h]
+009fa: mov     [r14], al
+009fd: add     r14, r15
+00a00: cmp     r9d, r8d
+00a03: jb      loc_1000097E
+00a09: or      r15d, 0FFFFFFFFh
+00a0d: mov     r11d, 1
+00a13: mov     eax, r9d
+00a16: lea     rdx, [r13+5Bh]
+00a1a: lea     rcx, [rbp+460h+var_340]
+00a21: mov     [rbp+rax*2+460h+var_340], r12w
+00a2a: mov     [rbp+rax+460h+var_3F0], r12b
+00a2f: call    sub_10000DCC
+00a34: lea     rdx, [r13+6Bh]
+00a38: lea     rcx, [rbp+460h+var_3F0]
+00a3c: call    sub_10000E30
+00a41: xor     eax, eax
+00a43: lea     rdi, [rbp+460h+var_428]
+00a47: lea     ecx, [rax+34h]
+00a4a: mov     r14d, ebx
+00a4d: rep stosb
+00a4f: test    ebx, ebx
+00a51: jz      short loc_10000A8A
+00a53: mov     edx, r11d
+00a56: mov     ecx, ebx
+00a58: call    sub_100015B0
+00a5d: movzx   eax, al
+00a60: mov     ecx, eax
+00a62: movzx   edx, word ptr [rbp+rax*2+460h+var_4A0]
+00a67: test    dx, dx
+00a6a: jz      short loc_10000A7F
+00a6c: mov     eax, ebx
+00a6e: mov     word ptr [rbp+rcx*2+460h+var_4A0], r12w
+00a74: sub     eax, r14d
+00a77: add     r14d, r15d
+00a7a: mov     [rbp+rax*2+460h+var_428], dx
+00a7f: mov     r11d, 1
+00a85: test    r14d, r14d
+00a88: jnz     short loc_10000A53
+00a8a: lea     rax, [rbp+460h+arg_0]
+00a91: lea     r14, [r13+0Ah]
+00a95: mov     r15d, 1
+00a9b: mov     [rsp+560h+var_530], rax
+00aa0: lea     rax, [rbp+460h+arg_8]
+00aa7: lea     r8, [rbp+460h+var_3F0]
+00aab: mov     [rsp+560h+var_538], rax
+00ab0: lea     rax, [rsp+560h+var_520]
+00ab5: lea     rdx, [rbp+460h+var_340]
+00abc: mov     r9d, r15d
+00abf: mov     rcx, r14
+00ac2: mov     [rsp+560h+var_540], rax
+00ac7: call    sub_10002868
+00acc: xor     eax, eax
+00ace: lea     r13d, [r15+7]
+00ad2: lea     rdi, [rbp+460h+arg_18]
+00ad9: mov     ecx, r13d
+00adc: mov     rdx, r14
+00adf: rep stosb
+00ae1: lea     rcx, [rbp+460h+arg_18]
+00ae8: call    sub_10000D94
+00aed: test    ebx, ebx
+00aef: jz      short loc_10000B59
+00af1: mov     r15, rsi
+00af4: lea     rdi, [rbp+460h+var_428]
+00af8: lea     esi, [r13-7]
+00afc: movzx   eax, word ptr [rdi]
+00aff: cmp     ax, 43h ; 'C'
+00b03: jz      short loc_10000B48
+00b05: mov     word ptr [rbp+460h+arg_18], ax
+00b0c: lea     rax, [rbp+460h+arg_0]
+00b13: lea     r8, [rbp+460h+var_3F0]
+00b17: mov     [rsp+560h+var_530], rax
+00b1c: lea     rax, [rbp+460h+arg_8]
+00b23: lea     rdx, [rbp+460h+var_340]
+00b2a: mov     [rsp+560h+var_538], rax
+00b2f: lea     rax, [rsp+560h+var_520]
+00b34: lea     rcx, [rbp+460h+arg_18]
+00b3b: mov     r9d, esi
+00b3e: mov     [rsp+560h+var_540], rax
+00b43: call    sub_10002868
+00b48: add     rdi, 2
+00b4c: sub     r15, rsi
+00b4f: jnz     short loc_10000AFC
+00b51: mov     esi, ebx
+00b53: mov     r15d, 1
+00b59: lea     rax, [rbp+460h+arg_0]
+00b60: lea     r8, [rbp+460h+var_3F0]
+00b64: lea     rdx, [rbp+460h+var_340]
+00b6b: mov     [rsp+560h+var_530], rax
+00b70: lea     rax, [rbp+460h+arg_8]
+00b77: xor     r9d, r9d
+00b7a: mov     [rsp+560h+var_538], rax
+00b7f: lea     rax, [rsp+560h+var_520]
+00b84: mov     rcx, r14
+00b87: mov     [rsp+560h+var_540], rax
+00b8c: call    sub_10002868
+00b91: xor     eax, eax
+00b93: lea     rdi, [rbp+460h+arg_18]
+00b9a: mov     rcx, r13
+00b9d: mov     rdx, r14
+00ba0: rep stosb
+00ba2: lea     rcx, [rbp+460h+arg_18]
+00ba9: call    sub_10000D94
+00bae: test    ebx, ebx
+00bb0: jz      short loc_10000C0B
+00bb2: lea     rdi, [rbp+460h+var_428]
+00bb6: movzx   eax, word ptr [rdi]
+00bb9: cmp     ax, 43h ; 'C'
+00bbd: jz      short loc_10000C02
+00bbf: mov     word ptr [rbp+460h+arg_18], ax
+00bc6: lea     rax, [rbp+460h+arg_0]
+00bcd: lea     r8, [rbp+460h+var_3F0]
+00bd1: mov     [rsp+560h+var_530], rax
+00bd6: lea     rax, [rbp+460h+arg_8]
+00bdd: lea     rdx, [rbp+460h+var_340]
+00be4: mov     [rsp+560h+var_538], rax
+00be9: lea     rax, [rsp+560h+var_520]
+00bee: lea     rcx, [rbp+460h+arg_18]
+00bf5: xor     r9d, r9d
+00bf8: mov     [rsp+560h+var_540], rax
+00bfd: call    sub_10002868
+00c02: add     rdi, 2
+00c06: sub     rsi, r15
+00c09: jnz     short loc_10000BB6
+00c0b: mov     rax, [rsp+560h+var_520]
+00c10: cmp     rax, 0F4240h
+00c16: jbe     short loc_10000C36
+00c18: mov     r9d, [rbp+460h+arg_0]
+00c1f: mov     r8d, [rbp+460h+arg_8]
+00c26: lea     rcx, [rbp+460h+var_3F0]
+00c2a: mov     edx, ebx
+00c2c: mov     [rsp+560h+var_540], rax
+00c31: call    sub_100036E4
+00c36: xor     edx, edx
+00c38: cmp     dword ptr ds:7FFE026Ch, 0Ah
+00c40: mov     cl, 20h ; ' '
+00c42: jz      short loc_10000C46
+00c44: mov     cl, 1Dh
+00c46: call    sub_10000E80
+00c4b: mov     rcx, [rsp+560h+var_518]
+00c50: xor     edx, edx
+00c52: call    rax
+00c54: add     rsp, 528h
+00c5b: pop     r15
+00c5d: pop     r14
+00c5f: pop     r13
+00c61: pop     r12
+00c63: pop     rdi
+00c64: pop     rsi
+00c65: pop     rbx
+00c66: pop     rbp
+00c67: retn
+00c68: mov     r10d, edx
+00c6b: mov     r11, rcx
+00c6e: mov     r9, r8
+00c71: mov     eax, 0CCCCCCCDh
+00c76: mul     r10d
+00c79: shr     edx, 3
+00c7c: lea     eax, [rdx+rdx*4]
+00c7f: add     eax, eax
+00c81: sub     r10d, eax
+00c84: mov     cl, [r10+r11]
+00c88: mov     r10d, edx
+00c8b: mov     [r9], cl
+00c8e: inc     r9
+00c91: test    edx, edx
+00c93: jnz     short loc_10000C71
+00c95: mov     [r9], dl
+00c98: lea     rdx, [r9-1]
+00c9c: jmp     short loc_10000CAE
+00c9e: mov     al, [r8]
+00ca1: mov     cl, [rdx]
+00ca3: mov     [rdx], al
+00ca5: dec     rdx
+00ca8: mov     [r8], cl
+00cab: inc     r8
+00cae: cmp     rdx, r8
+00cb1: ja      short loc_10000C9E
+00cb3: rep retn
+00cb5: int     3; Trap to Debugger
+00cb6: int     3; Trap to Debugger
+00cb7: int     3; Trap to Debugger
+00cb8: movzx   eax, word ptr [rcx]
+00cbb: mov     r10, rdx
+00cbe: mov     r8, rcx
+00cc1: test    ax, ax
+00cc4: jz      short loc_10000D0E
+00cc6: mov     r9, rdx
+00cc9: neg     r9
+00ccc: mov     rdx, r10
+00ccf: jmp     short loc_10000CF6
+00cd1: cmp     word ptr [rdx], 0
+00cd5: jz      short loc_10000D11
+00cd7: cmp     ax, [rdx]
+00cda: jz      short loc_10000CE9
+00cdc: movzx   ecx, word ptr [rdx]
+00cdf: movzx   eax, ax
+00ce2: sub     ecx, 20h ; ' '
+00ce5: cmp     eax, ecx
+00ce7: jnz     short loc_10000CFB
+00ce9: add     rdx, 2
+00ced: lea     rax, [r9+rdx]
+00cf1: movzx   eax, word ptr [rax+r8]
+00cf6: test    ax, ax
+00cf9: jnz     short loc_10000CD1
+00cfb: cmp     word ptr [rdx], 0
+00cff: jz      short loc_10000D11
+00d01: add     r8, 2
+00d05: movzx   eax, word ptr [r8]
+00d09: test    ax, ax
+00d0c: jnz     short loc_10000CCC
+00d0e: xor     eax, eax
+00d10: retn
+00d11: mov     rax, r8
+00d14: retn
+00d15: int     3; Trap to Debugger
+00d16: int     3; Trap to Debugger
+00d17: int     3; Trap to Debugger
+00d18: mov     r10, rcx
+00d1b: xor     r8d, r8d
+00d1e: mov     r9, rcx
+00d21: movzx   eax, word ptr [r9]
+00d25: add     r9, 2
+00d29: test    ax, ax
+00d2c: jnz     short loc_10000D21
+00d2e: sub     r9, rcx
+00d31: mov     r11d, 1
+00d37: sar     r9, 1
+00d3a: cmp     r9, r11
+00d3d: jz      short loc_10000D8D
+00d3f: mov     rcx, rdx
+00d42: movzx   eax, word ptr [rcx]
+00d45: add     rcx, 2
+00d49: test    ax, ax
+00d4c: jnz     short loc_10000D42
+00d4e: sub     rcx, rdx
+00d51: sar     rcx, 1
+00d54: cmp     rcx, r11
+00d57: jz      short loc_10000D8D
+00d59: movzx   ecx, word ptr [rdx]
+00d5c: movzx   eax, word ptr [r10]
+00d60: sub     eax, ecx
+00d62: jnz     short loc_10000D7C
+00d64: sub     r10, rdx
+00d67: test    cx, cx
+00d6a: jz      short loc_10000D7C
+00d6c: add     rdx, 2
+00d70: movzx   ecx, word ptr [rdx]
+00d73: movzx   eax, word ptr [r10+rdx]
+00d78: sub     eax, ecx
+00d7a: jz      short loc_10000D67
+00d7c: test    eax, eax
+00d7e: jns     short loc_10000D86
+00d80: or      r8d, 0FFFFFFFFh
+00d84: jmp     short loc_10000D8D
+00d86: cmovg   eax, r11d
+00d8a: mov     r8d, eax
+00d8d: mov     eax, r8d
+00d90: retn
+00d91: int     3; Trap to Debugger
+00d92: int     3; Trap to Debugger
+00d93: int     3; Trap to Debugger
+00d94: mov     r9, rcx
+00d97: mov     r8, rdx
+00d9a: movzx   eax, word ptr [r8]
+00d9e: add     r8, 2
+00da2: test    ax, ax
+00da5: jnz     short loc_10000D9A
+00da7: sub     r8, rdx
+00daa: sar     r8, 1
+00dad: dec     r8
+00db0: jz      short loc_10000DC5
+00db2: sub     rcx, rdx
+00db5: movzx   eax, word ptr [rdx]
+00db8: mov     [rcx+rdx], ax
+00dbc: lea     rdx, [rdx+2]
+00dc0: test    ax, ax
+00dc3: jnz     short loc_10000DB5
+00dc5: mov     rax, r9
+00dc8: retn
+00dc9: int     3; Trap to Debugger
+00dca: int     3; Trap to Debugger
+00dcb: int     3; Trap to Debugger
+00dcc: mov     r10, rcx
+00dcf: mov     r9, rcx
+00dd2: mov     r8, rdx
+00dd5: movzx   eax, word ptr [r8]
+00dd9: add     r8, 2
+00ddd: test    ax, ax
+00de0: jnz     short loc_10000DD5
+00de2: sub     r8, rdx
+00de5: sar     r8, 1
+00de8: dec     r8
+00deb: jz      short loc_10000E29
+00ded: movzx   eax, word ptr [rcx]
+00df0: add     rcx, 2
+00df4: test    ax, ax
+00df7: jnz     short loc_10000DED
+00df9: sub     rcx, r10
+00dfc: sar     rcx, 1
+00dff: dec     rcx
+00e02: jz      short loc_10000E29
+00e04: cmp     [r10], ax
+00e08: jz      short loc_10000E15
+00e0a: add     r9, 2
+00e0e: cmp     word ptr [r9], 0
+00e13: jnz     short loc_10000E0A
+00e15: sub     r9, rdx
+00e18: movzx   eax, word ptr [rdx]
+00e1b: mov     [r9+rdx], ax
+00e20: lea     rdx, [rdx+2]
+00e24: test    ax, ax
+00e27: jnz     short loc_10000E18
+00e29: mov     rax, r10
+00e2c: retn
+00e2d: int     3; Trap to Debugger
+00e2e: int     3; Trap to Debugger
+00e2f: int     3; Trap to Debugger
+00e30: mov     r10, rcx
+00e33: mov     r9, rcx
+00e36: mov     r8, rdx
+00e39: mov     al, [r8]
+00e3c: inc     r8
+00e3f: test    al, al
+00e41: jnz     short loc_10000E39
+00e43: sub     r8, rdx
+00e46: dec     r8
+00e49: jz      short loc_10000E7A
+00e4b: mov     al, [rcx]
+00e4d: inc     rcx
+00e50: test    al, al
+00e52: jnz     short loc_10000E4B
+00e54: sub     rcx, r10
+00e57: dec     rcx
+00e5a: jz      short loc_10000E7A
+00e5c: cmp     [r10], al
+00e5f: jz      short loc_10000E6A
+00e61: inc     r9
+00e64: cmp     byte ptr [r9], 0
+00e68: jnz     short loc_10000E61
+00e6a: sub     r9, rdx
+00e6d: mov     al, [rdx]
+00e6f: mov     [r9+rdx], al
+00e73: inc     rdx
+00e76: test    al, al
+00e78: jnz     short loc_10000E6D
+00e7a: mov     rax, r10
+00e7d: retn
+00e7e: int     3; Trap to Debugger
+00e7f: int     3; Trap to Debugger
+00e80: mov     rax, rsp
+00e83: mov     [rax+8], rbx
+00e87: mov     [rax+10h], rdi
+00e8b: push    rbp
+00e8c: mov     rbp, rsp
+00e8f: sub     rsp, 40h
+00e93: and     [rbp+arg_10], 0
+00e98: mov     dil, cl
+00e9b: mov     [rbp+arg_18], 0Bh
+00ea3: or      rcx, 0FFFFFFFFFFFFFFFFh
+00ea7: xor     r8d, r8d
+00eaa: cmp     dword ptr ds:7FFE026Ch, 0Ah
+00eb2: mov     bl, dl
+00eb4: mov     dword ptr [rax-20h], 40h ; '@'
+00ebb: mov     [rbp+var_10], 0B8D18B4Ch
+00ec2: mov     [rbp+var_C], 0
+00ec9: mov     [rbp+var_8], 50Fh
+00ecf: mov     [rbp+var_6], 0C3h
+00ed3: lea     r9, [rbp+arg_18]
+00ed7: lea     rdx, [rbp+arg_10]
+00edb: mov     dword ptr [rax-28h], 1000h
+00ee2: jnz     short loc_10000EEB
+00ee4: call    sub_10003A86
+00ee9: jmp     short loc_10000EF0
+00eeb: call    sub_10003A91
+00ef0: mov     rcx, [rbp+arg_10]
+00ef4: xor     edx, edx
+00ef6: lea     r8, [rbp+var_10]
+00efa: cmp     edx, 4
+00efd: jnz     short loc_10000F04
+00eff: mov     [rcx], dil
+00f02: jmp     short loc_10000F16
+00f04: test    bl, bl
+00f06: jz      short loc_10000F11
+00f08: cmp     edx, 5
+00f0b: jnz     short loc_10000F11
+00f0d: mov     [rcx], bl
+00f0f: jmp     short loc_10000F16
+00f11: mov     al, [r8]
+00f14: mov     [rcx], al
+00f16: inc     edx
+00f18: inc     rcx
+00f1b: inc     r8
+00f1e: cmp     edx, 0Bh
+00f21: jb      short loc_10000EFA
+00f23: mov     rax, [rbp+arg_10]
+00f27: mov     rbx, [rsp+40h+arg_0]
+00f2c: mov     rdi, [rsp+40h+arg_8]
+00f31: add     rsp, 40h
+00f35: pop     rbp
+00f36: retn
+00f37: int     3; Trap to Debugger
+00f38: mov     [rsp-8+arg_0], rbx
+00f3d: mov     [rsp-8+arg_10], rsi
+00f42: push    rbp
+00f43: push    rdi
+00f44: push    r12
+00f46: push    r14
+00f48: push    r15
+00f4a: lea     rbp, [rsp-450h]
+00f52: sub     rsp, 550h
+00f59: xor     ebx, ebx
+00f5b: or      r15, 0FFFFFFFFFFFFFFFFh
+00f5f: mov     r14d, 24A5h
+00f65: mov     rdi, rdx
+00f68: mov     [rbp+470h+arg_8], r15
+00f6f: mov     [rbp+470h+arg_18], rbx
+00f76: mov     [rsp+570h+var_4F8], rbx
+00f7b: mov     [rsp+570h+var_500], rbx
+00f80: mov     [rsp+570h+var_508], r14
+00f85: mov     [rsp+570h+var_510], r14
+00f8a: xor     edx, edx
+00f8c: cmp     dword ptr ds:7FFE026Ch, 0Ah
+00f94: mov     rsi, rcx
+00f97: mov     cl, 4Ah ; 'J'
+00f99: jz      short loc_10000F9D
+00f9b: mov     cl, 47h ; 'G'
+00f9d: call    sub_10000E80
+00fa2: mov     r12d, 40h ; '@'
+00fa8: mov     [rsp+570h+var_540], rbx
+00fad: lea     r9, [rsp+570h+var_508]
+00fb2: lea     rcx, [rbp+470h+arg_18]
+00fb9: lea     edx, [r12-32h]
+00fbe: xor     r8d, r8d
+00fc1: mov     dword ptr [rsp+570h+var_548], 8000000h
+00fc9: mov     dword ptr [rsp+570h+var_550], r12d
+00fce: call    rax
+00fd0: xor     edx, edx
+00fd2: cmp     dword ptr ds:7FFE026Ch, 0Ah
+00fda: mov     cl, 28h ; '('
+00fdc: jz      short loc_10000FE0
+00fde: mov     cl, 25h ; '%'
+00fe0: call    sub_10000E80
+00fe5: mov     [rsp+570h+var_528], r12d
+00fea: mov     [rsp+570h+var_530], ebx
+00fee: mov     [rsp+570h+var_538], 2
+00ff6: lea     rcx, [rsp+570h+var_510]
+00ffb: lea     r8, [rsp+570h+var_4F8]
+01000: mov     [rsp+570h+var_540], rcx
+01005: mov     rcx, [rbp+470h+arg_18]
+0100c: xor     r9d, r9d
+0100f: mov     rdx, r15
+01012: mov     [rsp+570h+var_548], rbx
+01017: mov     [rsp+570h+var_550], rbx
+0101c: call    rax
+0101e: mov     rdx, [rsp+570h+var_4F8]
+01023: mov     r8, r14
+01026: mov     al, [rdi]
+01028: inc     rdi
+0102b: mov     [rdx], al
+0102d: inc     rdx
+01030: dec     r8
+01033: jnz     short loc_10001026
+01035: xor     edx, edx
+01037: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0103f: mov     cl, 28h ; '('
+01041: jz      short loc_10001045
+01043: mov     cl, 25h ; '%'
+01045: call    sub_10000E80
+0104a: mov     [rsp+570h+var_528], r12d
+0104f: mov     [rsp+570h+var_530], ebx
+01053: mov     [rsp+570h+var_538], 2
+0105b: lea     rcx, [rsp+570h+var_510]
+01060: lea     r8, [rsp+570h+var_500]
+01065: mov     [rsp+570h+var_540], rcx
+0106a: mov     rcx, [rbp+470h+arg_18]
+01071: xor     r9d, r9d
+01074: mov     rdx, rsi
+01077: mov     [rsp+570h+var_548], rbx
+0107c: mov     [rsp+570h+var_550], r14
+01081: call    rax
+01083: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0108b: mov     cl, bl
+0108d: mov     edi, 2800h
+01092: mov     r12d, 3AD7h
+01098: mov     r15d, 3839h
+0109e: mov     r14d, 295Ah
+010a4: jnz     loc_10001154
+010aa: mov     eax, ds:7FFE0260h
+010b1: cmp     eax, edi
+010b3: jnz     short loc_100010BC
+010b5: mov     cl, 0B3h
+010b7: jmp     loc_10001156
+010bc: cmp     eax, r14d
+010bf: jnz     short loc_100010C8
+010c1: mov     cl, 0B4h
+010c3: jmp     loc_10001156
+010c8: cmp     eax, r15d
+010cb: jnz     short loc_100010D4
+010cd: mov     cl, 0B6h
+010cf: jmp     loc_10001156
+010d4: cmp     eax, r12d
+010d7: jnz     short loc_100010DD
+010d9: mov     cl, 0B9h
+010db: jmp     short loc_10001156
+010dd: cmp     eax, 3FABh
+010e2: jnz     short loc_100010E8
+010e4: mov     cl, 0BAh
+010e6: jmp     short loc_10001156
+010e8: cmp     eax, 42EEh
+010ed: jnz     short loc_100010F3
+010ef: mov     cl, 0BBh
+010f1: jmp     short loc_10001156
+010f3: cmp     eax, 4563h
+010f8: jnz     short loc_100010FE
+010fa: mov     cl, 0BCh
+010fc: jmp     short loc_10001156
+010fe: cmp     eax, 47BAh
+01103: jz      short loc_1000110C
+01105: cmp     eax, 47BBh
+0110a: jnz     short loc_10001110
+0110c: mov     cl, 0BDh
+0110e: jmp     short loc_10001156
+01110: cmp     eax, 4A61h
+01115: jz      short loc_1000112C
+01117: cmp     eax, 4A62h
+0111c: jz      short loc_1000112C
+0111e: cmp     eax, 4A63h
+01123: jz      short loc_1000112C
+01125: cmp     eax, 4A64h
+0112a: jnz     short loc_10001130
+0112c: mov     cl, 0C1h
+0112e: jmp     short loc_10001156
+01130: cmp     eax, 55F0h
+01135: jnz     short loc_1000113B
+01137: mov     cl, 0C5h
+01139: jmp     short loc_10001156
+0113b: cmp     eax, 57DEh
+01140: jz      short loc_10001150
+01142: cmp     eax, 57F6h
+01147: jz      short loc_10001150
+01149: cmp     eax, 581Dh
+0114e: jnz     short loc_10001156
+01150: mov     cl, 0C6h
+01152: jmp     short loc_10001156
+01154: mov     cl, 0A5h
+01156: xor     edx, edx
+01158: call    sub_10000E80
+0115d: mov     [rsp+570h+var_520], rbx
+01162: mov     [rsp+570h+var_528], ebx
+01166: mov     [rsp+570h+var_530], ebx
+0116a: mov     [rsp+570h+var_538], ebx
+0116e: mov     dword ptr [rsp+570h+var_540], 1
+01176: lea     rcx, [rbp+470h+arg_8]
+0117d: mov     r9, rsi
+01180: xor     r8d, r8d
+01183: mov     edx, 1FFFFFh
+01188: mov     [rsp+570h+var_548], rbx
+0118d: mov     [rsp+570h+var_550], rbx
+01192: call    rax
+01194: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0119c: mov     cl, bl
+0119e: jnz     loc_1000124E
+011a4: mov     eax, ds:7FFE0260h
+011ab: cmp     eax, edi
+011ad: jnz     short loc_100011B6
+011af: mov     cl, 0E3h
+011b1: jmp     loc_10001250
+011b6: cmp     eax, r14d
+011b9: jnz     short loc_100011C2
+011bb: mov     cl, 0E4h
+011bd: jmp     loc_10001250
+011c2: cmp     eax, r15d
+011c5: jnz     short loc_100011CE
+011c7: mov     cl, 0E6h
+011c9: jmp     loc_10001250
+011ce: cmp     eax, r12d
+011d1: jnz     short loc_100011D7
+011d3: mov     cl, 0E9h
+011d5: jmp     short loc_10001250
+011d7: cmp     eax, 3FABh
+011dc: jnz     short loc_100011E2
+011de: mov     cl, 0EAh
+011e0: jmp     short loc_10001250
+011e2: cmp     eax, 42EEh
+011e7: jnz     short loc_100011ED
+011e9: mov     cl, 0EBh
+011eb: jmp     short loc_10001250
+011ed: cmp     eax, 4563h
+011f2: jnz     short loc_100011F8
+011f4: mov     cl, 0ECh
+011f6: jmp     short loc_10001250
+011f8: cmp     eax, 47BAh
+011fd: jz      short loc_10001206
+011ff: cmp     eax, 47BBh
+01204: jnz     short loc_1000120A
+01206: mov     cl, 0EDh
+01208: jmp     short loc_10001250
+0120a: cmp     eax, 4A61h
+0120f: jz      short loc_10001226
+01211: cmp     eax, 4A62h
+01216: jz      short loc_10001226
+01218: cmp     eax, 4A63h
+0121d: jz      short loc_10001226
+0121f: cmp     eax, 4A64h
+01224: jnz     short loc_1000122A
+01226: mov     cl, 0F2h
+01228: jmp     short loc_10001250
+0122a: cmp     eax, 55F0h
+0122f: jnz     short loc_10001235
+01231: mov     cl, 0F7h
+01233: jmp     short loc_10001250
+01235: cmp     eax, 57DEh
+0123a: jz      short loc_1000124A
+0123c: cmp     eax, 57F6h
+01241: jz      short loc_1000124A
+01243: cmp     eax, 581Dh
+01248: jnz     short loc_10001250
+0124a: mov     cl, 0F8h
+0124c: jmp     short loc_10001250
+0124e: mov     cl, 0CAh
+01250: xor     edx, edx
+01252: mov     [rbp+470h+var_4C0], 100002h
+01259: call    sub_10000E80
+0125e: mov     rcx, [rbp+470h+arg_8]
+01265: lea     rdx, [rbp+470h+var_4F0]
+01269: call    rax
+0126b: mov     rax, [rsp+570h+var_500]
+01270: mov     [rbp+470h+var_470], rax
+01274: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0127c: jnz     loc_1000132C
+01282: mov     eax, ds:7FFE0260h
+01289: cmp     eax, edi
+0128b: jnz     short loc_10001294
+0128d: mov     bl, 6Fh ; 'o'
+0128f: jmp     loc_1000132E
+01294: cmp     eax, r14d
+01297: jnz     short loc_100012A0
+01299: mov     bl, 72h ; 'r'
+0129b: jmp     loc_1000132E
+012a0: cmp     eax, r15d
+012a3: jnz     short loc_100012AC
+012a5: mov     bl, 78h ; 'x'
+012a7: jmp     loc_1000132E
+012ac: cmp     eax, r12d
+012af: jnz     short loc_100012B5
+012b1: mov     bl, 7Eh ; '~'
+012b3: jmp     short loc_1000132E
+012b5: cmp     eax, 3FABh
+012ba: jnz     short loc_100012C0
+012bc: mov     bl, 81h
+012be: jmp     short loc_1000132E
+012c0: cmp     eax, 42EEh
+012c5: jnz     short loc_100012CB
+012c7: mov     bl, 83h
+012c9: jmp     short loc_1000132E
+012cb: cmp     eax, 4563h
+012d0: jnz     short loc_100012D6
+012d2: mov     bl, 84h
+012d4: jmp     short loc_1000132E
+012d6: cmp     eax, 47BAh
+012db: jz      short loc_100012E4
+012dd: cmp     eax, 47BBh
+012e2: jnz     short loc_100012E8
+012e4: mov     bl, 85h
+012e6: jmp     short loc_1000132E
+012e8: cmp     eax, 4A61h
+012ed: jz      short loc_10001304
+012ef: cmp     eax, 4A62h
+012f4: jz      short loc_10001304
+012f6: cmp     eax, 4A63h
+012fb: jz      short loc_10001304
+012fd: cmp     eax, 4A64h
+01302: jnz     short loc_10001308
+01304: mov     bl, 8Bh
+01306: jmp     short loc_1000132E
+01308: cmp     eax, 55F0h
+0130d: jnz     short loc_10001313
+0130f: mov     bl, 94h
+01311: jmp     short loc_1000132E
+01313: cmp     eax, 57DEh
+01318: jz      short loc_10001328
+0131a: cmp     eax, 57F6h
+0131f: jz      short loc_10001328
+01321: cmp     eax, 581Dh
+01326: jnz     short loc_1000132E
+01328: mov     bl, 97h
+0132a: jmp     short loc_1000132E
+0132c: mov     bl, 50h ; 'P'
+0132e: mov     dl, 1
+01330: mov     cl, bl
+01332: call    sub_10000E80
+01337: mov     rcx, [rbp+470h+arg_8]
+0133e: lea     rdx, [rbp+470h+var_4F0]
+01342: call    rax
+01344: xor     edx, edx
+01346: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0134e: mov     cl, 52h ; 'R'
+01350: jz      short loc_10001354
+01352: mov     cl, 4Fh ; 'O'
+01354: call    sub_10000E80
+01359: mov     rcx, [rbp+470h+arg_8]
+01360: xor     edx, edx
+01362: call    rax
+01364: lea     r11, [rsp+570h+var_20]
+0136c: mov     rbx, [r11+30h]
+01370: mov     rsi, [r11+40h]
+01374: mov     rsp, r11
+01377: pop     r15
+01379: pop     r14
+0137b: pop     r12
+0137d: pop     rdi
+0137e: pop     rbp
+0137f: retn
+01380: push    rbx
+01382: sub     rsp, 20h
+01386: xor     edx, edx
+01388: cmp     dword ptr ds:7FFE026Ch, 0Ah
+01390: mov     rbx, rcx
+01393: mov     cl, 0Fh
+01395: jz      short loc_10001399
+01397: mov     cl, 0Ch
+01399: call    sub_10000E80
+0139e: mov     rcx, rbx
+013a1: add     rsp, 20h
+013a5: pop     rbx
+013a6: jmp     rax
+013a9: int     3; Trap to Debugger
+013aa: int     3; Trap to Debugger
+013ab: int     3; Trap to Debugger
+013ac: push    rbp
+013ae: push    rbx
+013af: push    rsi
+013b0: push    rdi
+013b1: push    r12
+013b3: push    r14
+013b5: push    r15
+013b7: lea     rbp, [rsp-27h]
+013bc: sub     rsp, 0A0h
+013c3: xor     ebx, ebx
+013c5: movzx   r15d, cx
+013c9: mov     [rbp+57h+arg_18], rbx
+013cd: mov     [rbp+57h+arg_10], rbx
+013d1: call    sub_1000B223
+013d6: or      rsi, 0FFFFFFFFFFFFFFFFh
+013da: lea     r12d, [rbx+10h]
+013de: xor     r8d, r8d
+013e1: mov     [rbp+57h+arg_8], r12
+013e5: cmp     dword ptr ds:7FFE026Ch, 0Ah
+013ed: mov     [rsp+0D0h+var_A8], 4
+013f5: mov     r14, rax
+013f8: lea     r9, [rbp+57h+arg_8]
+013fc: lea     rdx, [rbp+57h+arg_10]
+01400: mov     [rsp+0D0h+var_B0], 1000h
+01408: mov     rcx, rsi
+0140b: jnz     short loc_10001414
+0140d: call    sub_10003A86
+01412: jmp     short loc_10001419
+01414: call    sub_10003A91
+01419: test    eax, eax
+0141b: jns     short loc_10001424
+0141d: xor     eax, eax
+0141f: jmp     loc_1000159B
+01424: mov     r11, [rbp+57h+arg_10]
+01428: mov     rcx, [rbp+57h+arg_8]
+0142c: xor     eax, eax
+0142e: mov     rdi, r11
+01431: mov     rdx, r14
+01434: rep stosb
+01436: mov     rcx, r11
+01439: call    sub_10000D94
+0143e: lea     rdx, [r14+0Ah]
+01442: mov     rcx, r11
+01445: call    sub_10000DCC
+0144a: mov     [r11+8], r15w
+0144f: xor     eax, eax
+01451: lea     rdi, [rbp+57h+var_98]
+01455: mov     rcx, r12
+01458: mov     [rbp+57h+var_88], 10000Eh
+0145f: rep stosb
+01461: lea     rax, [rbp+57h+var_88]
+01465: mov     [rbp+57h+var_80], r11
+01469: mov     [rbp+57h+var_50], rax
+0146d: mov     [rbp+57h+var_60], 30h ; '0'
+01474: mov     [rbp+57h+var_58], rbx
+01478: mov     [rbp+57h+var_48], 40h ; '@'
+0147f: mov     [rbp+57h+var_40], rbx
+01483: mov     [rbp+57h+var_38], rbx
+01487: xor     edx, edx
+01489: cmp     dword ptr ds:7FFE026Ch, 0Ah
+01491: mov     cl, 33h ; '3'
+01493: jz      short loc_10001497
+01495: mov     cl, 30h ; '0'
+01497: call    sub_10000E80
+0149c: lea     r9, [rbp+57h+var_98]
+014a0: lea     r8, [rbp+57h+var_60]
+014a4: lea     rcx, [rbp+57h+arg_18]
+014a8: mov     r14d, 1
+014ae: mov     edx, 100080h
+014b3: mov     [rsp+0D0h+var_A8], 21h ; '!'
+014bb: mov     [rsp+0D0h+var_B0], r14d
+014c0: call    rax
+014c2: test    eax, eax
+014c4: js      loc_10001572
+014ca: xor     eax, eax
+014cc: lea     rdi, [rbp+57h+var_98]
+014d0: mov     rcx, r12
+014d3: rep stosb
+014d5: xor     edx, edx
+014d7: cmp     dword ptr ds:7FFE026Ch, 0Ah
+014df: mov     cl, 49h ; 'I'
+014e1: jz      short loc_100014E5
+014e3: mov     cl, 46h ; 'F'
+014e5: call    sub_10000E80
+014ea: mov     rcx, [rbp+57h+arg_18]
+014ee: lea     r8, [rbp+57h+var_A0]
+014f2: lea     rdx, [rbp+57h+var_98]
+014f6: mov     r9d, 8
+014fc: mov     [rsp+0D0h+var_B0], 4
+01504: call    rax
+01506: test    eax, eax
+01508: js      loc_1000141D
+0150e: mov     eax, [rbp+57h+var_9C]
+01511: test    al, 2
+01513: jnz     loc_1000141D
+01519: test    al, 4
+0151b: jnz     loc_1000141D
+01521: test    al, 8
+01523: jnz     loc_1000141D
+01529: cmp     [rbp+57h+var_A0], 7
+0152d: jnz     loc_1000141D
+01533: xor     edx, edx
+01535: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0153d: mov     cl, 49h ; 'I'
+0153f: jz      short loc_10001543
+01541: mov     cl, 46h ; 'F'
+01543: call    sub_10000E80
+01548: mov     rcx, [rbp+57h+arg_18]
+0154c: lea     r8, [rbp+57h+var_78]
+01550: lea     rdx, [rbp+57h+var_98]
+01554: mov     r9d, 220h
+0155a: mov     [rsp+0D0h+var_B0], r14d
+0155f: call    rax
+01561: mov     rcx, [rbp+57h+arg_18]
+01565: mov     edi, eax
+01567: call    sub_10001380
+0156c: test    edi, edi
+0156e: cmovns  ebx, [rbp+57h+var_70]
+01572: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0157a: mov     r9d, 8000h
+01580: lea     r8, [rbp+57h+arg_8]
+01584: lea     rdx, [rbp+57h+arg_10]
+01588: mov     rcx, rsi
+0158b: jnz     short loc_10001594
+0158d: call    sub_10003A9C
+01592: jmp     short loc_10001599
+01594: call    sub_10003AA7
+01599: mov     eax, ebx
+0159b: add     rsp, 0A0h
+015a2: pop     r15
+015a4: pop     r14
+015a6: pop     r12
+015a8: pop     rdi
+015a9: pop     rsi
+015aa: pop     rbx
+015ab: pop     rbp
+015ac: retn
+015ad: int     3; Trap to Debugger
+015ae: int     3; Trap to Debugger
+015af: int     3; Trap to Debugger
+015b0: mov     [rsp+arg_8], rbx
+015b5: mov     [rsp+arg_10], rbp
+015ba: mov     [rsp+arg_18], rsi
+015bf: push    rdi
+015c0: push    r14
+015c2: push    r15
+015c4: sub     rsp, 40h
+015c8: mov     esi, ecx
+015ca: mov     ecx, 70C084FFh
+015cf: mov     edi, edx
+015d1: xor     ebx, ebx
+015d3: call    sub_10000008
+015d8: xor     bpl, bpl
+015db: mov     r14, rax
+015de: test    edi, edi
+015e0: jz      short loc_10001656
+015e2: mov     r15d, 7FFE0320h
+015e8: mov     rax, [r15]
+015eb: mov     [rsp+58h+var_38], rax
+015f0: mov     rax, [r15+8]
+015f4: mov     [rsp+58h+var_30], rax
+015f9: mov     rax, [r15+10h]
+015fd: mov     [rsp+58h+var_28], rax
+01602: mov     eax, dword ptr [rsp+58h+var_38]
+01606: mov     [rsp+58h+arg_0], eax
+0160a: test    eax, eax
+0160c: jnz     short loc_1000161E
+0160e: mov     ecx, 6BCED369h
+01613: call    sub_10000008
+01618: call    rax
+0161a: mov     [rsp+58h+arg_0], eax
+0161e: lea     rcx, [rsp+58h+arg_0]
+01623: call    r14
+01626: lea     rcx, [rsp+58h+arg_0]
+0162b: mov     [rsp+58h+arg_0], eax
+0162f: call    r14
+01632: inc     bpl
+01635: mov     ecx, eax
+01637: mov     eax, 80808081h
+0163c: mul     ecx
+0163e: shr     edx, 7
+01641: imul    edx, 0FFh
+01647: sub     ecx, edx
+01649: movzx   ecx, cl
+0164c: add     ebx, ecx
+0164e: movzx   ecx, bpl
+01652: cmp     ecx, edi
+01654: jb      short loc_100015E8
+01656: mov     rbp, [rsp+58h+arg_10]
+0165b: mov     eax, ebx
+0165d: mov     rbx, [rsp+58h+arg_8]
+01662: xor     edx, edx
+01664: div     esi
+01666: mov     rsi, [rsp+58h+arg_18]
+0166b: mov     al, dl
+0166d: add     rsp, 40h
+01671: pop     r15
+01673: pop     r14
+01675: pop     rdi
+01676: retn
+01677: int     3; Trap to Debugger
+01678: mov     [rsp-8+arg_8], rbx
+0167d: push    rbp
+0167e: push    rsi
+0167f: push    rdi
+01680: push    r12
+01682: push    r13
+01684: push    r14
+01686: push    r15
+01688: lea     rbp, [rsp-27h]
+0168d: sub     rsp, 0B0h
+01694: xor     ebx, ebx
+01696: mov     r13, rdx
+01699: mov     r15, rcx
+0169c: mov     [rbp+57h+var_98], rbx
+016a0: mov     [rbp+57h+arg_10], rbx
+016a4: mov     [rbp+57h+var_A0], rbx
+016a8: mov     [rbp+57h+var_A8], rbx
+016ac: call    sub_1000B223
+016b1: mov     rdi, r15
+016b4: mov     [rbp+57h+var_90], rax
+016b8: lea     eax, [rbx+2]
+016bb: movzx   ecx, word ptr [rdi]
+016be: add     rdi, rax
+016c1: test    cx, cx
+016c4: jnz     short loc_100016BB
+016c6: sub     rdi, r15
+016c9: or      rbx, 0FFFFFFFFFFFFFFFFh
+016cd: mov     esi, 4
+016d2: sar     rdi, 1
+016d5: mov     r14d, 1000h
+016db: xor     r8d, r8d
+016de: lea     r12, ds:8[rdi*2]
+016e6: mov     [rsp+0E0h+var_B8], esi
+016ea: lea     r9, [rbp+57h+var_B0]
+016ee: mov     [rbp+57h+var_B0], r12
+016f2: cmp     dword ptr ds:7FFE026Ch, 0Ah
+016fa: lea     rdx, [rbp+57h+var_A0]
+016fe: mov     rcx, rbx
+01701: mov     [rsp+0E0h+var_C0], r14d
+01706: jnz     short loc_1000170F
+01708: call    sub_10003A86
+0170d: jmp     short loc_10001714
+0170f: call    sub_10003A91
+01714: test    eax, eax
+01716: jns     short loc_1000171F
+01718: xor     eax, eax
+0171a: jmp     loc_10001994
+0171f: mov     r11, [rbp+57h+var_A0]
+01723: mov     rcx, [rbp+57h+var_B0]
+01727: mov     rdx, [rbp+57h+var_90]
+0172b: xor     eax, eax
+0172d: mov     rdi, r11
+01730: rep stosb
+01732: mov     rcx, r11
+01735: call    sub_10000D94
+0173a: mov     rdx, r15
+0173d: mov     rcx, r11
+01740: call    sub_10000DCC
+01745: movzx   eax, r12w
+01749: mov     r15d, 2
+0174f: sub     ax, r15w
+01753: lea     rdi, [rbp+57h+var_78]
+01757: mov     [rbp+57h+var_86], r12w
+0175c: mov     [rbp+57h+var_88], ax
+01760: xor     eax, eax
+01762: mov     [rbp+57h+var_80], r11
+01766: lea     ecx, [rax+10h]
+01769: mov     [rbp+57h+var_68], 30h ; '0'
+01770: mov     [rbp+57h+var_50], 40h ; '@'
+01777: rep stosb
+01779: xor     edi, edi
+0177b: lea     rax, [rbp+57h+var_88]
+0177f: mov     [rbp+57h+var_58], rax
+01783: mov     [rbp+57h+var_60], rdi
+01787: mov     [rbp+57h+var_48], rdi
+0178b: mov     [rbp+57h+var_40], rdi
+0178f: xor     edx, edx
+01791: cmp     dword ptr ds:7FFE026Ch, 0Ah
+01799: mov     cl, 33h ; '3'
+0179b: jz      short loc_1000179F
+0179d: mov     cl, 30h ; '0'
+0179f: call    sub_10000E80
+017a4: lea     r9, [rbp+57h+var_78]
+017a8: lea     r8, [rbp+57h+var_68]
+017ac: lea     rcx, [rbp+57h+var_98]
+017b0: mov     edx, 110080h
+017b5: mov     [rsp+0E0h+var_B8], 20h ; ' '
+017bd: mov     [rsp+0E0h+var_C0], 7
+017c5: call    rax
+017c7: test    eax, eax
+017c9: js      loc_10001718
+017cf: mov     rcx, r13
+017d2: movzx   eax, word ptr [rcx]
+017d5: add     rcx, r15
+017d8: test    ax, ax
+017db: jnz     short loc_100017D2
+017dd: sub     rcx, r13
+017e0: xor     r8d, r8d
+017e3: mov     [rsp+0E0h+var_B8], esi
+017e7: sar     rcx, 1
+017ea: lea     r9, [rbp+57h+arg_18]
+017ee: lea     rdx, [rbp+57h+var_A8]
+017f2: lea     r12, ds:8[rcx*2]
+017fa: mov     rcx, rbx
+017fd: mov     [rsp+0E0h+var_C0], r14d
+01802: mov     [rbp+57h+arg_18], r12
+01806: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0180e: jnz     short loc_10001817
+01810: call    sub_10003A86
+01815: jmp     short loc_1000181C
+01817: call    sub_10003A91
+0181c: test    eax, eax
+0181e: js      loc_10001718
+01824: mov     r15, [rbp+57h+var_A8]
+01828: mov     rcx, [rbp+57h+arg_18]
+0182c: mov     rdx, [rbp+57h+var_90]
+01830: xor     eax, eax
+01832: mov     rdi, r15
+01835: rep stosb
+01837: mov     rcx, r15
+0183a: call    sub_10000D94
+0183f: mov     rdx, r13
+01842: mov     rcx, r15
+01845: call    sub_10000DCC
+0184a: sub     r12w, 2
+0184f: xor     r8d, r8d
+01852: movzx   r13d, r12w
+01856: mov     [rsp+0E0h+var_B8], esi
+0185a: lea     r9, [rbp+57h+arg_0]
+0185e: lea     rax, [r13+18h]
+01862: lea     rdx, [rbp+57h+arg_10]
+01866: mov     rcx, rbx
+01869: mov     [rbp+57h+arg_0], rax
+0186d: cmp     dword ptr ds:7FFE026Ch, 0Ah
+01875: mov     [rsp+0E0h+var_C0], r14d
+0187a: jnz     short loc_10001883
+0187c: call    sub_10003A86
+01881: jmp     short loc_10001888
+01883: call    sub_10003A91
+01888: xor     r8d, r8d
+0188b: test    eax, eax
+0188d: js      loc_10001718
+01893: mov     rsi, [rbp+57h+arg_10]
+01897: mov     rcx, [rbp+57h+arg_0]
+0189b: xor     eax, eax
+0189d: mov     rdi, rsi
+018a0: lea     rdx, [rsi+14h]
+018a4: rep stosb
+018a6: test    r13, r13
+018a9: jz      short loc_100018BC
+018ab: sub     r15, rdx
+018ae: mov     al, [r15+rdx]
+018b2: mov     [rdx], al
+018b4: inc     rdx
+018b7: dec     r13
+018ba: jnz     short loc_100018AE
+018bc: xor     eax, eax
+018be: mov     [rsi], r8b
+018c1: mov     [rsi+8], r8
+018c5: lea     rdi, [rbp+57h+var_78]
+018c9: lea     ecx, [rax+10h]
+018cc: movzx   r14d, r12w
+018d0: mov     [rsi+10h], r14d
+018d4: rep stosb
+018d6: lea     r15d, [rax+0Ah]
+018da: xor     edx, edx
+018dc: mov     cl, 27h ; '''
+018de: cmp     ds:7FFE026Ch, r15d
+018e6: jz      short loc_100018EA
+018e8: mov     cl, 24h ; '$'
+018ea: call    sub_10000E80
+018ef: mov     rcx, [rbp+57h+var_98]
+018f3: lea     r9d, [r14+18h]
+018f7: lea     rdx, [rbp+57h+var_78]
+018fb: mov     r8, rsi
+018fe: mov     [rsp+0E0h+var_C0], r15d
+01903: call    rax
+01905: test    eax, eax
+01907: js      loc_10001718
+0190d: mov     rcx, [rbp+57h+var_98]
+01911: call    sub_10001380
+01916: test    eax, eax
+01918: js      loc_10001718
+0191e: mov     edi, 8000h
+01923: lea     r8, [rbp+57h+arg_0]
+01927: lea     rdx, [rbp+57h+arg_10]
+0192b: mov     rcx, rbx
+0192e: mov     r9d, edi
+01931: cmp     ds:7FFE026Ch, r15d
+01939: jnz     short loc_10001942
+0193b: call    sub_10003A9C
+01940: jmp     short loc_10001947
+01942: call    sub_10003AA7
+01947: mov     r9d, edi
+0194a: lea     r8, [rbp+57h+arg_18]
+0194e: lea     rdx, [rbp+57h+var_A8]
+01952: mov     rcx, rbx
+01955: cmp     ds:7FFE026Ch, r15d
+0195d: jnz     short loc_10001966
+0195f: call    sub_10003A9C
+01964: jmp     short loc_1000196B
+01966: call    sub_10003AA7
+0196b: mov     r9d, edi
+0196e: lea     r8, [rbp+57h+var_B0]
+01972: lea     rdx, [rbp+57h+var_A0]
+01976: mov     rcx, rbx
+01979: cmp     ds:7FFE026Ch, r15d
+01981: jnz     short loc_1000198A
+01983: call    sub_10003A9C
+01988: jmp     short loc_1000198F
+0198a: call    sub_10003AA7
+0198f: mov     eax, 1
+01994: mov     rbx, [rsp+0E0h+arg_8]
+0199c: add     rsp, 0B0h
+019a3: pop     r15
+019a5: pop     r14
+019a7: pop     r13
+019a9: pop     r12
+019ab: pop     rdi
+019ac: pop     rsi
+019ad: pop     rbp
+019ae: retn
+019af: int     3; Trap to Debugger
+019b0: mov     [rsp-8+arg_0], rbx
+019b5: push    rbp
+019b6: push    rsi
+019b7: push    rdi
+019b8: push    r12
+019ba: push    r13
+019bc: push    r14
+019be: push    r15
+019c0: lea     rbp, [rsp-120h]
+019c8: sub     rsp, 220h
+019cf: xor     eax, eax
+019d1: mov     r13, rcx
+019d4: xor     ecx, ecx
+019d6: mov     [rbp+150h+var_E0], rax
+019da: mov     [rbp+150h+var_F0], rax
+019de: mov     [rbp+150h+var_190], rax
+019e2: lea     eax, [rcx+1]
+019e5: mov     [rbp+150h+var_148], rcx
+019e9: mov     [rbp+150h+var_150], rcx
+019ed: mov     [rsp+250h+var_1F0], rcx
+019f2: mov     [rbp+150h+var_138], rcx
+019f6: mov     [rsp+250h+var_1D8], rcx
+019fb: mov     [rbp+150h+var_130], eax
+019fe: mov     [rsp+250h+var_1E8], rcx
+01a03: mov     edi, ecx
+01a05: mov     [rbp+150h+arg_10], ecx
+01a0b: mov     [rbp+150h+arg_18], ecx
+01a11: mov     [rbp+150h+var_E8], rcx
+01a15: mov     [rbp+150h+var_F8], rcx
+01a19: mov     [rbp+150h+var_198], rcx
+01a1d: mov     [rbp+150h+var_1A0], rcx
+01a21: mov     [rbp+150h+var_178], rcx
+01a25: mov     [rbp+150h+var_160], rcx
+01a29: mov     [rbp+150h+var_180], rcx
+01a2d: mov     [rbp+150h+var_170], rcx
+01a31: mov     [rbp+150h+var_158], rcx
+01a35: mov     [rbp+150h+var_1C0], rcx
+01a39: mov     dword ptr [rbp+150h+arg_8], 20h ; ' '
+01a43: call    sub_1000B223
+01a48: mov     ecx, 42131B45h
+01a4d: mov     rbx, rax
+01a50: mov     [rbp+150h+var_140], rax
+01a54: call    sub_10000008
+01a59: mov     ecx, 24FFC058h
+01a5e: mov     r14, rax
+01a61: mov     [rbp+150h+var_B8], rax
+01a68: call    sub_10000008
+01a6d: mov     ecx, 0CFD1BDA1h
+01a72: mov     [rbp+150h+var_110], rax
+01a76: call    sub_10000008
+01a7b: mov     ecx, 0ED7C652h
+01a80: mov     rsi, rax
+01a83: call    sub_10000008
+01a88: mov     ecx, 0E95AC43h
+01a8d: mov     [rbp+150h+var_118], rax
+01a91: call    sub_10000008
+01a96: mov     ecx, 2733D478h
+01a9b: mov     r15, rax
+01a9e: mov     [rbp+150h+var_120], rax
+01aa2: call    sub_10000008
+01aa7: lea     rcx, [rbp+150h+var_148]
+01aab: mov     r9d, 18h
+01ab1: xor     r8d, r8d
+01ab4: xor     edx, edx
+01ab6: mov     r12, rax
+01ab9: mov     [rbp+150h+var_128], rax
+01abd: mov     dword ptr [rsp+250h+var_230], 0F0000008h
+01ac5: call    r14
+01ac8: test    eax, eax
+01aca: jnz     short loc_10001AF8
+01acc: lea     r8, [rbx+0ADh]
+01ad3: lea     r9d, [rax+18h]
+01ad7: lea     rcx, [rbp+150h+var_148]
+01adb: xor     edx, edx
+01add: mov     dword ptr [rsp+250h+var_230], 0F0000008h
+01ae5: call    r14
+01ae8: test    eax, eax
+01aea: jnz     short loc_10001AF8
+01aec: mov     rsi, [rbp+150h+arg_8]
+01af3: jmp     loc_10002493
+01af8: mov     ebx, 10h
+01afd: xor     r8d, r8d
+01b00: or      rcx, 0FFFFFFFFFFFFFFFFh
+01b04: mov     [rbp+150h+var_1B0], rbx
+01b08: cmp     dword ptr ds:7FFE026Ch, 0Ah
+01b10: mov     dword ptr [rsp+250h+var_228], 4
+01b18: lea     r9, [rbp+150h+var_1B0]
+01b1c: lea     rdx, [rbp+150h+var_1A0]
+01b20: mov     dword ptr [rsp+250h+var_230], 1000h
+01b28: jnz     short loc_10001B31
+01b2a: call    sub_10003A86
+01b2f: jmp     short loc_10001B36
+01b31: call    sub_10003A91
+01b36: test    eax, eax
+01b38: js      loc_10001E04
+01b3e: mov     r12, [rbp+150h+var_1A0]
+01b42: mov     rcx, [rbp+150h+var_1B0]
+01b46: xor     eax, eax
+01b48: mov     rdi, r12
+01b4b: lea     r14d, [rax+1]
+01b4f: rep stosb
+01b51: mov     rdi, r12
+01b54: mov     edx, 0Ah
+01b59: mov     ecx, 0FAh
+01b5e: call    sub_100015B0
+01b63: add     al, 3
+01b65: mov     [rdi], al
+01b67: add     rdi, r14
+01b6a: sub     rbx, r14
+01b6d: jnz     short loc_10001B54
+01b6f: mov     ebx, 10h
+01b74: xor     r8d, r8d
+01b77: or      rcx, 0FFFFFFFFFFFFFFFFh
+01b7b: mov     [rbp+150h+var_188], rbx
+01b7f: cmp     dword ptr ds:7FFE026Ch, 0Ah
+01b87: mov     dword ptr [rsp+250h+var_228], 4
+01b8f: lea     r9, [rbp+150h+var_188]
+01b93: lea     rdx, [rbp+150h+var_178]
+01b97: mov     dword ptr [rsp+250h+var_230], 1000h
+01b9f: jnz     short loc_10001BA8
+01ba1: call    sub_10003A86
+01ba6: jmp     short loc_10001BAD
+01ba8: call    sub_10003A91
+01bad: test    eax, eax
+01baf: js      loc_10001E04
+01bb5: mov     r15, [rbp+150h+var_178]
+01bb9: mov     rcx, [rbp+150h+var_188]
+01bbd: xor     eax, eax
+01bbf: mov     rdi, r15
+01bc2: rep stosb
+01bc4: mov     rdi, r15
+01bc7: mov     edx, 0Ah
+01bcc: mov     ecx, 0FAh
+01bd1: call    sub_100015B0
+01bd6: add     al, 3
+01bd8: mov     [rdi], al
+01bda: add     rdi, r14
+01bdd: sub     rbx, r14
+01be0: jnz     short loc_10001BC7
+01be2: mov     r14, [rbp+150h+var_B8]
+01be9: lea     edi, [rbx+10h]
+01bec: lea     rax, [rbp+150h+var_CC]
+01bf3: mov     rdx, r12
+01bf6: mov     [rbp+150h+var_D8], 208h
+01bfd: mov     [rbp+150h+var_D4], 660Eh
+01c04: lea     ebx, [rdi-0Fh]
+01c07: mov     [rbp+150h+var_D0], edi
+01c0d: lea     rcx, [rbp+150h+var_CC]
+01c14: sub     rdx, rax
+01c17: mov     al, [rdx+rcx]
+01c1a: mov     [rcx], al
+01c1c: add     rcx, rbx
+01c1f: sub     rdi, rbx
+01c22: jnz     short loc_10001C17
+01c24: mov     rcx, [rbp+150h+var_148]
+01c28: lea     rax, [rsp+250h+var_1F0]
+01c2d: lea     r8d, [rdi+1Ch]
+01c31: mov     [rsp+250h+var_228], rax
+01c36: lea     rdx, [rbp+150h+var_D8]
+01c3a: xor     r9d, r9d
+01c3d: mov     dword ptr [rsp+250h+var_230], edi
+01c41: call    [rbp+150h+var_110]
+01c44: test    eax, eax
+01c46: jz      loc_10002418
+01c4c: mov     rcx, [rsp+250h+var_1F0]
+01c51: lea     r8, [rbp+150h+var_130]
+01c55: lea     edx, [rdi+4]
+01c58: xor     r9d, r9d
+01c5b: call    rsi
+01c5d: test    eax, eax
+01c5f: jz      loc_10002418
+01c65: mov     rcx, [rsp+250h+var_1F0]
+01c6a: xor     r9d, r9d
+01c6d: mov     r8, r15
+01c70: mov     edx, ebx
+01c72: call    rsi
+01c74: test    eax, eax
+01c76: jz      loc_10002418
+01c7c: mov     rcx, r13
+01c7f: lea     esi, [rdi+2]
+01c82: movzx   eax, word ptr [rcx]
+01c85: add     rcx, rsi
+01c88: test    ax, ax
+01c8b: jnz     short loc_10001C82
+01c8d: sub     rcx, r13
+01c90: xor     r8d, r8d
+01c93: mov     dword ptr [rsp+250h+var_228], 4
+01c9b: sar     rcx, 1
+01c9e: lea     r9, [rbp+150h+var_1D0]
+01ca2: lea     rdx, [rbp+150h+var_1C0]
+01ca6: lea     rbx, ds:8[rcx*2]
+01cae: or      rcx, 0FFFFFFFFFFFFFFFFh
+01cb2: mov     dword ptr [rsp+250h+var_230], 1000h
+01cba: mov     [rbp+150h+var_1D0], rbx
+01cbe: cmp     dword ptr ds:7FFE026Ch, 0Ah
+01cc6: jnz     short loc_10001CCF
+01cc8: call    sub_10003A86
+01ccd: jmp     short loc_10001CD4
+01ccf: call    sub_10003A91
+01cd4: test    eax, eax
+01cd6: js      loc_10001E04
+01cdc: mov     r11, [rbp+150h+var_1C0]
+01ce0: mov     rcx, [rbp+150h+var_1D0]
+01ce4: mov     rdx, [rbp+150h+var_140]
+01ce8: xor     eax, eax
+01cea: mov     rdi, r11
+01ced: rep stosb
+01cef: mov     rcx, r11
+01cf2: call    sub_10000D94
+01cf7: mov     rdx, r13
+01cfa: mov     rcx, r11
+01cfd: call    sub_10000DCC
+01d02: movzx   eax, bx
+01d05: mov     [rbp+150h+var_106], bx
+01d09: sub     ax, si
+01d0c: xor     ebx, ebx
+01d0e: lea     rdi, [rbp+150h+var_E8]
+01d12: mov     [rbp+150h+var_108], ax
+01d16: xor     eax, eax
+01d18: mov     [rbp+150h+var_100], r11
+01d1c: lea     esi, [rax+10h]
+01d1f: mov     [rbp+150h+var_78], 30h ; '0'
+01d29: mov     [rbp+150h+var_70], rbx
+01d30: mov     ecx, esi
+01d32: mov     [rbp+150h+var_60], 40h ; '@'
+01d3c: mov     [rbp+150h+var_58], rbx
+01d43: rep stosb
+01d45: lea     rax, [rbp+150h+var_108]
+01d49: mov     [rbp+150h+var_50], rbx
+01d50: mov     [rbp+150h+var_68], rax
+01d57: xor     edx, edx
+01d59: cmp     dword ptr ds:7FFE026Ch, 0Ah
+01d61: mov     cl, 55h ; 'U'
+01d63: jz      short loc_10001D67
+01d65: mov     cl, 52h ; 'R'
+01d67: call    sub_10000E80
+01d6c: mov     [rsp+250h+var_200], ebx
+01d70: mov     [rsp+250h+var_208], rbx
+01d75: mov     dword ptr [rsp+250h+var_210], 20h ; ' '
+01d7d: mov     dword ptr [rsp+250h+var_218], 1
+01d85: mov     [rsp+250h+var_220], 3
+01d8d: lea     r9, [rbp+150h+var_E8]
+01d91: lea     r8, [rbp+150h+var_78]
+01d98: lea     rcx, [rsp+250h+var_1D8]
+01d9d: mov     edx, 120089h
+01da2: mov     dword ptr [rsp+250h+var_228], 80h
+01daa: mov     [rsp+250h+var_230], rbx
+01daf: call    rax
+01db1: mov     rdi, [rsp+250h+var_1D8]
+01db6: cmp     rdi, 0FFFFFFFFFFFFFFFFh
+01dba: jz      short loc_10001E04
+01dbc: test    eax, eax
+01dbe: js      short loc_10001E04
+01dc0: xor     edx, edx
+01dc2: cmp     dword ptr ds:7FFE026Ch, 0Ah
+01dca: mov     cl, 11h
+01dcc: jz      short loc_10001DD0
+01dce: mov     cl, 0Eh
+01dd0: call    sub_10000E80
+01dd5: lea     r8, [rbp+150h+var_48]
+01ddc: lea     rdx, [rbp+150h+var_B8]
+01de3: mov     r9d, 18h
+01de9: mov     rcx, rdi
+01dec: mov     dword ptr [rsp+250h+var_230], 5
+01df4: call    rax
+01df6: test    eax, eax
+01df8: jns     short loc_10001E21
+01dfa: mov     rcx, [rsp+250h+var_1D8]
+01dff: call    sub_10001380
+01e04: xor     eax, eax
+01e06: mov     rbx, [rsp+250h+arg_0]
+01e0e: add     rsp, 220h
+01e15: pop     r15
+01e17: pop     r14
+01e19: pop     r13
+01e1b: pop     r12
+01e1d: pop     rdi
+01e1e: pop     rsi
+01e1f: pop     rbp
+01e20: retn
+01e21: xor     eax, eax
+01e23: lea     rdi, [rbp+150h+var_F8]
+01e27: mov     rcx, rsi
+01e2a: rep stosb
+01e2c: xor     edi, edi
+01e2e: lea     rax, [rbp+150h+var_108]
+01e32: mov     [rbp+150h+var_98], rax
+01e39: mov     [rbp+150h+var_A8], 30h ; '0'
+01e43: mov     [rbp+150h+var_A0], rdi
+01e4a: mov     [rbp+150h+var_90], 40h ; '@'
+01e54: mov     [rbp+150h+var_88], rdi
+01e5b: mov     [rbp+150h+var_80], rdi
+01e62: xor     edx, edx
+01e64: cmp     dword ptr ds:7FFE026Ch, 0Ah
+01e6c: mov     cl, 55h ; 'U'
+01e6e: jz      short loc_10001E72
+01e70: mov     cl, 52h ; 'R'
+01e72: call    sub_10000E80
+01e77: mov     [rsp+250h+var_200], edi
+01e7b: mov     [rsp+250h+var_208], rdi
+01e80: mov     dword ptr [rsp+250h+var_210], 20h ; ' '
+01e88: mov     dword ptr [rsp+250h+var_218], 1
+01e90: mov     [rsp+250h+var_220], 3
+01e98: lea     r9, [rbp+150h+var_F8]
+01e9c: lea     r8, [rbp+150h+var_A8]
+01ea3: lea     rcx, [rsp+250h+var_1E8]
+01ea8: mov     edx, 120116h
+01ead: mov     dword ptr [rsp+250h+var_228], 80h
+01eb5: mov     [rsp+250h+var_230], rdi
+01eba: call    rax
+01ebc: or      rbx, 0FFFFFFFFFFFFFFFFh
+01ec0: cmp     [rsp+250h+var_1E8], rbx
+01ec5: jz      loc_100023D1
+01ecb: test    eax, eax
+01ecd: js      loc_100023D1
+01ed3: mov     [rbp+150h+var_1A8], 100000h
+01edb: xor     r8d, r8d
+01ede: cmp     dword ptr ds:7FFE026Ch, 0Ah
+01ee6: mov     dword ptr [rsp+250h+var_228], 4
+01eee: lea     r9, [rbp+150h+var_1A8]
+01ef2: lea     rdx, [rbp+150h+var_160]
+01ef6: mov     rcx, rbx
+01ef9: mov     dword ptr [rsp+250h+var_230], 1000h
+01f01: jnz     short loc_10001F0A
+01f03: call    sub_10003A86
+01f08: jmp     short loc_10001F0F
+01f0a: call    sub_10003A91
+01f0f: test    eax, eax
+01f11: js      loc_10001E04
+01f17: mov     rbx, [rbp+150h+var_160]
+01f1b: mov     rcx, [rbp+150h+var_1A8]
+01f1f: xor     eax, eax
+01f21: mov     rdi, rbx
+01f24: rep stosb
+01f26: xor     edi, edi
+01f28: test    rbx, rbx
+01f2b: jz      loc_10002396
+01f31: mov     esi, edi
+01f33: xor     eax, eax
+01f35: mov     [rbp+150h+arg_18], edi
+01f3b: lea     rdi, [rbp+150h+var_198]
+01f3f: lea     ecx, [rax+10h]
+01f42: mov     edx, 7FFE026Ch
+01f47: rep stosb
+01f49: cmp     dword ptr [rdx], 0Ah
+01f4c: mov     cl, 6
+01f4e: jz      short loc_10001F52
+01f50: mov     cl, 3
+01f52: xor     edx, edx
+01f54: call    sub_10000E80
+01f59: mov     rcx, [rbp+150h+var_40]
+01f60: mov     r8d, 100000h
+01f66: mov     rdi, rax
+01f69: mov     eax, dword ptr [rbp+150h+var_40]
+01f6f: mov     edx, r8d
+01f72: sub     eax, esi
+01f74: sub     rcx, rsi
+01f77: cmp     rcx, r8
+01f7a: mov     rcx, [rsp+250h+var_1D8]
+01f7f: cmovb   edx, eax
+01f82: xor     eax, eax
+01f84: xor     r9d, r9d
+01f87: mov     [rsp+250h+var_210], rax
+01f8c: mov     [rsp+250h+var_218], rax
+01f91: mov     [rsp+250h+var_220], edx
+01f95: lea     rax, [rbp+150h+var_198]
+01f99: xor     r8d, r8d
+01f9c: xor     edx, edx
+01f9e: mov     [rsp+250h+var_228], rbx
+01fa3: mov     [rsp+250h+var_230], rax
+01fa8: call    rdi
+01faa: mov     ecx, dword ptr [rbp+150h+var_190]
+01fad: xor     edi, edi
+01faf: mov     [rbp+150h+arg_18], ecx
+01fb5: test    eax, eax
+01fb7: js      loc_10001E04
+01fbd: add     rsi, rcx
+01fc0: mov     [rbp+150h+var_168], ecx
+01fc3: test    ecx, ecx
+01fc5: jz      loc_1000239D
+01fcb: mov     eax, [rbp+150h+arg_10]
+01fd1: cmp     ecx, 100000h
+01fd7: lea     ecx, [rdi+1]
+01fda: cmovb   eax, ecx
+01fdd: lea     rcx, [rbp+150h+var_168]
+01fe1: mov     [rsp+250h+var_220], 100000h
+01fe9: mov     [rsp+250h+var_228], rcx
+01fee: mov     rcx, [rsp+250h+var_1F0]
+01ff3: mov     [rsp+250h+var_230], rdi
+01ff8: mov     rdi, [rbp+150h+var_118]
+01ffc: xor     r9d, r9d
+01fff: mov     r8d, eax
+02002: xor     edx, edx
+02004: mov     [rbp+150h+arg_10], eax
+0200a: call    rdi
+0200c: test    eax, eax
+0200e: jz      loc_100020B6
+02014: mov     r8d, [rbp+150h+arg_10]
+0201b: mov     rcx, [rsp+250h+var_1F0]
+02020: lea     rax, [rbp+150h+arg_18]
+02027: mov     [rsp+250h+var_220], 100000h
+0202f: mov     [rsp+250h+var_228], rax
+02034: xor     r9d, r9d
+02037: xor     edx, edx
+02039: mov     [rsp+250h+var_230], rbx
+0203e: call    rdi
+02040: xor     eax, eax
+02042: lea     rdi, [rbp+150h+var_198]
+02046: lea     ecx, [rax+10h]
+02049: xor     edx, edx
+0204b: rep stosb
+0204d: mov     eax, 7FFE026Ch
+02052: mov     cl, 8
+02054: cmp     dword ptr [rax], 0Ah
+02057: jz      short loc_1000205B
+02059: mov     cl, 5
+0205b: call    sub_10000E80
+02060: mov     rcx, [rsp+250h+var_1E8]
+02065: xor     r9d, r9d
+02068: mov     rdi, rax
+0206b: xor     eax, eax
+0206d: xor     r8d, r8d
+02070: mov     [rsp+250h+var_210], rax
+02075: mov     [rsp+250h+var_218], rax
+0207a: mov     eax, [rbp+150h+var_168]
+0207d: mov     [rsp+250h+var_220], eax
+02081: lea     rax, [rbp+150h+var_198]
+02085: xor     edx, edx
+02087: mov     [rsp+250h+var_228], rbx
+0208c: mov     [rsp+250h+var_230], rax
+02091: call    rdi
+02093: test    eax, eax
+02095: js      loc_10001E04
+0209b: xor     eax, eax
+0209d: mov     rdi, rbx
+020a0: mov     ecx, 100000h
+020a5: rep stosb
+020a7: xor     edi, edi
+020a9: cmp     [rbp+150h+arg_10], edi
+020af: jnz     short loc_100020C4
+020b1: jmp     loc_10001F33
+020b6: xor     edi, edi
+020b8: cmp     [rbp+150h+arg_10], edi
+020be: jz      loc_1000239D
+020c4: mov     ebx, 18h
+020c9: lea     rcx, [rbp+150h+var_150]
+020cd: xor     r8d, r8d
+020d0: xor     edx, edx
+020d2: mov     r9d, ebx
+020d5: mov     dword ptr [rsp+250h+var_230], 0F0000008h
+020dd: call    r14
+020e0: test    eax, eax
+020e2: jnz     short loc_1000210B
+020e4: mov     r8, [rbp+150h+var_140]
+020e8: lea     rcx, [rbp+150h+var_150]
+020ec: mov     r9d, ebx
+020ef: xor     edx, edx
+020f1: add     r8, 0ADh
+020f8: mov     dword ptr [rsp+250h+var_230], 0F0000008h
+02100: call    r14
+02103: test    eax, eax
+02105: jz      loc_1000237A
+0210b: mov     ebx, 100h
+02110: xor     r8d, r8d
+02113: or      rcx, 0FFFFFFFFFFFFFFFFh
+02117: mov     [rbp+150h+var_1B8], rbx
+0211b: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02123: mov     dword ptr [rsp+250h+var_228], 4
+0212b: lea     r9, [rbp+150h+var_1B8]
+0212f: lea     rdx, [rbp+150h+var_180]
+02133: mov     dword ptr [rsp+250h+var_230], 1000h
+0213b: jnz     short loc_10002144
+0213d: call    sub_10003A86
+02142: jmp     short loc_10002149
+02144: call    sub_10003A91
+02149: test    eax, eax
+0214b: js      loc_10001E04
+02151: mov     r14, [rbp+150h+var_180]
+02155: mov     rcx, [rbp+150h+var_1B8]
+02159: xor     eax, eax
+0215b: mov     rdi, r14
+0215e: mov     rdx, r14
+02161: sub     r12, r14
+02164: rep stosb
+02166: lea     ecx, [rax+10h]
+02169: lea     edi, [rax+1]
+0216c: mov     al, [r12+rdx]
+02170: mov     [rdx], al
+02172: add     rdx, rdi
+02175: sub     rcx, rdi
+02178: jnz     short loc_1000216C
+0217a: mov     r12d, 10h
+02180: lea     rcx, [r14+10h]
+02184: mov     edx, r12d
+02187: mov     al, [r15]
+0218a: add     r15, rdi
+0218d: mov     [rcx], al
+0218f: add     rcx, rdi
+02192: sub     rdx, rdi
+02195: jnz     short loc_10002187
+02197: mov     rdx, [rbp+150h+var_140]
+0219b: mov     rcx, [rbp+150h+var_150]
+0219f: lea     rax, [rbp+150h+var_138]
+021a3: mov     [rsp+250h+var_228], rax
+021a8: xor     edi, edi
+021aa: add     rdx, 119h
+021b1: xor     r9d, r9d
+021b4: mov     r8d, 114h
+021ba: mov     dword ptr [rsp+250h+var_230], edi
+021be: call    [rbp+150h+var_110]
+021c1: test    eax, eax
+021c3: jz      loc_1000234A
+021c9: mov     rcx, [rbp+150h+var_138]
+021cd: lea     rax, [rbp+150h+arg_8]
+021d4: mov     [rsp+250h+var_220], ebx
+021d8: mov     [rsp+250h+var_228], rax
+021dd: lea     r8d, [rdi+1]
+021e1: xor     r9d, r9d
+021e4: xor     edx, edx
+021e6: mov     [rsp+250h+var_230], r14
+021eb: call    [rbp+150h+var_118]
+021ee: test    eax, eax
+021f0: jz      loc_1000234A
+021f6: xor     eax, eax
+021f8: lea     rdi, [rbp+150h+var_198]
+021fc: mov     rcx, r12
+021ff: rep stosb
+02201: xor     edx, edx
+02203: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0220b: mov     cl, 8
+0220d: jz      short loc_10002211
+0220f: mov     cl, 5
+02211: call    sub_10000E80
+02216: mov     rcx, [rsp+250h+var_1E8]
+0221b: xor     r9d, r9d
+0221e: mov     rdi, rax
+02221: xor     eax, eax
+02223: xor     r8d, r8d
+02226: mov     [rsp+250h+var_210], rax
+0222b: mov     [rsp+250h+var_218], rax
+02230: mov     eax, dword ptr [rbp+150h+arg_8]
+02236: mov     [rsp+250h+var_220], eax
+0223a: lea     rax, [rbp+150h+var_198]
+0223e: xor     edx, edx
+02240: mov     [rsp+250h+var_228], r14
+02245: mov     [rsp+250h+var_230], rax
+0224a: call    rdi
+0224c: test    eax, eax
+0224e: js      loc_10001E04
+02254: cmp     dword ptr [rbp+150h+arg_8], ebx
+0225a: jnb     loc_1000234A
+02260: sub     ebx, dword ptr [rbp+150h+arg_8]
+02266: xor     r8d, r8d
+02269: or      rcx, 0FFFFFFFFFFFFFFFFh
+0226d: mov     eax, ebx
+0226f: mov     dword ptr [rbp+150h+arg_8], ebx
+02275: mov     dword ptr [rsp+250h+var_228], 4
+0227d: mov     [rbp+150h+var_1C8], rax
+02281: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02289: lea     r9, [rbp+150h+var_1C8]
+0228d: lea     rdx, [rbp+150h+var_170]
+02291: mov     dword ptr [rsp+250h+var_230], 1000h
+02299: jnz     short loc_100022A2
+0229b: call    sub_10003A86
+022a0: jmp     short loc_100022A7
+022a2: call    sub_10003A91
+022a7: test    eax, eax
+022a9: js      loc_10001E04
+022af: mov     rbx, [rbp+150h+var_170]
+022b3: mov     rcx, [rbp+150h+var_1C8]
+022b7: xor     eax, eax
+022b9: mov     rdi, rbx
+022bc: xor     edx, edx
+022be: rep stosb
+022c0: lea     rdi, [rbp+150h+var_198]
+022c4: mov     rcx, r12
+022c7: rep stosb
+022c9: cmp     dword ptr ds:7FFE026Ch, 0Ah
+022d1: mov     cl, 8
+022d3: jz      short loc_100022D7
+022d5: mov     cl, 5
+022d7: call    sub_10000E80
+022dc: mov     rcx, [rsp+250h+var_1E8]
+022e1: xor     r9d, r9d
+022e4: mov     rdi, rax
+022e7: xor     eax, eax
+022e9: xor     r8d, r8d
+022ec: mov     [rsp+250h+var_210], rax
+022f1: mov     [rsp+250h+var_218], rax
+022f6: mov     eax, dword ptr [rbp+150h+arg_8]
+022fc: mov     [rsp+250h+var_220], eax
+02300: lea     rax, [rbp+150h+var_198]
+02304: xor     edx, edx
+02306: mov     [rsp+250h+var_228], rbx
+0230b: mov     [rsp+250h+var_230], rax
+02310: call    rdi
+02312: test    eax, eax
+02314: js      loc_10001E04
+0231a: or      rcx, 0FFFFFFFFFFFFFFFFh
+0231e: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02326: mov     r9d, 8000h
+0232c: lea     r8, [rbp+150h+var_1C8]
+02330: lea     rdx, [rbp+150h+var_170]
+02334: jnz     short loc_1000233D
+02336: call    sub_10003A9C
+0233b: jmp     short loc_10002342
+0233d: call    sub_10003AA7
+02342: test    eax, eax
+02344: js      loc_10001E04
+0234a: or      rcx, 0FFFFFFFFFFFFFFFFh
+0234e: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02356: mov     r9d, 8000h
+0235c: lea     r8, [rbp+150h+var_1B8]
+02360: lea     rdx, [rbp+150h+var_180]
+02364: jnz     short loc_1000236D
+02366: call    sub_10003A9C
+0236b: jmp     short loc_10002372
+0236d: call    sub_10003AA7
+02372: test    eax, eax
+02374: js      loc_10001E04
+0237a: mov     rcx, [rbp+150h+var_138]
+0237e: test    rcx, rcx
+02381: jz      short loc_10002386
+02383: call    [rbp+150h+var_120]
+02386: mov     rcx, [rbp+150h+var_150]
+0238a: test    rcx, rcx
+0238d: jz      short loc_1000239D
+0238f: xor     edx, edx
+02391: call    [rbp+150h+var_128]
+02394: jmp     short loc_1000239D
+02396: mov     rsi, [rbp+150h+arg_8]
+0239d: or      rbx, 0FFFFFFFFFFFFFFFFh
+023a1: cmp     dword ptr ds:7FFE026Ch, 0Ah
+023a9: mov     r9d, 8000h
+023af: lea     r8, [rbp+150h+var_1A8]
+023b3: lea     rdx, [rbp+150h+var_160]
+023b7: mov     rcx, rbx
+023ba: jnz     short loc_100023C3
+023bc: call    sub_10003A9C
+023c1: jmp     short loc_100023C8
+023c3: call    sub_10003AA7
+023c8: test    eax, eax
+023ca: jns     short loc_100023D8
+023cc: jmp     loc_10001E04
+023d1: mov     rsi, [rbp+150h+arg_8]
+023d8: mov     rcx, [rsp+250h+var_1D8]
+023dd: call    sub_10001380
+023e2: mov     rcx, [rsp+250h+var_1E8]
+023e7: call    sub_10001380
+023ec: cmp     dword ptr ds:7FFE026Ch, 0Ah
+023f4: mov     r14d, 8000h
+023fa: mov     r9d, r14d
+023fd: lea     r8, [rbp+150h+var_1D0]
+02401: lea     rdx, [rbp+150h+var_1C0]
+02405: mov     rcx, rbx
+02408: jnz     short loc_10002411
+0240a: call    sub_10003A9C
+0240f: jmp     short loc_10002429
+02411: call    sub_10003AA7
+02416: jmp     short loc_10002429
+02418: mov     rsi, [rbp+150h+arg_8]
+0241f: or      rbx, 0FFFFFFFFFFFFFFFFh
+02423: mov     r14d, 8000h
+02429: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02431: mov     r9d, r14d
+02434: lea     r8, [rbp+150h+var_1B0]
+02438: lea     rdx, [rbp+150h+var_1A0]
+0243c: mov     rcx, rbx
+0243f: jnz     short loc_10002448
+02441: call    sub_10003A9C
+02446: jmp     short loc_1000244D
+02448: call    sub_10003AA7
+0244d: test    eax, eax
+0244f: js      loc_10001E04
+02455: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0245d: mov     r9d, r14d
+02460: lea     r8, [rbp+150h+var_188]
+02464: lea     rdx, [rbp+150h+var_178]
+02468: mov     rcx, rbx
+0246b: jnz     short loc_10002474
+0246d: call    sub_10003A9C
+02472: jmp     short loc_10002479
+02474: call    sub_10003AA7
+02479: test    eax, eax
+0247b: js      loc_10001E04
+02481: mov     edi, [rbp+150h+arg_10]
+02487: mov     rbx, [rbp+150h+var_140]
+0248b: mov     r15, [rbp+150h+var_120]
+0248f: mov     r12, [rbp+150h+var_128]
+02493: mov     rcx, [rsp+250h+var_1F0]
+02498: xor     r14d, r14d
+0249b: test    rcx, rcx
+0249e: jz      short loc_100024A3
+024a0: call    r15
+024a3: mov     rcx, [rbp+150h+var_148]
+024a7: test    rcx, rcx
+024aa: jz      short loc_100024B1
+024ac: xor     edx, edx
+024ae: call    r12
+024b1: test    edi, edi
+024b3: jz      loc_10001E04
+024b9: mov     rcx, r13
+024bc: movzx   eax, word ptr [rcx]
+024bf: add     rcx, 2
+024c3: test    ax, ax
+024c6: jnz     short loc_100024BC
+024c8: sub     rcx, r13
+024cb: or      r15, 0FFFFFFFFFFFFFFFFh
+024cf: xor     r8d, r8d
+024d2: sar     rcx, 1
+024d5: mov     dword ptr [rsp+250h+var_228], 4
+024dd: lea     r9, [rsp+250h+var_1E0]
+024e2: dec     ecx
+024e4: lea     rdx, [rbp+150h+var_158]
+024e8: mov     dword ptr [rsp+250h+var_230], 1000h
+024f0: lea     rax, ds:22h[rcx*2]
+024f8: mov     rcx, r15
+024fb: mov     [rsp+250h+var_1E0], rax
+02500: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02508: jnz     short loc_10002511
+0250a: call    sub_10003A86
+0250f: jmp     short loc_10002516
+02511: call    sub_10003A91
+02516: test    eax, eax
+02518: js      loc_10001E04
+0251e: mov     r11, [rbp+150h+var_158]
+02522: mov     rcx, [rsp+250h+var_1E0]
+02527: xor     eax, eax
+02529: mov     rdi, r11
+0252c: mov     rdx, r13
+0252f: rep stosb
+02531: mov     rcx, r11
+02534: call    sub_10000D94
+02539: lea     rdx, [rbx+3D7h]
+02540: mov     rcx, r11
+02543: call    sub_10000DCC
+02548: lea     rdx, [rbx+5Bh]
+0254c: mov     rcx, r11
+0254f: call    sub_10000DCC
+02554: mov     rdx, r11
+02557: mov     rcx, r13
+0255a: call    sub_10001678
+0255f: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02567: mov     r9d, 8000h
+0256d: lea     r8, [rsp+250h+var_1E0]
+02572: lea     rdx, [rbp+150h+var_158]
+02576: mov     rcx, r15
+02579: jnz     short loc_10002582
+0257b: call    sub_10003A9C
+02580: jmp     short loc_10002587
+02582: call    sub_10003AA7
+02587: test    eax, eax
+02589: cmovs   rsi, r14
+0258d: mov     rax, rsi
+02590: jmp     loc_10001E06
+02595: int     3; Trap to Debugger
+02596: int     3; Trap to Debugger
+02597: int     3; Trap to Debugger
+02598: mov     [rsp+arg_0], rbx
+0259d: push    rdi
+0259e: sub     rsp, 20h
+025a2: mov     rbx, rcx
+025a5: call    sub_1000B223
+025aa: mov     rcx, rbx
+025ad: lea     rdx, [rax+22Dh]
+025b4: mov     rdi, rax
+025b7: call    sub_10000CB8
+025bc: xor     r11d, r11d
+025bf: test    rax, rax
+025c2: jz      short loc_100025CE
+025c4: mov     eax, 1
+025c9: jmp     loc_10002753
+025ce: lea     rdx, [rdi+25Bh]
+025d5: mov     rcx, rbx
+025d8: call    sub_10000CB8
+025dd: test    rax, rax
+025e0: jnz     short loc_100025C4
+025e2: lea     rdx, [rdi+26Bh]
+025e9: mov     rcx, rbx
+025ec: call    sub_10000CB8
+025f1: test    rax, rax
+025f4: jnz     short loc_100025C4
+025f6: lea     rdx, [rdi+289h]
+025fd: mov     rcx, rbx
+02600: call    sub_10000CB8
+02605: test    rax, rax
+02608: jnz     short loc_100025C4
+0260a: lea     rdx, [rdi+2A3h]
+02611: mov     rcx, rbx
+02614: call    sub_10000CB8
+02619: test    rax, rax
+0261c: jnz     short loc_100025C4
+0261e: lea     rdx, [rdi+2C3h]
+02625: mov     rcx, rbx
+02628: call    sub_10000CB8
+0262d: test    rax, rax
+02630: jnz     short loc_100025C4
+02632: lea     rdx, [rdi+2DFh]
+02639: mov     rcx, rbx
+0263c: call    sub_10000CB8
+02641: test    rax, rax
+02644: jnz     loc_100025C4
+0264a: lea     rdx, [rdi+2F7h]
+02651: mov     rcx, rbx
+02654: call    sub_10000CB8
+02659: test    rax, rax
+0265c: jnz     loc_100025C4
+02662: lea     rdx, [rdi+307h]
+02669: mov     rcx, rbx
+0266c: call    sub_10000CB8
+02671: test    rax, rax
+02674: jnz     loc_100025C4
+0267a: lea     rdx, [rdi+317h]
+02681: mov     rcx, rbx
+02684: call    sub_10000CB8
+02689: test    rax, rax
+0268c: jnz     loc_100025C4
+02692: lea     rdx, [rdi+321h]
+02699: mov     rcx, rbx
+0269c: call    sub_10000CB8
+026a1: test    rax, rax
+026a4: jnz     loc_100025C4
+026aa: lea     rdx, [rdi+32Dh]
+026b1: mov     rcx, rbx
+026b4: call    sub_10000CB8
+026b9: test    rax, rax
+026bc: jnz     loc_100025C4
+026c2: lea     rdx, [rdi+33Fh]
+026c9: mov     rcx, rbx
+026cc: call    sub_10000CB8
+026d1: test    rax, rax
+026d4: jnz     loc_100025C4
+026da: lea     rdx, [rdi+351h]
+026e1: mov     rcx, rbx
+026e4: call    sub_10000CB8
+026e9: test    rax, rax
+026ec: jnz     loc_100025C4
+026f2: lea     rdx, [rdi+36Dh]
+026f9: mov     rcx, rbx
+026fc: call    sub_10000CB8
+02701: test    rax, rax
+02704: jnz     loc_100025C4
+0270a: lea     rdx, [rdi+385h]
+02711: mov     rcx, rbx
+02714: call    sub_10000CB8
+02719: test    rax, rax
+0271c: jnz     loc_100025C4
+02722: lea     rdx, [rdi+397h]
+02729: mov     rcx, rbx
+0272c: call    sub_10000CB8
+02731: test    rax, rax
+02734: jnz     loc_100025C4
+0273a: lea     rdx, [rdi+3CBh]
+02741: mov     rcx, rbx
+02744: call    sub_10000CB8
+02749: test    rax, rax
+0274c: setnz   r11b
+02750: mov     eax, r11d
+02753: mov     rbx, [rsp+28h+arg_0]
+02758: add     rsp, 20h
+0275c: pop     rdi
+0275d: retn
+0275e: int     3; Trap to Debugger
+0275f: int     3; Trap to Debugger
+02760: mov     [rsp+arg_0], rbx
+02765: mov     [rsp+arg_8], rbp
+0276a: mov     [rsp+arg_10], rsi
+0276f: push    rdi
+02770: push    r14
+02772: push    r15
+02774: sub     rsp, 80h
+0277b: mov     r14, rdx
+0277e: xor     edx, edx
+02780: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02788: mov     r15, rcx
+0278b: mov     sil, r9b
+0278e: mov     ebp, r8d
+02791: mov     cl, 48h ; 'H'
+02793: jz      short loc_10002797
+02795: mov     cl, 45h ; 'E'
+02797: call    sub_10000E80
+0279c: lea     rcx, [rsp+98h+var_38]
+027a1: xor     ebx, ebx
+027a3: xor     r9d, r9d
+027a6: xor     r8d, r8d
+027a9: mov     edx, 10000000h
+027ae: mov     byte ptr [rsp+98h+var_78], bl
+027b2: call    rax
+027b4: test    eax, eax
+027b6: jns     short loc_100027BF
+027b8: xor     eax, eax
+027ba: jmp     loc_10002848
+027bf: xor     eax, eax
+027c1: lea     rdi, [rsp+98h+var_30]
+027c6: xor     edx, edx
+027c8: lea     ecx, [rax+10h]
+027cb: rep stosb
+027cd: cmp     dword ptr ds:7FFE026Ch, 0Ah
+027d5: mov     cl, 35h ; '5'
+027d7: jz      short loc_100027DB
+027d9: mov     cl, 32h ; '2'
+027db: call    sub_10000E80
+027e0: mov     rdx, [rsp+98h+var_38]
+027e5: mov     [rsp+98h+var_48], bl
+027e9: mov     [rsp+98h+var_50], rbx
+027ee: mov     [rsp+98h+var_58], sil
+027f3: mov     [rsp+98h+var_60], 3
+027fb: lea     rcx, [rsp+98h+var_30]
+02800: mov     [rsp+98h+var_68], ebp
+02804: mov     [rsp+98h+var_70], r14
+02809: mov     [rsp+98h+var_78], rcx
+0280e: xor     r9d, r9d
+02811: xor     r8d, r8d
+02814: mov     rcx, r15
+02817: call    rax
+02819: cmp     eax, 103h
+0281e: jnz     short loc_10002841
+02820: xor     edx, edx
+02822: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0282a: mov     cl, 4
+0282c: jz      short loc_10002830
+0282e: mov     cl, 1
+02830: call    sub_10000E80
+02835: mov     rcx, [rsp+98h+var_38]
+0283a: xor     r8d, r8d
+0283d: mov     dl, 1
+0283f: call    rax
+02841: test    eax, eax
+02843: setns   bl
+02846: mov     eax, ebx
+02848: lea     r11, [rsp+98h+var_18]
+02850: mov     rbx, [r11+20h]
+02854: mov     rbp, [r11+28h]
+02858: mov     rsi, [r11+30h]
+0285c: mov     rsp, r11
+0285f: pop     r15
+02861: pop     r14
+02863: pop     rdi
+02864: retn
+02865: int     3; Trap to Debugger
+02866: int     3; Trap to Debugger
+02867: int     3; Trap to Debugger
+02868: mov     rax, rsp
+0286b: mov     [rax+20h], r9d
+0286f: mov     [rax+18h], r8
+02873: mov     [rax+10h], rdx
+02877: mov     [rax+8], rcx
+0287b: push    rbp
+0287c: push    rbx
+0287d: push    rsi
+0287e: push    rdi
+0287f: lea     rbp, [rax-78h]
+02883: sub     rsp, 158h
+0288a: or      [rbp+70h+var_B0], 0FFFFFFFFFFFFFFFFh
+0288f: xor     ebx, ebx
+02891: xor     eax, eax
+02893: mov     [rbp+70h+var_80], rbx
+02897: mov     [rbp+70h+var_78], rax
+0289b: mov     [rbp+70h+var_F0], rbx
+0289f: mov     [rsp+170h+var_F8], rbx
+028a4: mov     [rsp+170h+var_110], rbx
+028a9: mov     [rbp+70h+var_A0], rbx
+028ad: mov     [rbp+70h+var_D0], ebx
+028b0: mov     [rbp+70h+var_A8], rbx
+028b4: mov     [rsp+170h+var_100], ebx
+028b8: mov     [rbp+70h+var_CC], ebx
+028bb: mov     rdi, rcx
+028be: call    sub_1000B223
+028c3: mov     rcx, rdi
+028c6: mov     [rbp+70h+var_C8], rax
+028ca: call    sub_10002598
+028cf: test    eax, eax
+028d1: jz      short loc_100028DA
+028d3: xor     eax, eax
+028d5: jmp     loc_100031DF
+028da: mov     rcx, rdi
+028dd: mov     edx, 2
+028e2: movzx   eax, word ptr [rcx]
+028e5: add     rcx, rdx
+028e8: test    ax, ax
+028eb: jnz     short loc_100028E2
+028ed: sub     rcx, rdi
+028f0: mov     ebx, 4
+028f5: xor     r8d, r8d
+028f8: sar     rcx, 1
+028fb: mov     dword ptr [rsp+170h+var_148], ebx
+028ff: lea     r9, [rbp+70h+var_98]
+02903: dec     ecx
+02905: lea     rdx, [rbp+70h+var_A0]
+02909: mov     dword ptr [rsp+170h+var_150], 1000h
+02911: lea     esi, [rcx+5]
+02914: mov     [rbp+70h+var_90], rcx
+02918: or      rcx, 0FFFFFFFFFFFFFFFFh
+0291c: add     rsi, rsi
+0291f: mov     [rbp+70h+var_98], rsi
+02923: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0292b: jnz     short loc_10002934
+0292d: call    sub_10003A86
+02932: jmp     short loc_10002939
+02934: call    sub_10003A91
+02939: test    eax, eax
+0293b: js      short loc_100028D3
+0293d: mov     r11, [rbp+70h+var_A0]
+02941: mov     rcx, [rbp+70h+var_98]
+02945: mov     rdx, [rbp+70h+var_C8]
+02949: xor     eax, eax
+0294b: mov     rdi, r11
+0294e: rep stosb
+02950: mov     rcx, r11
+02953: call    sub_10000D94
+02958: mov     rdx, [rbp+70h+arg_0]
+0295f: mov     rcx, r11
+02962: call    sub_10000DCC
+02967: lea     eax, [rsi-2]
+0296a: mov     [rbp+70h+var_66], si
+0296e: mov     [rbp+70h+var_68], ax
+02972: xor     eax, eax
+02974: lea     rdi, [rbp+70h+var_80]
+02978: lea     esi, [rax+10h]
+0297b: mov     [rbp+70h+var_60], r11
+0297f: mov     [rbp+70h+var_50], 30h ; '0'
+02986: mov     ecx, esi
+02988: mov     [rbp+70h+var_38], 40h ; '@'
+0298f: xor     edx, edx
+02991: rep stosb
+02993: xor     edi, edi
+02995: lea     rax, [rbp+70h+var_68]
+02999: mov     [rbp+70h+var_40], rax
+0299d: mov     [rbp+70h+var_48], rdi
+029a1: mov     [rbp+70h+var_30], rdi
+029a5: mov     [rbp+70h+var_28], rdi
+029a9: cmp     dword ptr ds:7FFE026Ch, 0Ah
+029b1: mov     cl, 55h ; 'U'
+029b3: jz      short loc_100029B7
+029b5: mov     cl, 52h ; 'R'
+029b7: call    sub_10000E80
+029bc: mov     [rsp+170h+var_120], edi
+029c0: mov     [rsp+170h+var_128], rdi
+029c5: mov     [rsp+170h+var_130], 21h ; '!'
+029cd: mov     [rsp+170h+var_138], 1
+029d5: mov     dword ptr [rsp+170h+var_140], 7
+029dd: lea     r9, [rbp+70h+var_80]
+029e1: lea     r8, [rbp+70h+var_50]
+029e5: lea     rcx, [rbp+70h+var_B0]
+029e9: mov     edx, 120089h
+029ee: mov     dword ptr [rsp+170h+var_148], esi
+029f2: mov     [rsp+170h+var_150], rdi
+029f7: call    rax
+029f9: test    eax, eax
+029fb: js      loc_100028D3
+02a01: mov     esi, 8000h
+02a06: or      rcx, 0FFFFFFFFFFFFFFFFh
+02a0a: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02a12: lea     r8, [rbp+70h+var_98]
+02a16: lea     rdx, [rbp+70h+var_A0]
+02a1a: mov     r9d, esi
+02a1d: jnz     short loc_10002A26
+02a1f: call    sub_10003A9C
+02a24: jmp     short loc_10002A2B
+02a26: call    sub_10003AA7
+02a2b: xor     eax, eax
+02a2d: lea     rdi, [rbp+70h+var_80]
+02a31: mov     [rbp+70h+var_E0], 265h
+02a39: and     [rbp+70h+var_F0], rax
+02a3d: lea     ecx, [rax+10h]
+02a40: xor     r8d, r8d
+02a43: rep stosb
+02a45: or      rcx, 0FFFFFFFFFFFFFFFFh
+02a49: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02a51: mov     dword ptr [rsp+170h+var_148], ebx
+02a55: lea     r9, [rbp+70h+var_E0]
+02a59: lea     rdx, [rbp+70h+var_F0]
+02a5d: mov     dword ptr [rsp+170h+var_150], 1000h
+02a65: jnz     short loc_10002A6E
+02a67: call    sub_10003A86
+02a6c: jmp     short loc_10002A73
+02a6e: call    sub_10003A91
+02a73: test    eax, eax
+02a75: js      loc_100028D3
+02a7b: mov     rdx, [rbp+70h+var_F0]
+02a7f: mov     rcx, [rbp+70h+var_E0]
+02a83: xor     eax, eax
+02a85: mov     rdi, rdx
+02a88: mov     r9b, 1
+02a8b: mov     r8d, 265h
+02a91: rep stosb
+02a93: mov     rcx, [rbp+70h+var_B0]
+02a97: mov     [rbp+70h+var_B8], rdx
+02a9b: call    sub_10002760
+02aa0: test    eax, eax
+02aa2: jnz     short loc_10002AB2
+02aa4: mov     rcx, [rbp+70h+var_B0]
+02aa8: call    sub_10001380
+02aad: jmp     loc_100028D3
+02ab2: mov     rax, [rbp+70h+var_B8]
+02ab6: xor     r8d, r8d
+02ab9: or      rcx, 0FFFFFFFFFFFFFFFFh
+02abd: mov     eax, [rax+3Ch]
+02ac0: and     [rsp+170h+var_F8], 0
+02ac6: mov     dword ptr [rsp+170h+var_148], ebx
+02aca: mov     [rbp+70h+var_E8], eax
+02acd: add     rax, rax
+02ad0: lea     r9, [rbp+70h+var_D8]
+02ad4: mov     [rbp+70h+var_D8], rax
+02ad8: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02ae0: lea     rdx, [rsp+170h+var_F8]
+02ae5: mov     dword ptr [rsp+170h+var_150], 1000h
+02aed: jnz     short loc_10002AF6
+02aef: call    sub_10003A86
+02af4: jmp     short loc_10002AFB
+02af6: call    sub_10003A91
+02afb: test    eax, eax
+02afd: js      loc_100028D3
+02b03: mov     r8, [rsp+170h+var_F8]
+02b08: mov     r9d, [rbp+70h+var_E8]
+02b0c: mov     rcx, [rbp+70h+var_D8]
+02b10: xor     eax, eax
+02b12: mov     rdi, r8
+02b15: mov     [rbp+70h+var_C0], r8
+02b19: rep stosb
+02b1b: mov     rcx, r8
+02b1e: mov     edx, r9d
+02b21: test    r9d, r9d
+02b24: jz      short loc_10002B3B
+02b26: mov     rdi, [rbp+70h+var_B8]
+02b2a: sub     rdi, r8
+02b2d: mov     al, [rcx+rdi+5Eh]
+02b31: mov     [rcx], al
+02b33: inc     rcx
+02b36: dec     rdx
+02b39: jnz     short loc_10002B2D
+02b3b: mov     rax, [rbp+70h+var_B8]
+02b3f: mov     edi, [rax+38h]
+02b42: cmp     edi, 0FFFFFFFFh
+02b45: jz      loc_10002CA9
+02b4b: test    dil, 10h
+02b4f: jz      loc_10002CD4
+02b55: mov     rdx, [rbp+70h+var_C8]
+02b59: mov     rcx, r8
+02b5c: add     rdx, 3D7h
+02b63: call    sub_10000D18
+02b68: test    eax, eax
+02b6a: jz      loc_10002CA9
+02b70: mov     rdx, [rbp+70h+var_C8]
+02b74: mov     rcx, [rbp+70h+var_C0]
+02b78: add     rdx, 3DBh
+02b7f: call    sub_10000D18
+02b84: test    eax, eax
+02b86: jz      loc_10002CA9
+02b8c: test    bl, dil
+02b8f: jnz     loc_10002CA9
+02b95: mov     eax, 2
+02b9a: test    al, dil
+02b9d: jnz     loc_10002CA9
+02ba3: bt      edi, 0Eh
+02ba7: jb      loc_10002CA9
+02bad: mov     rax, [rbp+70h+var_90]
+02bb1: and     [rsp+170h+var_110], 0
+02bb7: xor     r8d, r8d
+02bba: add     eax, [rbp+70h+var_E8]
+02bbd: mov     dword ptr [rsp+170h+var_148], ebx
+02bc1: lea     r9, [rsp+170h+var_108]
+02bc6: lea     rcx, ds:8[rax*2]
+02bce: lea     rdx, [rsp+170h+var_110]
+02bd3: mov     dword ptr [rsp+170h+var_150], 1000h
+02bdb: mov     [rsp+170h+var_108], rcx
+02be0: or      rcx, 0FFFFFFFFFFFFFFFFh
+02be4: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02bec: jnz     short loc_10002BF5
+02bee: call    sub_10003A86
+02bf3: jmp     short loc_10002BFA
+02bf5: call    sub_10003A91
+02bfa: test    eax, eax
+02bfc: js      loc_100028D3
+02c02: mov     r11, [rsp+170h+var_110]
+02c07: mov     rcx, [rsp+170h+var_108]
+02c0c: mov     rdx, [rbp+70h+arg_0]
+02c13: xor     eax, eax
+02c15: mov     rdi, r11
+02c18: rep stosb
+02c1a: mov     rcx, r11
+02c1d: call    sub_10000D94
+02c22: mov     rdx, [rbp+70h+var_C0]
+02c26: mov     rcx, r11
+02c29: call    sub_10000DCC
+02c2e: mov     rdx, [rbp+70h+var_C8]
+02c32: mov     rcx, r11
+02c35: add     rdx, 3E1h
+02c3c: call    sub_10000DCC
+02c41: mov     r9d, [rbp+70h+arg_18]
+02c48: mov     r8, [rbp+70h+arg_10]
+02c4f: mov     rdx, [rbp+70h+arg_8]
+02c56: lea     rax, [rbp+70h+var_CC]
+02c5a: mov     rcx, r11
+02c5d: mov     [rsp+170h+var_140], rax
+02c62: lea     rax, [rsp+170h+var_100]
+02c67: mov     [rsp+170h+var_148], rax
+02c6c: lea     rax, [rbp+70h+var_A8]
+02c70: mov     [rsp+170h+var_150], rax
+02c75: call    sub_10002868
+02c7a: or      rcx, 0FFFFFFFFFFFFFFFFh
+02c7e: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02c86: mov     r9d, esi
+02c89: lea     r8, [rsp+170h+var_108]
+02c8e: lea     rdx, [rsp+170h+var_110]
+02c93: jnz     short loc_10002C9C
+02c95: call    sub_10003A9C
+02c9a: jmp     short loc_10002CA1
+02c9c: call    sub_10003AA7
+02ca1: test    eax, eax
+02ca3: js      loc_100028D3
+02ca9: or      rdi, 0FFFFFFFFFFFFFFFFh
+02cad: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02cb5: mov     r9d, esi
+02cb8: lea     r8, [rbp+70h+var_D8]
+02cbc: lea     rdx, [rsp+170h+var_F8]
+02cc1: mov     rcx, rdi
+02cc4: jnz     loc_10002D8F
+02cca: call    sub_10003A9C
+02ccf: jmp     loc_10002D94
+02cd4: inc     [rsp+170h+var_100]
+02cd8: test    bl, dil
+02cdb: jnz     short loc_10002CA9
+02cdd: mov     eax, 2
+02ce2: test    al, dil
+02ce5: jnz     short loc_10002CA9
+02ce7: test    dil, 1
+02ceb: jnz     short loc_10002CA9
+02ced: bt      edi, 8
+02cf1: jb      short loc_10002CA9
+02cf3: bt      edi, 10h
+02cf7: jb      short loc_10002CA9
+02cf9: mov     rcx, [rbp+70h+var_90]
+02cfd: and     [rsp+170h+var_110], 0
+02d03: xor     r8d, r8d
+02d06: add     ecx, r9d
+02d09: mov     dword ptr [rsp+170h+var_148], ebx
+02d0d: lea     rdx, [rsp+170h+var_110]
+02d12: add     rcx, rcx
+02d15: lea     r9, [rsp+170h+var_108]
+02d1a: mov     dword ptr [rsp+170h+var_150], 1000h
+02d22: mov     [rsp+170h+var_108], rcx
+02d27: or      rcx, 0FFFFFFFFFFFFFFFFh
+02d2b: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02d33: jnz     short loc_10002D3C
+02d35: call    sub_10003A86
+02d3a: jmp     short loc_10002D41
+02d3c: call    sub_10003A91
+02d41: test    eax, eax
+02d43: js      loc_100028D3
+02d49: mov     r11, [rsp+170h+var_110]
+02d4e: mov     rcx, [rsp+170h+var_108]
+02d53: mov     rdx, [rbp+70h+arg_0]
+02d5a: xor     eax, eax
+02d5c: mov     rdi, r11
+02d5f: rep stosb
+02d61: mov     rcx, r11
+02d64: call    sub_10000D94
+02d69: mov     rdx, [rbp+70h+var_C0]
+02d6d: mov     rcx, r11
+02d70: call    sub_10000DCC
+02d75: mov     edx, [rbp+70h+arg_18]
+02d7b: lea     r8, [rbp+70h+var_A8]
+02d7f: mov     rcx, r11
+02d82: call    sub_100031EC
+02d87: mov     [rbp+70h+var_D0], eax
+02d8a: jmp     loc_10002C7A
+02d8f: call    sub_10003AA7
+02d94: test    eax, eax
+02d96: js      loc_100028D3
+02d9c: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02da4: mov     r9d, esi
+02da7: lea     r8, [rbp+70h+var_E0]
+02dab: lea     rdx, [rbp+70h+var_F0]
+02daf: mov     rcx, rdi
+02db2: jnz     short loc_10002DBB
+02db4: call    sub_10003A9C
+02db9: jmp     short loc_10002DC0
+02dbb: call    sub_10003AA7
+02dc0: test    eax, eax
+02dc2: js      loc_100028D3
+02dc8: and     [rbp+70h+var_F0], 0
+02dcd: mov     [rbp+70h+var_E0], 4CA000h
+02dd5: xor     r8d, r8d
+02dd8: cmp     dword ptr ds:7FFE026Ch, 0Ah
+02de0: mov     dword ptr [rsp+170h+var_148], ebx
+02de4: lea     r9, [rbp+70h+var_E0]
+02de8: lea     rdx, [rbp+70h+var_F0]
+02dec: mov     rcx, rdi
+02def: mov     dword ptr [rsp+170h+var_150], 1000h
+02df7: jnz     short loc_10002E00
+02df9: call    sub_10003A86
+02dfe: jmp     short loc_10002E05
+02e00: call    sub_10003A91
+02e05: test    eax, eax
+02e07: js      loc_100028D3
+02e0d: mov     rdx, [rbp+70h+var_F0]
+02e11: mov     rcx, [rbp+70h+var_E0]
+02e15: mov     r8d, 4CA000h
+02e1b: mov     [rbp+70h+var_70], rdx
+02e1f: xor     eax, eax
+02e21: mov     rdi, rdx
+02e24: xor     r9d, r9d
+02e27: rep stosb
+02e29: mov     rcx, [rbp+70h+var_B0]
+02e2d: call    sub_10002760
+02e32: test    eax, eax
+02e34: jz      loc_10003161
+02e3a: xor     ecx, ecx
+02e3c: mov     eax, ecx
+02e3e: mov     edx, 7FFE026Ch
+02e43: mov     dword ptr [rbp+70h+var_B8], ecx
+02e46: add     rax, [rbp+70h+var_70]
+02e4a: xor     r8d, r8d
+02e4d: or      rcx, 0FFFFFFFFFFFFFFFFh
+02e51: mov     [rbp+70h+var_88], rax
+02e55: mov     eax, [rax+3Ch]
+02e58: and     [rsp+170h+var_F8], 0
+02e5e: mov     [rbp+70h+var_E8], eax
+02e61: mov     [rbp+70h+var_58], rax
+02e65: add     rax, rax
+02e68: mov     [rbp+70h+var_D8], rax
+02e6c: cmp     dword ptr [rdx], 0Ah
+02e6f: mov     dword ptr [rsp+170h+var_148], ebx
+02e73: lea     rdx, [rsp+170h+var_F8]
+02e78: lea     r9, [rbp+70h+var_D8]
+02e7c: mov     dword ptr [rsp+170h+var_150], 1000h
+02e84: jnz     short loc_10002E8D
+02e86: call    sub_10003A86
+02e8b: jmp     short loc_10002E92
+02e8d: call    sub_10003A91
+02e92: test    eax, eax
+02e94: js      loc_100028D3
+02e9a: mov     r8, [rsp+170h+var_F8]
+02e9f: mov     rcx, [rbp+70h+var_D8]
+02ea3: mov     rdx, [rbp+70h+var_58]
+02ea7: mov     r9, [rbp+70h+var_88]
+02eab: xor     eax, eax
+02ead: mov     rdi, r8
+02eb0: rep stosb
+02eb2: mov     [rbp+70h+var_C0], r8
+02eb6: mov     rcx, r8
+02eb9: test    rdx, rdx
+02ebc: jz      short loc_10002ED2
+02ebe: mov     rdi, r9
+02ec1: sub     rdi, r8
+02ec4: mov     al, [rcx+rdi+5Eh]
+02ec8: mov     [rcx], al
+02eca: inc     rcx
+02ecd: dec     rdx
+02ed0: jnz     short loc_10002EC4
+02ed2: mov     edi, [r9+38h]
+02ed6: cmp     edi, 0FFFFFFFFh
+02ed9: jz      loc_1000310E
+02edf: test    dil, 10h
+02ee3: jz      loc_10003013
+02ee9: mov     rdx, [rbp+70h+var_C8]
+02eed: mov     rcx, r8
+02ef0: add     rdx, 3D7h
+02ef7: call    sub_10000D18
+02efc: test    eax, eax
+02efe: jz      loc_1000310E
+02f04: mov     rdx, [rbp+70h+var_C8]
+02f08: mov     rcx, [rbp+70h+var_C0]
+02f0c: add     rdx, 3DBh
+02f13: call    sub_10000D18
+02f18: test    eax, eax
+02f1a: jz      loc_1000310E
+02f20: test    bl, dil
+02f23: jnz     loc_1000310E
+02f29: mov     eax, 2
+02f2e: test    al, dil
+02f31: jnz     loc_1000310E
+02f37: bt      edi, 0Eh
+02f3b: jb      loc_1000310E
+02f41: mov     rax, [rbp+70h+var_90]
+02f45: and     [rsp+170h+var_110], 0
+02f4b: xor     r8d, r8d
+02f4e: add     eax, [rbp+70h+var_E8]
+02f51: mov     dword ptr [rsp+170h+var_148], ebx
+02f55: lea     r9, [rsp+170h+var_108]
+02f5a: lea     rcx, ds:8[rax*2]
+02f62: mov     eax, 7FFE026Ch
+02f67: lea     rdx, [rsp+170h+var_110]
+02f6c: mov     [rsp+170h+var_108], rcx
+02f71: or      rcx, 0FFFFFFFFFFFFFFFFh
+02f75: cmp     dword ptr [rax], 0Ah
+02f78: mov     dword ptr [rsp+170h+var_150], 1000h
+02f80: jnz     short loc_10002F89
+02f82: call    sub_10003A86
+02f87: jmp     short loc_10002F8E
+02f89: call    sub_10003A91
+02f8e: test    eax, eax
+02f90: js      loc_100028D3
+02f96: mov     r11, [rsp+170h+var_110]
+02f9b: mov     rcx, [rsp+170h+var_108]
+02fa0: mov     rdx, [rbp+70h+arg_0]
+02fa7: xor     eax, eax
+02fa9: mov     rdi, r11
+02fac: rep stosb
+02fae: mov     rcx, r11
+02fb1: call    sub_10000D94
+02fb6: mov     rdx, [rbp+70h+var_C0]
+02fba: mov     rcx, r11
+02fbd: call    sub_10000DCC
+02fc2: mov     rdx, [rbp+70h+var_C8]
+02fc6: mov     rcx, r11
+02fc9: add     rdx, 3E1h
+02fd0: call    sub_10000DCC
+02fd5: mov     r9d, [rbp+70h+arg_18]
+02fdc: mov     r8, [rbp+70h+arg_10]
+02fe3: mov     rdx, [rbp+70h+arg_8]
+02fea: lea     rax, [rbp+70h+var_CC]
+02fee: mov     rcx, r11
+02ff1: mov     [rsp+170h+var_140], rax
+02ff6: lea     rax, [rsp+170h+var_100]
+02ffb: mov     [rsp+170h+var_148], rax
+03000: lea     rax, [rbp+70h+var_A8]
+03004: mov     [rsp+170h+var_150], rax
+03009: call    sub_10002868
+0300e: jmp     loc_100030DF
+03013: inc     [rsp+170h+var_100]
+03017: test    bl, dil
+0301a: jnz     loc_1000310E
+03020: mov     eax, 2
+03025: test    al, dil
+03028: jnz     loc_1000310E
+0302e: test    dil, 1
+03032: jnz     loc_1000310E
+03038: bt      edi, 8
+0303c: jb      loc_1000310E
+03042: bt      edi, 10h
+03046: jb      loc_1000310E
+0304c: mov     rax, [rbp+70h+var_90]
+03050: mov     ecx, [rbp+70h+var_E8]
+03053: and     [rsp+170h+var_110], 0
+03059: add     ecx, eax
+0305b: mov     eax, 7FFE026Ch
+03060: xor     r8d, r8d
+03063: add     rcx, rcx
+03066: mov     dword ptr [rsp+170h+var_148], ebx
+0306a: lea     r9, [rsp+170h+var_108]
+0306f: mov     [rsp+170h+var_108], rcx
+03074: or      rcx, 0FFFFFFFFFFFFFFFFh
+03078: cmp     dword ptr [rax], 0Ah
+0307b: lea     rdx, [rsp+170h+var_110]
+03080: mov     dword ptr [rsp+170h+var_150], 1000h
+03088: jnz     short loc_10003091
+0308a: call    sub_10003A86
+0308f: jmp     short loc_10003096
+03091: call    sub_10003A91
+03096: test    eax, eax
+03098: js      loc_100028D3
+0309e: mov     r11, [rsp+170h+var_110]
+030a3: mov     rcx, [rsp+170h+var_108]
+030a8: mov     rdx, [rbp+70h+arg_0]
+030af: xor     eax, eax
+030b1: mov     rdi, r11
+030b4: rep stosb
+030b6: mov     rcx, r11
+030b9: call    sub_10000D94
+030be: mov     rdx, [rbp+70h+var_C0]
+030c2: mov     rcx, r11
+030c5: call    sub_10000DCC
+030ca: mov     edx, [rbp+70h+arg_18]
+030d0: lea     r8, [rbp+70h+var_A8]
+030d4: mov     rcx, r11
+030d7: call    sub_100031EC
+030dc: add     [rbp+70h+var_D0], eax
+030df: mov     eax, 7FFE026Ch
+030e4: or      rcx, 0FFFFFFFFFFFFFFFFh
+030e8: mov     r9d, esi
+030eb: cmp     dword ptr [rax], 0Ah
+030ee: lea     r8, [rsp+170h+var_108]
+030f3: lea     rdx, [rsp+170h+var_110]
+030f8: jnz     short loc_10003101
+030fa: call    sub_10003A9C
+030ff: jmp     short loc_10003106
+03101: call    sub_10003AA7
+03106: test    eax, eax
+03108: js      loc_100028D3
+0310e: mov     eax, 7FFE026Ch
+03113: or      rcx, 0FFFFFFFFFFFFFFFFh
+03117: mov     r9d, esi
+0311a: cmp     dword ptr [rax], 0Ah
+0311d: lea     r8, [rbp+70h+var_D8]
+03121: lea     rdx, [rsp+170h+var_F8]
+03126: jnz     short loc_1000312F
+03128: call    sub_10003A9C
+0312d: jmp     short loc_10003134
+0312f: call    sub_10003AA7
+03134: test    eax, eax
+03136: js      loc_100028D3
+0313c: mov     rax, [rbp+70h+var_88]
+03140: cmp     dword ptr [rax], 0
+03143: jz      short loc_1000314F
+03145: mov     ecx, dword ptr [rbp+70h+var_B8]
+03148: add     ecx, [rax]
+0314a: jmp     loc_10002E3C
+0314f: mov     rdx, [rbp+70h+var_70]
+03153: mov     r8d, 4CA000h
+03159: mov     ecx, r8d
+0315c: jmp     loc_10002E1F
+03161: or      rcx, 0FFFFFFFFFFFFFFFFh
+03165: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0316d: mov     r9d, esi
+03170: lea     r8, [rbp+70h+var_E0]
+03174: lea     rdx, [rbp+70h+var_F0]
+03178: jnz     short loc_10003181
+0317a: call    sub_10003A9C
+0317f: jmp     short loc_10003186
+03181: call    sub_10003AA7
+03186: test    eax, eax
+03188: js      loc_100028D3
+0318e: mov     rcx, [rbp+70h+var_B0]
+03192: call    sub_10001380
+03197: mov     edi, [rbp+70h+var_D0]
+0319a: test    edi, edi
+0319c: jz      short loc_100031B8
+0319e: mov     rdx, [rbp+70h+arg_10]
+031a5: mov     rcx, [rbp+70h+arg_0]
+031ac: call    sub_1000338C
+031b1: mov     edx, [rbp+70h+var_CC]
+031b4: add     edx, edi
+031b6: jmp     short loc_100031BB
+031b8: mov     edx, [rbp+70h+var_CC]
+031bb: mov     rax, [rbp+70h+var_A8]
+031bf: mov     rcx, [rbp+70h+arg_20]
+031c6: add     [rcx], rax
+031c9: mov     eax, [rsp+170h+var_100]
+031cd: mov     rcx, [rbp+70h+arg_28]
+031d4: add     [rcx], eax
+031d6: mov     rax, [rbp+70h+arg_30]
+031dd: add     [rax], edx
+031df: add     rsp, 158h
+031e6: pop     rdi
+031e7: pop     rsi
+031e8: pop     rbx
+031e9: pop     rbp
+031ea: retn
+031eb: int     3; Trap to Debugger
+031ec: mov     rax, rsp
+031ef: mov     [rax+8], rbx
+031f3: mov     [rax+10h], rbp
+031f7: mov     [rax+18h], rsi
+031fb: mov     [rax+20h], rdi
+031ff: push    r14
+03201: sub     rsp, 20h
+03205: xor     ebx, ebx
+03207: mov     rbp, r8
+0320a: mov     r14d, edx
+0320d: mov     rsi, rcx
+03210: mov     r9, rcx
+03213: lea     r11d, [rbx+1]
+03217: mov     edi, ebx
+03219: movzx   eax, word ptr [r9]
+0321d: add     r9, 2
+03221: test    ax, ax
+03224: jnz     short loc_10003219
+03226: sub     r9, rcx
+03229: sar     r9, 1
+0322c: dec     r9d
+0322f: lea     ecx, [r9-1]
+03233: jmp     short loc_1000323B
+03235: test    ecx, ecx
+03237: jz      short loc_10003242
+03239: dec     ecx
+0323b: cmp     word ptr [rsi+rcx*2], 2Eh ; '.'
+03240: jnz     short loc_10003235
+03242: mov     eax, r9d
+03245: sub     eax, ecx
+03247: dec     eax
+03249: cmp     eax, 5
+0324c: ja      loc_100032F1
+03252: cmp     ecx, r9d
+03255: jnb     loc_100032F1
+0325b: lea     r10, [rsi+rcx*2]
+0325f: movzx   edx, word ptr [r10]
+03263: lea     eax, [rdx-41h]
+03266: cmp     eax, 19h
+03269: ja      short loc_1000326E
+0326b: add     edx, 20h ; ' '
+0326e: lea     eax, [rdx-61h]
+03271: cmp     eax, 19h
+03274: ja      short loc_100032DA
+03276: mov     r8d, r9d
+03279: sub     r8d, ecx
+0327c: dec     r8d
+0327f: jnz     short loc_10003286
+03281: add     edi, 0FFFFFFA0h
+03284: add     edi, edx
+03286: cmp     r8d, 1
+0328a: jnz     short loc_10003294
+0328c: lea     eax, [rdx-60h]
+0328f: imul    eax, 1Bh
+03292: add     edi, eax
+03294: cmp     r8d, 2
+03298: jnz     short loc_100032A5
+0329a: lea     eax, [rdx-60h]
+0329d: imul    eax, 2D9h
+032a3: add     edi, eax
+032a5: cmp     r8d, 3
+032a9: jnz     short loc_100032B6
+032ab: lea     eax, [rdx-60h]
+032ae: imul    eax, 4CE3h
+032b4: add     edi, eax
+032b6: cmp     r8d, 4
+032ba: jnz     short loc_100032C7
+032bc: lea     eax, [rdx-60h]
+032bf: imul    eax, 81BF1h
+032c5: add     edi, eax
+032c7: cmp     r8d, 5
+032cb: jnz     short loc_100032DD
+032cd: lea     eax, [rdx-60h]
+032d0: imul    eax, 0DAF26Bh
+032d6: add     edi, eax
+032d8: jmp     short loc_100032DD
+032da: mov     r11d, ebx
+032dd: inc     ecx
+032df: add     r10, 2
+032e3: cmp     ecx, r9d
+032e6: jb      loc_1000325F
+032ec: test    r11d, r11d
+032ef: jz      short loc_100032F3
+032f1: mov     edi, ebx
+032f3: call    sub_1000B223
+032f8: mov     r8, rax
+032fb: test    r14d, r14d
+032fe: jz      short loc_1000333D
+03300: add     rax, 3FDh
+03306: mov     edx, 2C1h
+0330b: cmp     edi, [rax]
+0330d: jz      short loc_1000335E
+0330f: inc     ebx
+03311: add     rax, 4
+03315: cmp     ebx, edx
+03317: jb      short loc_1000330B
+03319: add     r8, 0F01h
+03320: mov     ecx, 2CAh
+03325: mov     eax, [r8]
+03328: sub     eax, 0AE0h
+0332d: cmp     edi, eax
+0332f: jz      short loc_1000335E
+03331: inc     edx
+03333: add     r8, 4
+03337: cmp     edx, ecx
+03339: jb      short loc_10003325
+0333b: jmp     short loc_1000335A
+0333d: mov     ecx, 2CAh
+03342: add     rax, 0F25h
+03348: cmp     edi, [rax]
+0334a: jz      short loc_1000335E
+0334c: inc     ecx
+0334e: add     rax, 4
+03352: cmp     ecx, 2EBh
+03358: jb      short loc_10003348
+0335a: xor     eax, eax
+0335c: jmp     short loc_1000336F
+0335e: mov     rcx, rsi
+03361: call    sub_100019B0
+03366: add     [rbp+0], rax
+0336a: mov     eax, 1
+0336f: mov     rbx, [rsp+28h+arg_0]
+03374: mov     rbp, [rsp+28h+arg_8]
+03379: mov     rsi, [rsp+28h+arg_10]
+0337e: mov     rdi, [rsp+28h+arg_18]
+03383: add     rsp, 20h
+03387: pop     r14
+03389: retn
+0338a: int     3; Trap to Debugger
+0338b: int     3; Trap to Debugger
+0338c: mov     [rsp-8+arg_8], rdx
+03391: push    rbp
+03392: push    rbx
+03393: push    rsi
+03394: push    rdi
+03395: push    r12
+03397: push    r13
+03399: push    r14
+0339b: push    r15
+0339d: lea     rbp, [rsp-1Fh]
+033a2: sub     rsp, 0C8h
+033a9: xor     ebx, ebx
+033ab: xor     eax, eax
+033ad: mov     rsi, rcx
+033b0: mov     [rbp+57h+var_A0], rbx
+033b4: mov     [rbp+57h+var_98], rax
+033b8: mov     [rbp+57h+arg_18], rbx
+033bc: call    sub_1000B223
+033c1: mov     rdi, rsi
+033c4: lea     r8d, [rbx+2]
+033c8: mov     r13, rax
+033cb: movzx   eax, word ptr [rdi]
+033ce: add     rdi, r8
+033d1: test    ax, ax
+033d4: jnz     short loc_100033CB
+033d6: sub     rdi, rsi
+033d9: mov     rdx, rsi
+033dc: sar     rdi, 1
+033df: cmp     word ptr [rsi+rdi*2-4], 5Ch ; '\'
+033e5: jnz     short loc_10003420
+033e7: movzx   eax, word ptr [rdx]
+033ea: add     rdx, r8
+033ed: test    ax, ax
+033f0: jnz     short loc_100033E7
+033f2: lea     r14, [r13+3E5h]
+033f9: mov     rcx, r14
+033fc: movzx   eax, word ptr [rcx]
+033ff: add     rcx, r8
+03402: test    ax, ax
+03405: jnz     short loc_100033FC
+03407: sub     rcx, r14
+0340a: sub     rdx, rsi
+0340d: sar     rcx, 1
+03410: sar     rdx, 1
+03413: add     rcx, rdx
+03416: lea     r15, ds:6[rcx*2]
+0341e: jmp     short loc_10003457
+03420: movzx   eax, word ptr [rdx]
+03423: add     rdx, r8
+03426: test    ax, ax
+03429: jnz     short loc_10003420
+0342b: lea     r14, [r13+3E5h]
+03432: mov     rcx, r14
+03435: movzx   eax, word ptr [rcx]
+03438: add     rcx, r8
+0343b: test    ax, ax
+0343e: jnz     short loc_10003435
+03440: sub     rcx, r14
+03443: sub     rdx, rsi
+03446: sar     rcx, 1
+03449: sar     rdx, 1
+0344c: add     rcx, rdx
+0344f: lea     r15, ds:8[rcx*2]
+03457: or      r12, 0FFFFFFFFFFFFFFFFh
+0345b: mov     [rbp+57h+arg_10], r15
+0345f: xor     r8d, r8d
+03462: cmp     dword ptr ds:7FFE026Ch, 0Ah
+0346a: mov     dword ptr [rsp+100h+var_D8], 4
+03472: lea     r9, [rbp+57h+arg_10]
+03476: mov     rcx, r12
+03479: lea     rdx, [rbp+57h+arg_18]
+0347d: mov     dword ptr [rsp+100h+var_E0], 1000h
+03485: jnz     short loc_1000348E
+03487: call    sub_10003A86
+0348c: jmp     short loc_10003493
+0348e: call    sub_10003A91
+03493: test    eax, eax
+03495: jns     short loc_1000349E
+03497: xor     eax, eax
+03499: jmp     loc_100036CE
+0349e: mov     r11, [rbp+57h+arg_18]
+034a2: mov     rcx, [rbp+57h+arg_10]
+034a6: xor     eax, eax
+034a8: mov     rdi, r11
+034ab: mov     rdx, r13
+034ae: rep stosb
+034b0: mov     rcx, r11
+034b3: call    sub_10000D94
+034b8: mov     rdx, rsi
+034bb: mov     rcx, r11
+034be: call    sub_10000DCC
+034c3: mov     rcx, rsi
+034c6: mov     edi, 2
+034cb: movzx   eax, word ptr [rcx]
+034ce: add     rcx, rdi
+034d1: test    ax, ax
+034d4: jnz     short loc_100034CB
+034d6: sub     rcx, rsi
+034d9: sar     rcx, 1
+034dc: cmp     word ptr [rsi+rcx*2-4], 5Ch ; '\'
+034e2: jz      short loc_100034F3
+034e4: lea     rdx, [r13+3E1h]
+034eb: mov     rcx, r11
+034ee: call    sub_10000DCC
+034f3: mov     rdx, r14
+034f6: mov     rcx, r11
+034f9: call    sub_10000DCC
+034fe: movzx   eax, r15w
+03502: mov     [rbp+57h+var_8E], r15w
+03507: sub     ax, di
+0350a: lea     rdi, [rbp+57h+var_80]
+0350e: mov     [rbp+57h+var_88], r11
+03512: mov     [rbp+57h+var_90], ax
+03516: xor     eax, eax
+03518: mov     [rbp+57h+var_70], 30h ; '0'
+0351f: lea     ecx, [rax+10h]
+03522: mov     [rbp+57h+var_68], rbx
+03526: mov     [rbp+57h+var_58], 40h ; '@'
+0352d: rep stosb
+0352f: lea     rax, [rbp+57h+var_90]
+03533: mov     [rbp+57h+var_50], rbx
+03537: mov     [rbp+57h+var_60], rax
+0353b: mov     [rbp+57h+var_48], rbx
+0353f: xor     edx, edx
+03541: cmp     dword ptr ds:7FFE026Ch, 0Ah
+03549: mov     cl, 55h ; 'U'
+0354b: jz      short loc_1000354F
+0354d: mov     cl, 52h ; 'R'
+0354f: call    sub_10000E80
+03554: mov     [rsp+100h+var_B0], ebx
+03558: mov     [rsp+100h+var_B8], rbx
+0355d: mov     dword ptr [rsp+100h+var_C0], 20h ; ' '
+03565: mov     dword ptr [rsp+100h+var_C8], 5
+0356d: mov     [rsp+100h+var_D0], 2
+03575: lea     r9, [rbp+57h+var_80]
+03579: lea     r8, [rbp+57h+var_70]
+0357d: lea     rcx, [rbp+57h+arg_0]
+03581: mov     edx, 120116h
+03586: mov     dword ptr [rsp+100h+var_D8], 80h
+0358e: mov     [rsp+100h+var_E0], rbx
+03593: call    rax
+03595: mov     rcx, [rbp+57h+arg_0]
+03599: cmp     rcx, r12
+0359c: jz      loc_1000369B
+035a2: test    eax, eax
+035a4: js      loc_1000369B
+035aa: xor     edx, edx
+035ac: cmp     dword ptr ds:7FFE026Ch, 0Ah
+035b4: mov     cl, 8
+035b6: jz      short loc_100035BA
+035b8: mov     cl, 5
+035ba: call    sub_10000E80
+035bf: mov     rcx, [rbp+57h+arg_0]
+035c3: mov     [rsp+100h+var_C0], rbx
+035c8: mov     rdi, rax
+035cb: mov     [rsp+100h+var_C8], rbx
+035d0: lea     rax, [r13+344Eh]
+035d7: mov     [rsp+100h+var_D0], 16Dh
+035df: mov     [rsp+100h+var_D8], rax
+035e4: lea     rax, [rbp+57h+var_A0]
+035e8: xor     r9d, r9d
+035eb: xor     r8d, r8d
+035ee: xor     edx, edx
+035f0: mov     [rsp+100h+var_E0], rax
+035f5: call    rdi
+035f7: mov     rsi, [rbp+57h+arg_8]
+035fb: mov     rdi, rsi
+035fe: mov     al, [rdi]
+03600: inc     rdi
+03603: test    al, al
+03605: jnz     short loc_100035FE
+03607: sub     edi, esi
+03609: xor     edx, edx
+0360b: mov     cl, 8
+0360d: dec     edi
+0360f: cmp     dword ptr ds:7FFE026Ch, 0Ah
+03617: jz      short loc_1000361B
+03619: mov     cl, 5
+0361b: call    sub_10000E80
+03620: mov     rcx, [rbp+57h+arg_0]
+03624: mov     [rsp+100h+var_C0], rbx
+03629: mov     [rsp+100h+var_C8], rbx
+0362e: lea     rdx, [rbp+57h+var_A0]
+03632: mov     [rsp+100h+var_D0], edi
+03636: mov     [rsp+100h+var_D8], rsi
+0363b: mov     [rsp+100h+var_E0], rdx
+03640: xor     r9d, r9d
+03643: xor     edx, edx
+03645: xor     r8d, r8d
+03648: call    rax
+0364a: xor     edx, edx
+0364c: cmp     dword ptr ds:7FFE026Ch, 0Ah
+03654: mov     cl, 8
+03656: jz      short loc_1000365A
+03658: mov     cl, 5
+0365a: call    sub_10000E80
+0365f: mov     rcx, [rbp+57h+arg_0]
+03663: mov     [rsp+100h+var_C0], rbx
+03668: mov     rdi, rax
+0366b: mov     [rsp+100h+var_C8], rbx
+03670: lea     rax, [r13+35BCh]
+03677: mov     [rsp+100h+var_D0], 41B4h
+0367f: mov     [rsp+100h+var_D8], rax
+03684: lea     rax, [rbp+57h+var_A0]
+03688: xor     r9d, r9d
+0368b: xor     r8d, r8d
+0368e: xor     edx, edx
+03690: mov     [rsp+100h+var_E0], rax
+03695: call    rdi
+03697: mov     rcx, [rbp+57h+arg_0]
+0369b: call    sub_10001380
+036a0: cmp     dword ptr ds:7FFE026Ch, 0Ah
+036a8: mov     r9d, 8000h
+036ae: lea     r8, [rbp+57h+arg_10]
+036b2: lea     rdx, [rbp+57h+arg_18]
+036b6: mov     rcx, r12
+036b9: jnz     short loc_100036C2
+036bb: call    sub_10003A9C
+036c0: jmp     short loc_100036C7
+036c2: call    sub_10003AA7
+036c7: test    eax, eax
+036c9: setns   bl
+036cc: mov     eax, ebx
+036ce: add     rsp, 0C8h
+036d5: pop     r15
+036d7: pop     r14
+036d9: pop     r13
+036db: pop     r12
+036dd: pop     rdi
+036de: pop     rsi
+036df: pop     rbx
+036e0: pop     rbp
+036e1: retn
+036e2: int     3; Trap to Debugger
+036e3: int     3; Trap to Debugger
+036e4: mov     rax, rsp
+036e7: mov     [rax+8], rbx
+036eb: mov     [rax+10h], rsi
+036ef: mov     [rax+18h], rdi
+036f3: mov     [rax+20h], r12
+036f7: push    rbp
+036f8: push    r14
+036fa: push    r15
+036fc: lea     rbp, [rax-0C8h]
+03703: sub     rsp, 1B0h
+0370a: xor     r12d, r12d
+0370d: mov     rdi, rcx
+03710: mov     ecx, 876F8B31h
+03715: mov     esi, r9d
+03718: mov     r14d, r8d
+0371b: mov     r15d, edx
+0371e: mov     [rsp+1C0h+var_18C], r12b
+03723: mov     [rsp+1C0h+var_19E], r12b
+03728: mov     [rbp+0C0h+var_11C], r12b
+0372c: mov     [rsp+1C0h+var_166], r12b
+03731: mov     [rsp+1C0h+var_148], 63656467h
+03739: mov     [rsp+1C0h+var_144], 776877h
+03741: mov     [rsp+1C0h+var_17C], 2Eh ; '.'
+03748: mov     [rsp+1C0h+var_198], 7077616Ch
+03750: mov     [rsp+1C0h+var_194], 2E74736Fh
+03758: mov     [rsp+1C0h+var_190], 6F666E69h
+03760: mov     [rsp+1C0h+var_180], 2Fh ; '/'
+03767: mov     [rsp+1C0h+var_1A0], 265Eh
+0376e: mov     [rsp+1C0h+var_160], 20646D63h
+03776: mov     [rsp+1C0h+var_15C], 2220632Fh
+0377e: mov     [rsp+1C0h+var_158], 72617473h
+03786: mov     [rsp+1C0h+var_154], 74682074h
+0378e: mov     [rsp+1C0h+var_150], 2F3A7074h
+03796: mov     [rsp+1C0h+var_14C], 2Fh ; '/'
+0379d: mov     [rbp+0C0h+var_140], 20646D63h
+037a4: mov     [rbp+0C0h+var_13C], 2220632Fh
+037ab: mov     [rbp+0C0h+var_138], 72617473h
+037b2: mov     [rbp+0C0h+var_134], 696D2074h
+037b9: mov     [rbp+0C0h+var_130], 736F7263h
+037c0: mov     [rbp+0C0h+var_12C], 2D74666Fh
+037c7: mov     [rbp+0C0h+var_128], 65676465h
+037ce: mov     [rbp+0C0h+var_124], 7474683Ah
+037d5: mov     [rbp+0C0h+var_120], 2F2F3A70h
+037dc: mov     [rsp+1C0h+var_178], 22h ; '"'
+037e3: mov     [rsp+1C0h+var_170], 33323130h
+037eb: mov     [rsp+1C0h+var_16C], 37363534h
+037f3: mov     [rsp+1C0h+var_168], 3938h
+037fa: call    sub_10000008
+037ff: cmp     dword ptr ds:7FFE026Ch, 0Ah
+03807: mov     rbx, rax
+0380a: jnz     short loc_10003839
+0380c: lea     rdx, [rbp+0C0h+var_140]
+03810: mov     cl, [rdx]
+03812: inc     rdx
+03815: test    cl, cl
+03817: jnz     short loc_10003810
+03819: lea     rax, [rbp+0C0h+var_140]
+0381d: sub     rdx, rax
+03820: dec     rdx
+03823: jz      short loc_10003866
+03825: mov     rcx, r12
+03828: mov     al, byte ptr [rbp+rcx+0C0h+var_140]
+0382c: inc     rcx
+0382f: mov     [rbp+rcx+0C0h+var_111], al
+03833: test    al, al
+03835: jnz     short loc_10003828
+03837: jmp     short loc_10003866
+03839: lea     rcx, [rsp+1C0h+var_160]
+0383e: mov     al, [rcx]
+03840: inc     rcx
+03843: test    al, al
+03845: jnz     short loc_1000383E
+03847: lea     rax, [rsp+1C0h+var_160]
+0384c: sub     rcx, rax
+0384f: dec     rcx
+03852: jz      short loc_10003866
+03854: mov     rcx, r12
+03857: mov     al, byte ptr [rsp+rcx+1C0h+var_160]
+0385b: inc     rcx
+0385e: mov     [rbp+rcx+0C0h+var_111], al
+03862: test    al, al
+03864: jnz     short loc_10003857
+03866: lea     rcx, [rbp+0C0h+var_110]
+0386a: mov     rdx, rdi
+0386d: call    sub_10000E30
+03872: lea     rdx, [rsp+1C0h+var_17C]
+03877: lea     rcx, [rbp+0C0h+var_110]
+0387b: call    sub_10000E30
+03880: lea     rdx, [rsp+1C0h+var_198]
+03885: lea     rcx, [rbp+0C0h+var_110]
+03889: call    sub_10000E30
+0388e: lea     rdx, [rsp+1C0h+var_180]
+03893: lea     rcx, [rbp+0C0h+var_110]
+03897: call    sub_10000E30
+0389c: lea     rdx, [rsp+1C0h+var_148]
+038a1: lea     rcx, [rbp+0C0h+var_110]
+038a5: call    sub_10000E30
+038aa: lea     rdx, [rsp+1C0h+var_1A0]
+038af: lea     rcx, [rbp+0C0h+var_110]
+038b3: call    sub_10000E30
+038b8: xor     eax, eax
+038ba: lea     rdi, [rsp+1C0h+var_198]
+038bf: lea     r12d, [rax+28h]
+038c3: lea     r8, [rsp+1C0h+var_198]
+038c8: mov     edx, r15d
+038cb: mov     ecx, r12d
+038ce: rep stosb
+038d0: lea     rcx, [rsp+1C0h+var_170]
+038d5: call    sub_10000C68
+038da: lea     rdx, [rsp+1C0h+var_198]
+038df: lea     rcx, [rbp+0C0h+var_110]
+038e3: call    sub_10000E30
+038e8: lea     rdx, [rsp+1C0h+var_1A0]
+038ed: lea     rcx, [rbp+0C0h+var_110]
+038f1: call    sub_10000E30
+038f6: mov     edx, [rbp+0C0h+arg_20]
+038fc: xor     eax, eax
+038fe: lea     rdi, [rsp+1C0h+var_198]
+03903: mov     ecx, r12d
+03906: lea     r8, [rsp+1C0h+var_198]
+0390b: rep stosb
+0390d: lea     rcx, [rsp+1C0h+var_170]
+03912: call    sub_10000C68
+03917: lea     rdx, [rsp+1C0h+var_198]
+0391c: lea     rcx, [rbp+0C0h+var_110]
+03920: call    sub_10000E30
+03925: lea     rdx, [rsp+1C0h+var_1A0]
+0392a: lea     rcx, [rbp+0C0h+var_110]
+0392e: call    sub_10000E30
+03933: xor     eax, eax
+03935: lea     rdi, [rsp+1C0h+var_198]
+0393a: mov     ecx, r12d
+0393d: lea     r8, [rsp+1C0h+var_198]
+03942: mov     edx, esi
+03944: rep stosb
+03946: lea     rcx, [rsp+1C0h+var_170]
+0394b: call    sub_10000C68
+03950: lea     rdx, [rsp+1C0h+var_198]
+03955: lea     rcx, [rbp+0C0h+var_110]
+03959: call    sub_10000E30
+0395e: lea     rdx, [rsp+1C0h+var_1A0]
+03963: lea     rcx, [rbp+0C0h+var_110]
+03967: call    sub_10000E30
+0396c: xor     eax, eax
+0396e: lea     rdi, [rsp+1C0h+var_198]
+03973: mov     ecx, r12d
+03976: lea     r8, [rsp+1C0h+var_198]
+0397b: mov     edx, r14d
+0397e: rep stosb
+03980: lea     rcx, [rsp+1C0h+var_170]
+03985: call    sub_10000C68
+0398a: lea     rdx, [rsp+1C0h+var_198]
+0398f: lea     rcx, [rbp+0C0h+var_110]
+03993: call    sub_10000E30
+03998: lea     rdx, [rsp+1C0h+var_1A0]
+0399d: lea     rcx, [rbp+0C0h+var_110]
+039a1: call    sub_10000E30
+039a6: xor     eax, eax
+039a8: cmp     dword ptr ds:7FFE026Ch, 0Ah
+039b0: lea     rdi, [rsp+1C0h+var_198]
+039b5: mov     ecx, r12d
+039b8: rep stosb
+039ba: jnz     short loc_10003A07
+039bc: mov     rax, ds:7FFE0308h
+039c4: lea     rcx, [rbp+0C0h+var_110]
+039c8: mov     byte ptr [rsp+1C0h+var_198], 32h ; '2'
+039cd: neg     rax
+039d0: sbb     dl, dl
+039d2: add     dl, 32h ; '2'
+039d5: mov     byte ptr [rsp+1C0h+var_198+1], dl
+039d9: lea     rdx, [rsp+1C0h+var_198]
+039de: call    sub_10000E30
+039e3: mov     edx, ds:7FFE0260h
+039ea: xor     eax, eax
+039ec: lea     rdi, [rsp+1C0h+var_198]
+039f1: mov     ecx, r12d
+039f4: lea     r8, [rsp+1C0h+var_198]
+039f9: rep stosb
+039fb: lea     rcx, [rsp+1C0h+var_170]
+03a00: call    sub_10000C68
+03a05: jmp     short loc_10003A20
+03a07: mov     rax, ds:7FFE0300h
+03a0f: mov     byte ptr [rsp+1C0h+var_198], 31h ; '1'
+03a14: neg     rax
+03a17: sbb     cl, cl
+03a19: add     cl, 32h ; '2'
+03a1c: mov     byte ptr [rsp+1C0h+var_198+1], cl
+03a20: lea     rdx, [rsp+1C0h+var_198]
+03a25: lea     rcx, [rbp+0C0h+var_110]
+03a29: call    sub_10000E30
+03a2e: lea     rdx, [rsp+1C0h+var_178]
+03a33: lea     rcx, [rbp+0C0h+var_110]
+03a37: call    sub_10000E30
+03a3c: lea     rcx, [rbp+0C0h+var_110]
+03a40: xor     edx, edx
+03a42: call    rbx
+03a44: lea     r11, [rsp+1C0h+var_10]
+03a4c: mov     rbx, [r11+20h]
+03a50: mov     rsi, [r11+28h]
+03a54: mov     rdi, [r11+30h]
+03a58: mov     r12, [r11+38h]
+03a5c: mov     rsp, r11
+03a5f: pop     r15
+03a61: pop     r14
+03a63: pop     rbp
+03a64: retn
+03a65: int     3; Trap to Debugger
+03a66: int     3; Trap to Debugger
+03a67: int     3; Trap to Debugger
+03a68: int     3; Trap to Debugger
+03a69: int     3; Trap to Debugger
+03a6a: int     3; Trap to Debugger
+03a6b: int     3; Trap to Debugger
+03a6c: int     3; Trap to Debugger
+03a6d: int     3; Trap to Debugger
+03a6e: int     3; Trap to Debugger
+03a6f: int     3; Trap to Debugger
+03a70: push    rsi
+03a71: mov     rsi, rsp
+03a74: and     rsp, 0FFFFFFFFFFFFFFF0h
+03a78: sub     rsp, 20h
+03a7c: call    sub_10000104
+03a81: mov     rsp, rsi
+03a84: pop     rsi
+03a85: retn
+03a86: mov     r10, rcx
+03a89: mov     eax, 18h
+03a8e: syscall; Low latency system call
+03a90: retn
+03a91: mov     r10, rcx
+03a94: mov     eax, 15h
+03a99: syscall; Low latency system call
+03a9b: retn
+03a9c: mov     r10, rcx
+03a9f: mov     eax, 1Eh
+03aa4: syscall; Low latency system call
+03aa6: retn
+03aa7: mov     r10, rcx
+03aaa: mov     eax, 1Bh
+03aaf: syscall; Low latency system call
+03ab1: retn
+03ab2: pop     rsp

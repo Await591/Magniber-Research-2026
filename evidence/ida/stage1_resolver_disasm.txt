@@ -1,0 +1,79 @@
+00008: mov     [rsp+arg_0], rbx
+0000d: mov     [rsp+arg_8], rsi
+00012: push    rdi
+00013: sub     rsp, 10h
+00017: mov     rax, gs:60h
+00020: mov     esi, ecx
+00022: mov     rdx, [rax+18h]
+00026: mov     r9, [rdx+10h]
+0002a: mov     r8, [r9+30h]
+0002e: test    r8, r8
+00031: jz      loc_100000EF
+00037: movups  xmm0, xmmword ptr [r9+58h]
+0003c: movsxd  rax, dword ptr [r8+3Ch]
+00040: mov     r9, [r9]
+00043: mov     ebx, [rax+r8+88h]
+0004b: xor     edx, edx
+0004d: movdqu  [rsp+18h+var_18], xmm0
+00052: test    ebx, ebx
+00054: jz      short loc_1000002A
+00056: mov     rax, qword ptr [rsp+18h+var_18]
+0005a: shr     rax, 10h
+0005e: movzx   r10d, ax
+00062: test    r10d, r10d
+00065: jz      short loc_10000087
+00067: mov     rcx, qword ptr [rsp+18h+var_18+8]
+0006c: mov     r11d, r10d
+0006f: ror     edx, 0Dh
+00072: cmp     byte ptr [rcx], 61h ; 'a'
+00075: movsx   eax, byte ptr [rcx]
+00078: jl      short loc_1000007D
+0007a: add     edx, 0FFFFFFE0h
+0007d: add     edx, eax
+0007f: inc     rcx
+00082: dec     r11
+00085: jnz     short loc_1000006F
+00087: lea     r10, [r8+rbx]
+0008b: xor     ecx, ecx
+0008d: mov     edi, [r10+20h]
+00091: add     rdi, r8
+00094: cmp     [r10+18h], ecx
+00098: jbe     short loc_1000002A
+0009a: mov     ebx, [rdi]
+0009c: xor     r11d, r11d
+0009f: lea     rdi, [rdi+4]
+000a3: add     rbx, r8
+000a6: ror     r11d, 0Dh
+000aa: movsx   eax, byte ptr [rbx]
+000ad: inc     rbx
+000b0: add     r11d, eax
+000b3: cmp     byte ptr [rbx-1], 0
+000b7: jnz     short loc_100000A6
+000b9: lea     eax, [r11+rdx]
+000bd: cmp     eax, esi
+000bf: jz      short loc_100000CE
+000c1: inc     ecx
+000c3: cmp     ecx, [r10+18h]
+000c7: jb      short loc_1000009A
+000c9: jmp     loc_1000002A
+000ce: mov     eax, [r10+24h]
+000d2: add     ecx, ecx
+000d4: add     rax, r8
+000d7: movzx   eax, word ptr [rcx+rax]
+000db: mov     ecx, [r10+1Ch]
+000df: shl     eax, 2
+000e2: cdqe
+000e4: add     rax, r8
+000e7: mov     eax, [rcx+rax]
+000ea: add     rax, r8
+000ed: jmp     short loc_100000F1
+000ef: xor     eax, eax
+000f1: mov     rbx, [rsp+18h+arg_0]
+000f6: mov     rsi, [rsp+18h+arg_8]
+000fb: add     rsp, 10h
+000ff: pop     rdi
+00100: retn
+00101: align 4
+00104: push    rbp
+00106: push    rbx
+00107: push    rsi

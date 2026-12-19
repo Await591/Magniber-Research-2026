@@ -1,0 +1,30 @@
+# ===== 敏感/本地输入：绝不提交 =====
+data/samples/
+data/pdfs/
+data/malware/
+data/ntt-keys/
+data/work/
+
+# 受害者密文、官方 PDF、泄露私钥、样本归档与可执行文件
+*.cigoues
+*.pdf
+*.der
+*.zip
+*.bin
+*.dll
+*.exe
+*.msi
+
+# IDA 数据库
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+
+# Python 缓存与本地产物
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/

@@ -1,0 +1,15 @@
+NtBuildNumber       : 0x4a65
+NativeProcessorArch : 0x9
+NtMajorVersion/Minor: (10, 0)
+PF_RDRAND_INSTRUCTION_AVAILABLE (+0x290): 1
+sample copy [0x320..]        +0x320: 86 1e 58 00 00 00 00 00 00 00 00 00 00 00 00 00 cf 3b 68 97 00 00 00 00  LowPart=0x00581E86 (5774982) High1=0x0
+InterruptTime                +0x008: c6 85 b6 17 d2 00 00 00 d2 00 00 00  LowPart=0x17B685C6 (397837766) High1=0xD2
+SystemTime                   +0x014: 3f 5b 5f 4a ca 8f dd 01 ca 8f dd 01  LowPart=0x4A5F5B3F (1247763263) High1=0x1DD8FCA
+TickCountLowDeprecated  +0x000: 00 00 00 00
+TickCountMultiplier     +0x004: 00 00 a0 0f
+
+[0x320] LowPart over 0.324 s: first=5774982 last=5775002 delta=20
+step sizes seen (tick units, 15.625 ms each): {1: 20}
+avg counts per second = 61.7
+InterruptTime low32 delta over 0.2 s = 2006091  (expected ~2,000,000 if 100ns units)
+SystemTime    low32 delta over 0.2 s = 2000996  (expected ~2,000,000 if 100ns units)

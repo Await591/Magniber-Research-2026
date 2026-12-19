@@ -1,0 +1,635 @@
+180001000: retn
+180001001: sti
+180001002: pop     rax
+180001003: sub     ecx, [rax]
+180001005: scasb
+180001006: sbb     al, 0C2h
+180001008: mov     cl, 99h
+18000100a: sbb     byte ptr [rax+15F41FB3h], 75h ; 'u'
+180001011: adc     [rdi-3], bh
+180001015: jnz     short near ptr qword_180001050+15h
+180001017: retn
+180001018: psubw   mm2, mm5
+18000101b: cmp     [rbx], eax
+18000101d: cmp     eax, 4D8A5EE5h
+180001022: jnz     short near ptr 180000FF1h
+180001024: pop     rdi
+180001026: cli
+180001027: mov     ch, 0B4h
+180001029: jno     short near ptr word_180001092+3
+18000102b: cmp     rax, 0FFFFFFFFF24F464Fh
+180001031: mov     ecx, ebx
+180001033: sub     byte ptr [rdi], 0A0h
+180001037: fdivr   qword ptr [rax-61793FA8h]
+18000103d: cmp     ebp, [rbx]
+18000103f: add     edx, [rdx-47F5E023h]
+180001045: mov     bl, 0D4h
+180001047: add     edx, 0FFFFFF82h
+18000104a: sbb     al, 0AFh
+18000104c: jz      short near ptr 180000FF0h
+18000108c: fist    dword ptr [rcx+30FC6CDEh]
+180001098: pop     rbp
+180001099: lea     esi, [rsi]
+18000109b: mov     ah, 4Bh ; 'K'
+18000109d: stosq
+18000109f: add     edi, [rax+399B1A0Bh]
+1800010a5: imul    dword ptr [r14-5EAD438Dh]
+1800010ac: adc     al, 62h ; 'b'
+1800010ae: and     [rbx-2Ah], bh
+1800010b1: pop     rdi
+1800010b3: cmp     [rdi-56h], dh
+1800010b6: nop
+1800010b7: mov     rbp, 9B7B75559132BCF1h
+1800010c1: fnstenv byte ptr [rdx+322E1E3Dh]
+1800010c7: adc     cs:15C09D649h, dl
+1800010cd: std
+1800010ce: and     cl, [rdi]
+1800010d1: insb
+1800010d2: adc     cl, dl
+1800010d4: cld
+1800010d5: rep adc cl, [rbp-73A6B196h]
+1800010dc: jmp     near ptr 1B654B1D6h
+1800010e1: pop     rdi
+1800010e3: sti
+1800010e4: test    [rdi], ecx
+1800010e6: and     [rax-712D5D52h], dl
+1800010ec: sti
+1800010ed: xchg    eax, edi
+1800010ee: mov     al, 38h ; '8'
+1800010f0: push    rax
+1800010f1: jrcxz   near ptr loc_1800010C1+1
+1800010f4: cmp     byte ptr [rdi-13h], 0E6h
+1800010f8: loop    loc_1800010AC
+1800010fa: jmp     near ptr 1F227185Ah
+1800010ff: xor     al, 60h
+180001101: cmp     al, 0BCh
+180001108: jmp     loc_1800011DD
+18000110d: pop     rsi
+18000110e: jmp     short loc_18000116C
+180001110: sbb     al, [rdx+rdx*8]
+180001113: mov     al, 0A7h
+180001116: xlat
+180001117: pop     rsi
+180001118: loopne  loc_18000115F
+18000111b: pop     r14
+18000111d: jmp     loc_1800011B5
+180001122: cmp     eax, edi
+180001125: or      eax, 92B9AEDBh
+18000112a: ja      short near ptr loc_1800010FA+3
+18000112c: xchg    eax, edx
+18000112d: jg      short near ptr loc_18000114F+3
+180001130: xchg    eax, edi
+180001131: mov     rsp, r15
+180001134: jmp     loc_1800011CB
+180001139: push    rbp
+18000113a: stosd
+18000113b: std
+18000113c: insb
+18000113e: sbb     [rsi+rdx*4], esp
+180001142: popfq
+180001144: pop     rdi
+180001145: jmp     short loc_18000110D
+180001148: pop     rbx
+180001149: mov     dl, 63h ; 'c'
+18000114b: sub     rbx, rax
+18000114e: pop     rbx
+18000114f: mov     eax, ds:0AD147E3A70F79FC0h
+180001158: pop     rbp
+180001159: jmp     nullsub_1
+18000115e: lock
+18000115f: div     dword ptr [rsi]
+180001161: iret
+180001162: mov     ebx, [rax]
+180001164: mov     ebx, cs
+180001166: int     3; Trap to Debugger
+180001168: xchg    eax, edi
+18000116a: lodsd
+18000116c: pop     rbx
+18000116d: jmp     short loc_180001158
+18000116f: std
+180001170: vmovhps xmm6, xmm3, qword ptr [rsi+43CF547Ch]
+180001178: xchg    edx, [rbx+rbx*2]
+18000117c: pop     r12
+18000117e: jmp     short loc_180001144
+180001180: int     0DAh; used by BASIC while in interpreter
+180001182: cmpsb
+180001183: mov     dh, 0AFh
+180001185: mov     eax, ds:3BE16D973AB99A85h
+18000118e: xchg    eax, ebp
+180001193: call    rax
+180001195: jmp     short loc_1800011A1
+180001197: test    al, 0Fh
+180001199: adc     al, 0F1h
+18000119d: push    rdx
+18000119f: and     dl, dl
+1800011a1: add     rsp, 10h
+1800011a5: jmp     short sub_180001131
+1800011a7: imul    esp, edi, 59h ; 'Y'
+1800011aa: insd
+1800011ab: jnz     short sub_180001131
+1800011ad: in      al, dx
+1800011ae: xor     [rcx], cl
+1800011b0: stosd
+1800011b1: in      eax, 2Bh
+1800011b3: xchg    eax, edi
+1800011b5: pop     r13
+1800011b7: jmp     short loc_18000117C
+1800011b9: js      short near ptr loc_1800011E3+2
+1800011bb: and     al, 0F0h
+1800011be: or      rax, 0FFFFFFFFAA8F01E4h
+1800011c4: and     ecx, esp
+1800011c6: and     al, 0D5h
+1800011c8: wait
+1800011c9: int     0C3h; used by BASIC while in interpreter
+1800011cb: pop     r15
+1800011cd: jmp     loc_18000111B
+1800011d2: rol     dh, 0BFh
+1800011d5: mov     bh, 6
+1800011d7: push    rdx
+1800011da: cli
+1800011dd: mov     rax, [rbp-8]
+1800011e1: jmp     short loc_180001193
+1800011e3: xor     [rdi+rdi*4-1Eh], ah
+1800011e7: test    [rax-0B8FC937h], r9b
+1800011ee: sub     ebp, edi
+1800011f0: pop     rdi
+1800011f1: fcomip  st, st(6)
+1800011f6: lodsb
+1800011f7: retn
+1800011f8: movsxd  edx, dword ptr [rdx-21h]
+1800011fb: cmp     r9b, r9b
+1800011fe: and     [rcx+rbx*2-73h], cl
+180001202: test    [rdx-27h], eax
+180001206: out     29h, eax
+180001208: push    rbp
+180001209: pop     rax
+18000120a: jnz     short near ptr loc_1800011E7+5
+18000120c: xchg    r12b, [rbx]
+180001210: outsd
+180001211: lock cmpsd
+180001214: rep mov ecx, 39955EFAh
+18000121a: and     [rcx-76148EBBh], ecx
+180001220: add     eax, 46E3CCD8h
+180001226: jg      short near ptr loc_180001231+3
+180001228: test    al, 0AFh
+18000122a: jge     short near ptr loc_180001284+3
+18000122c: cmp     eax, ebx
+18000122e: ficom   dword ptr [rdx+59h]
+180001231: cmp     eax, 0B809675Ch
+180001236: mov     eax, 2A67C0F0h
+18000123b: enter   0FFFFFFFFFFFFDE77h, 8Dh
+18000123f: push    rbx
+180001241: jno     short near ptr loc_1800011F8+1
+180001243: out     dx, al
+180001244: sub     [rbp-54B87EC4h], dh
+18000124a: push    rsp
+18000124b: loope   near ptr loc_180001231+1
+18000124e: mov     bh, 67h ; 'g'
+180001250: mov     word ptr [rsi-3ED8FC17h], ds
+180001256: shr     edi, 0D2h
+180001259: pop     rax
+18000125b: cmp     eax, 40531A29h
+180001261: cmp     al, 55h ; 'U'
+180001263: scasd
+180001264: jg      short near ptr unk_180001240
+180001266: nop
+180001267: xchg    eax, edx
+180001268: adc     al, 7
+18000126a: or      al, 7Eh
+18000126c: mov     bl, 3Eh ; '>'
+18000126e: mov     edx, [rsi+755220E5h]
+180001274: retf    0E92Ah
+180001277: xchg    esp, [rdi]
+180001279: adc     ebp, edx
+18000127b: retf    73A4h
+18000127e: cmc
+18000127f: jnb     short near ptr loc_18000123B+2
+180001281: or      ecx, ecx
+180001284: test    eax, 21325DADh
+180001289: mov     dh, 28h ; '('
+18000128b: cmc
+18000128c: std
+18000128d: and     dh, ah
+18000128f: adc     ebx, ecx
+180001291: retn    7D45h
+180001294: and     eax, 34537E05h
+180001299: mov     ecx, 8EC4DFCBh
+18000129e: mov     al, ds:88E323F10A15B382h
+1800012a7: mov     [rsi], edx
+1800012a9: rep sbb ebx, esi
+1800012ac: add     al, 9Ch
+1800012b0: jl      short loc_1800012FF
+1800012b2: sbb     [rcx-524BA19Fh], edi
+1800012b8: fist    dword ptr [rbp+40h]
+1800012bb: loopne  loc_18000124A
+1800012bd: or      al, 53h
+1800012bf: mov     bh, 38h ; '8'
+1800012c1: std
+1800012c2: mov     edx, 5165F3F4h
+1800012c7: xchg    eax, ecx
+1800012c8: pop     rcx
+1800012c9: cmc
+1800012ca: insb
+1800012cc: jmp     sub_18000137E
+1800012d1: mov     ch, [rsi+86A8Ch]
+1800012d7: jmp     short loc_180001315
+1800012d9: jns     short near ptr loc_1800012D1+4
+1800012db: icebp
+1800012dc: jns     short near ptr loc_1800012B8+1
+1800012de: jl      short near ptr loc_1800012E7+1
+1800012e0: sub     [rcx-28h], ebx
+1800012e3: xchg    eax, ecx
+1800012e4: fisttp  word ptr [rax]
+1800012e6: push    rsi
+1800012e7: jmp     loc_1800013A6
+1800012ec: hlt
+1800012ed: fimul   word ptr [rbp+7104EC0Eh]
+1800012f3: jg      short near ptr loc_180001360+2
+1800012f5: fldl2t
+1800012f7: mov     edi, 25ADF86Ch
+1800012fc: xor     ch, 0C2h
+1800012ff: jmp     short loc_18000133E
+180001301: shrd    dword ptr [rax], esi, cl
+180001304: wait
+180001306: mov     r10b, 0Bh
+180001309: imul    eax, ebx, 14h
+18000130d: adc     al, 0DCh
+18000130f: test    eax, 4EC8ADE9h
+180001315: xor     ch, al
+180001317: jmp     short loc_1800012FC
+180001320: retn
+180001321: loopne  near ptr loc_180001384+3
+180001323: stosb
+180001326: inc     rdx
+180001329: jmp     loc_1800013B7
+18000132e: pop     rax
+18000132f: pop     rcx
+180001338: jbe     short loc_1800012EC
+18000133c: outsd
+18000133e: mov     [rdi], ch
+180001340: jmp     short loc_180001355
+180001342: push    r15
+180001344: xchg    rax, rsi
+180001346: jl      short sub_1800012E6
+180001348: xchg    eax, ebp
+18000134a: xor     edi, [rdx-1Eh]
+18000134d: in      al, 9Ch
+18000134f: retn
+180001350: and     al, 1Fh
+180001352: jnb     short near ptr loc_180001326+1
+180001355: mov     al, ch
+180001357: jmp     loc_1800013FF
+18000135c: jmp     short loc_1800012DE
+18000135e: jrcxz   near ptr loc_18000138A+5
+180001360: shl     byte ptr [rbx], 0D3h
+180001363: mov     ah, 29h ; ')'
+180001365: xchg    eax, edx
+180001366: test    r12b, bl
+180001369: xor     rdx, rdx
+18000136c: jmp     short loc_180001394
+180001370: adc     eax, 0B5FD1C5Ah
+180001375: fdiv    dword ptr [rsi-6E1C5641h]
+18000137e: pop     rsi
+18000137f: jmp     sub_1800012E6
+180001384: rol     dword ptr [rax+0BEADCDAh], cl
+18000138a: sub     ah, [rbx+1EC93C97h]
+180001390: mov     cl, 0Eh
+180001392: push    rsp
+180001394: xor     al, al
+180001396: jmp     loc_1800012D1
+18000139b: jns     short near ptr loc_180001384+4
+18000139d: test    [rsi+20h], ah
+1800013a0: sub     al, 49h ; 'I'
+1800013a2: iret
+1800013a3: xchg    eax, edi
+1800013a4: popfq
+1800013a5: stc
+1800013a6: push    rdx
+1800013a7: jmp     short loc_180001369
+1800013a9: jp      short near ptr loc_18000139D+2
+1800013ab: xchg    ecx, [rax-0Ch]
+1800013ae: ja      short near ptr loc_1800013EF+1
+1800013b0: xchg    eax, ebp
+1800013b2: outsb
+1800013b3: mov     r14b, 8Fh
+1800013b7: cmp     rdx, 0B234h
+1800013be: jmp     short loc_1800013E7
+1800013c0: xor     eax, 7ADA5701h
+1800013c5: and     [rcx+rbp-771EB8CBh], al
+1800013cc: cmp     al, 6Eh ; 'n'
+1800013ce: inc     rdi
+1800013d1: jmp     loc_180001326
+1800013d6: fld     dword ptr [rdx]
+1800013d8: jle     short loc_18000142E
+1800013da: int     0A8h; used by BASIC while in interpreter
+1800013dc: xacquire xchg    rax, r10
+1800013e0: test    dl, bh
+1800013e2: popfq
+1800013e3: sbb     al, 69h ; 'i'
+1800013e5: cmp     bh, ah
+1800013e7: jb      loc_1800012D1
+1800013ed: jmp     short loc_1800013F9
+1800013ef: mov     bl, 0Dh
+1800013f1: adc     esp, edx
+1800013f3: adc     eax, 15CD951Bh
+1800013f9: pop     rdx
+1800013fa: jmp     loc_180001108
+1800013ff: inc     rsi
+180001402: jmp     short loc_1800013CE
+180001404: test    eax, 0FEBA14B4h
+180001409: fild    word ptr [rsi+6D1CBCA3h]
+18000140f: idiv    byte ptr [rcx]
+180001411: mov     eax, 976B93CAh
+180001416: jge     short near ptr loc_1800013FF+2
+180001419: mov     edx, [rsi+13h]
+18000141c: sti
+18000141d: outsb
+18000141e: push    rax
+18000141f: movsb
+180001420: fbstp   tbyte ptr [rdi-1CFE2645h]
+180001427: or      [rax+rbp+4E9C6842h], edx
+18000142e: imul    edx, [rdx+rcx*2-68B3D8Eh], 0EF74ADF4h
+180001439: or      cl, [rbx-2AE8B83Ch]
+180001442: and     dword ptr [rdi+6Dh], 0FFFFFF8Ch
+180001446: sub     eax, 26869B0h
+18000144b: mov     bl, 3Dh ; '='
+18000144d: iret
+18000144e: cmp     ch, ch
+180001451: sub     edi, ebx
+180001453: jmp     near ptr 15B1E57C6h
+180001458: or      dh, [rbx+rax*2]
+18000145c: xchg    eax, edi
+18000145d: ror     dword ptr [rdi], 1
+18000145f: sal     byte ptr [rbp-5Ch], 1
+180001462: cld
+180001463: in      eax, dx
+180001464: hlt
+180001465: push    rcx
+180001467: cmpsb
+180001468: stosd
+180001469: retn
+18000146a: jg      short loc_1800014DC
+18000146c: test    bl, 4Bh
+18000146f: cdq
+180001471: test    al, 26h
+180001473: add     edx, edi
+180001476: jge     short loc_1800014B5
+180001479: xchg    esp, [rsi+1Eh]
+18000147c: nop
+18000147d: sti
+18000147e: xchg    eax, ebp
+180001480: jmp     short loc_180001498
+180001484: fisttp  word ptr [rdx-6D7952DBh]
+18000148a: mov     ah, 95h
+18000148c: pop     rsp
+18000148e: jbe     short near ptr loc_180001479+1
+180001491: mov     ah, 32h ; '2'
+180001493: jrcxz   near ptr loc_1800014AD+1
+180001495: pushfq
+180001496: xchg    bh, [rcx]
+180001498: cmp     ecx, [rsp+rcx*4]
+18000149b: and     [rbx], ebp
+18000149d: mov     ebx, 1B26EEB9h
+1800014a2: out     dx, al
+1800014a4: vmovdqa xmm5, xmm2
+1800014a8: mov     ecx, edi
+1800014aa: adc     ecx, [rsi-6Ah]
+1800014ad: sub     esi, [rbp+66h]
+1800014b0: retn
+1800014b2: stosq
+1800014b4: push    rcx
+1800014b5: lodsb
+1800014b6: mov     spl, 4
+1800014b9: mov     dl, 0A0h
+1800014bb: mov     bl, 34h ; '4'
+1800014bd: jle     short near ptr unk_180001524
+1800014c0: or      cl, ch
+1800014c2: and     [rbx], al
+1800014c4: out     3Ch, al
+1800014c6: or      r9, [r11-4Dh]
+1800014ca: push    rsi
+1800014cb: sub     ch, [rdi-4]
+1800014ce: hnt jnp short loc_180001451
+1800014d1: outsw
+1800014d3: mov     eax, 14DD67D7h
+1800014d9: retf    8866h
+1800014dc: adc     ecx, cs:19D9AC358h
+1800014e2: add     eax, 0EE8B6E1Fh
+1800014e8: test    [rdx], al
+1800014ea: mov     ecx, 95DE0E59h
+1800014ef: pop     rdi
+1800014f0: retn    901Ch
+1800014f3: std
+1800014f4: xor     [rdx+26h], ah
+1800014f7: xchg    eax, edi
+1800014f8: adc     eax, 40E4D504h
+1800014fd: fcmovb  st, st(1)
+1800014ff: stosb
+180001500: xor     ecx, ebp
+180001503: int     3; Trap to Debugger
+180001504: outsb
+180001507: push    rbp
+180001508: jmp     loc_1800016CF
+18000150d: xor     r14, 0D9A0h
+180001514: jmp     loc_1800016AC
+180001519: xor     ch, ah
+18000151b: push    72h ; 'r'
+18000151d: sahf
+18000151e: loope   loc_18000156C
+180001520: popfq
+180001521: loop    near ptr loc_1800014BB+1
+180001523: nop
+180001525: imul    byte ptr [rdx+2D5364F0h]
+18000152b: push    r13
+18000152d: jmp     short loc_180001557
+18000152f: sub     [rdx-24F75EC0h], cl
+180001535: mov     cl, 0EEh
+180001537: sub     ebp, ecx
+180001539: sal     esp, cl
+18000153e: xor     r14, 0EFA8h
+180001545: jmp     loc_180001625
+180001550: lahf
+180001551: mov     esi, 0F1824707h
+180001557: push    r14
+180001559: jmp     loc_180001730
+18000155e: wait
+18000155f: and     [rsi-788727F0h], eax
+180001565: sar     dword ptr [rbx], 1
+180001567: in      al, dx
+180001569: scasb
+18000156a: ja      short near ptr loc_18000153E+4
+18000156c: scasb
+180001570: mov     rdi, 122C4Dh
+180001577: jmp     loc_180001743
+18000157c: cmp     dh, 23h ; '#'
+18000157f: imul    edx, eax, -1Ah
+180001584: xchg    eax, esi
+180001585: lodsb
+180001586: mov     dh, 5Fh ; '_'
+180001588: mov     rcx, 0FFFFFFFFFFFFFFFFh
+180001592: jmp     short loc_1800015A4
+180001594: fdivr   st, st(4)
+180001596: cld
+180001597: movsxd  esp, dword ptr [rbx-7Eh]
+18000159a: imul    dword ptr [rdx+1Eh]
+18000159d: outsd
+1800015a0: jg      short near ptr loc_1800015F2+1
+1800015a2: cdq
+1800015a4: call    sub_180124887
+1800015a9: jmp     loc_18000163F
+1800015b0: fistp   word ptr [rax-3FB297BAh]
+1800015b6: fsincos
+1800015b8: scasb
+1800015b9: jo      short loc_1800015DC
+1800015bd: mov     rbp, rsp
+1800015c0: jmp     loc_180001758
+1800015c5: xor     [r10+rbx*4], ebx
+1800015c9: jmp     near ptr 1DA51CA20h
+1800015ce: mov     dl, [rax-57h]
+1800015d2: mov     r15, rsp
+1800015d5: jmp     loc_1800016E4
+1800015da: stosd
+1800015db: push    rsi
+1800015dc: jl      short loc_180001610
+1800015de: and     eax, 82611939h
+1800015e3: clc
+1800015e6: mov     r14, 0EFE8h
+1800015ed: jmp     loc_18000153E
+1800015f2: mov     [rdx], ah
+1800015f4: jp      short near ptr loc_18000157C+2
+1800015f6: imul    ebp, ebx, -26h
+1800015f9: pop     rsi
+1800015fa: fisubr  word ptr [rdx+157D14E7h]
+180001600: sti
+180001602: xor     rbx, rbx
+180001605: jmp     loc_180001570
+18000160a: push    rdx
+18000160b: imul    ebx, esi, 8
+18000160e: xchg    eax, edi
+18000160f: pop     rsp
+180001610: fstp1   st(3)
+180001612: sahf
+180001614: xor     r8, r8
+180001617: jmp     short loc_180001694
+180001619: icebp
+18000161a: loope   near ptr loc_1800015DE+1
+18000161c: lodsd
+18000161e: push    rsi
+180001620: cli
+180001621: test    [rdx-57h], edi
+180001625: push    r14
+180001627: jmp     loc_180001712
+18000162c: pushfq
+18000162e: pop     rcx
+18000162f: mov     dh, 0E5h
+180001632: fbld    tbyte ptr [rdi+rdx*8]
+180001635: sbb     edi, esp
+180001638: imul    edi, [rdi-41h], 0ACA129Ch
+18000163f: add     rsp, 10h
+180001643: jmp     short loc_180001655
+180001645: scasd
+180001646: cwde
+180001647: xor     al, 0C4h
+180001649: mov     eax, ds:88592FC28BDA868Fh
+180001655: mov     rdi, [rbp-8]
+180001659: jmp     loc_18000178A
+18000165e: cmp     esp, [rax-17h]
+180001661: xchg    eax, esp
+180001662: jo      short near ptr loc_18000167D+1
+180001664: outsb
+180001665: push    rbp
+180001667: xchg    edi, [rdx]
+180001669: push    r12
+18000166b: jmp     loc_18000152B
+180001670: jno     short near ptr loc_1800016BD+2
+180001672: insd
+180001673: sbb     ah, dl
+180001676: rol     byte ptr [rax+0Ah], cl
+180001679: push    rsp
+18000167a: push    rbx
+18000167d: lea     r9, [rbp-10h]
+180001681: jmp     short loc_180001614
+180001683: movsd
+180001684: mov     dh, 0FDh
+180001686: xchg    eax, esp
+180001688: not     edx
+18000168e: jl      short loc_180001703
+180001690: mov     spl, 0F2h
+180001693: stosb
+180001694: lea     rdx, [rbp-8]
+180001698: jmp     loc_180001588
+18000169d: stosb
+18000169e: mov     dword ptr [rsi+rdi*4], 0DF405727h
+1800016a5: icebp
+1800016a6: mov     edi, 1A863619h
+1800016ac: push    r14
+1800016ae: jmp     short loc_18000167D
+1800016b0: xor     esp, ebp
+1800016b2: mov     bh, 65h ; 'e'
+1800016b4: loope   near ptr unk_1800016F6
+1800016b6: push    67CB4251h
+1800016bd: imul    eax, [rcx+rbx*4], 47h ; 'G'
+1800016c1: push    rdi
+1800016c2: jmp     short loc_180001669
+1800016c4: out     dx, eax
+1800016c5: out     dx, eax
+1800016c6: xor     ebp, ebp
+1800016c8: mov     dh, 0CAh
+1800016ca: xchg    eax, ebp
+1800016cc: jrcxz   loc_180001684
+1800016ce: insb
+1800016cf: push    rbx
+1800016d0: jmp     short loc_1800016FC
+1800016d2: or      [rax-10242C60h], ecx
+1800016e0: pop     rbp
+1800016e1: mov     al, [rcx]
+1800016e4: and     rsp, 0FFFFFFFFFFFFFFF0h
+1800016e8: jmp     loc_1800015BD
+1800016ed: out     dx, eax
+1800016ee: mov     bh, 64h ; 'd'
+1800016f0: rep sub esp, esi
+1800016f4: sahf
+1800016f5: pop     rbp
+1800016f7: or      eax, 6BAF05B9h
+1800016fc: push    rsi
+1800016fd: jmp     short loc_1800016C1
+1800016ff: cmp     ebp, ecx
+180001701: loope   near ptr loc_180001719+1
+180001703: add     al, 0D4h
+180001705: repne ficomp dword ptr [rcx+10h]
+18000170b: cmp     ecx, [rdi+101A6668h]
+180001712: mov     r14, 0C9A0h
+180001719: jmp     loc_18000150D
+18000171e: scasd
+18000171f: lodsd
+180001720: or      al, 9
+180001722: in      eax, 0Ch; DMA controller, 8237A-5.
+180001726: imul    esi, [rcx], 5471667Eh
+180001730: push    r15
+180001732: jmp     loc_1800015D2
+180001737: xchg    eax, esp
+180001738: loop    near ptr unk_180001725
+18000173a: push    rsp
+18000173b: add     r8, [rdi-2Fh]
+180001740: fdiv    qword ptr [rdi+37h]
+180001743: mov     [rbp-10h], rdi
+180001747: jmp     short loc_180001774
+180001749: test    eax, 600C9DC9h
+18000174e: xlat
+18000174f: icebp
+180001758: sub     rsp, 10h
+18000175c: jmp     loc_180001602
+180001761: test    [rdi+69h], bl
+180001764: mov     eax, ds:382E3B9AF039A66Ah
+18000176d: sub     al, 52h ; 'R'
+18000176f: and     [rbp-4Bh], ebp
+180001772: movsb
+180001774: mov     [rbp-8], rbx
+180001778: jmp     loc_1800015E6
+18000177d: cdq
+180001780: fld     st(5)
+180001782: jp      short near ptr qword_180001790+0Ah
+180001784: cwde
+180001786: loope   near ptr qword_180001790+15h
+180001788: and     [rbx], dl
+18000178a: call    sub_1800012CC

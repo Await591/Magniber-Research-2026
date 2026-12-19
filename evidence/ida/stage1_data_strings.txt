@@ -1,0 +1,41 @@
++0000 (0x03ab2)  \??\
++000a (0x03abc)  C:\
++0012 (0x03ac4)  0123456789abcdef
++0034 (0x03ae6)  A:0123456789abcdef
++0043 (0x03af5)  f0123456789
++005b (0x03b0d)  gdecwhw
++006b (0x03b1d)  A:gdecwhw
++0071 (0x03b23)  w\BaseNamedObjects\b5x8202hy1
++00ad (0x03b5f)  Microsoft Enhanced RSA and AES Cryptographic Provider
++0121 (0x03bd3)  A:RSA1
++014b (0x03bfd)  A:](=
++0150 (0x03c02)  A:iN{
++01ad (0x03c5f)  A:.N4 
++01b5 (0x03c67)  A: )B
++01bb (0x03c6d)  A:*pG
++01cb (0x03c7d)  A:1\9
++01d3 (0x03c85)  A:bC_
++01e9 (0x03c9b)  A:U6A
++0204 (0x03cb6)  A:ISh
++0210 (0x03cc2)  A:]pq
++0218 (0x03cca)  A:R`Z:7
++022d (0x03cdf)  documents and settings
++025b (0x03d0d)  appdata
++026b (0x03d1d)  local settings
++0289 (0x03d3b)  sample music
++02a3 (0x03d55)  sample pictures
++02c3 (0x03d75)  sample videos
++02df (0x03d91)  tor browser
++02f7 (0x03da9)  recycle
++0307 (0x03db9)  windows
++0317 (0x03dc9)  boot
++0321 (0x03dd3)  intel
++032d (0x03ddf)  msocache
++033f (0x03df1)  perflogs
++0351 (0x03e03)  program files
++036d (0x03e1f)  programdata
++0385 (0x03e37)  recovery
++0397 (0x03e49)  system volume information
++03cb (0x03e7d)  winnt
++03db (0x03e8d)  ..
++03e5 (0x03e97)  README.html

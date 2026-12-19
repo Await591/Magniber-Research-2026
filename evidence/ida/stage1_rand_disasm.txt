@@ -1,0 +1,61 @@
+015b0: mov     [rsp+arg_8], rbx
+015b5: mov     [rsp+arg_10], rbp
+015ba: mov     [rsp+arg_18], rsi
+015bf: push    rdi
+015c0: push    r14
+015c2: push    r15
+015c4: sub     rsp, 40h
+015c8: mov     esi, ecx
+015ca: mov     ecx, 70C084FFh
+015cf: mov     edi, edx
+015d1: xor     ebx, ebx
+015d3: call    sub_10000008
+015d8: xor     bpl, bpl
+015db: mov     r14, rax
+015de: test    edi, edi
+015e0: jz      short loc_10001656
+015e2: mov     r15d, 7FFE0320h
+015e8: mov     rax, [r15]
+015eb: mov     [rsp+58h+var_38], rax
+015f0: mov     rax, [r15+8]
+015f4: mov     [rsp+58h+var_30], rax
+015f9: mov     rax, [r15+10h]
+015fd: mov     [rsp+58h+var_28], rax
+01602: mov     eax, dword ptr [rsp+58h+var_38]
+01606: mov     [rsp+58h+arg_0], eax
+0160a: test    eax, eax
+0160c: jnz     short loc_1000161E
+0160e: mov     ecx, 6BCED369h
+01613: call    sub_10000008
+01618: call    rax
+0161a: mov     [rsp+58h+arg_0], eax
+0161e: lea     rcx, [rsp+58h+arg_0]
+01623: call    r14
+01626: lea     rcx, [rsp+58h+arg_0]
+0162b: mov     [rsp+58h+arg_0], eax
+0162f: call    r14
+01632: inc     bpl
+01635: mov     ecx, eax
+01637: mov     eax, 80808081h
+0163c: mul     ecx
+0163e: shr     edx, 7
+01641: imul    edx, 0FFh
+01647: sub     ecx, edx
+01649: movzx   ecx, cl
+0164c: add     ebx, ecx
+0164e: movzx   ecx, bpl
+01652: cmp     ecx, edi
+01654: jb      short loc_100015E8
+01656: mov     rbp, [rsp+58h+arg_10]
+0165b: mov     eax, ebx
+0165d: mov     rbx, [rsp+58h+arg_8]
+01662: xor     edx, edx
+01664: div     esi
+01666: mov     rsi, [rsp+58h+arg_18]
+0166b: mov     al, dl
+0166d: add     rsp, 40h
+01671: pop     r15
+01673: pop     r14
+01675: pop     rdi
+01676: retn
+01677: int     3; Trap to Debugger

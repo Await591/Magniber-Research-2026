@@ -1,0 +1,50 @@
+01f17: mov     rbx, [rbp+150h+var_160]
+01f1b: mov     rcx, [rbp+150h+var_1A8]
+01f1f: xor     eax, eax
+01f21: mov     rdi, rbx
+01f24: rep stosb
+01f26: xor     edi, edi
+01f28: test    rbx, rbx
+01f2b: jz      loc_10002396
+01f31: mov     esi, edi
+01f33: xor     eax, eax
+01f35: mov     [rbp+150h+arg_18], edi
+01f3b: lea     rdi, [rbp+150h+var_198]
+01f3f: lea     ecx, [rax+10h]
+01f42: mov     edx, 7FFE026Ch
+01f47: rep stosb
+01f49: cmp     dword ptr [rdx], 0Ah
+01f4c: mov     cl, 6
+01f4e: jz      short loc_10001F52
+01f50: mov     cl, 3
+01f52: xor     edx, edx
+01f54: call    sub_10000E80
+01f59: mov     rcx, [rbp+150h+var_40]
+01f60: mov     r8d, 100000h
+01f66: mov     rdi, rax
+01f69: mov     eax, dword ptr [rbp+150h+var_40]
+01f6f: mov     edx, r8d
+01f72: sub     eax, esi
+01f74: sub     rcx, rsi
+01f77: cmp     rcx, r8
+01f7a: mov     rcx, [rsp+250h+var_1D8]
+01f7f: cmovb   edx, eax
+01f82: xor     eax, eax
+01f84: xor     r9d, r9d
+01f87: mov     [rsp+250h+var_210], rax
+01f8c: mov     [rsp+250h+var_218], rax
+01f91: mov     [rsp+250h+var_220], edx
+01f95: lea     rax, [rbp+150h+var_198]
+01f99: xor     r8d, r8d
+01f9c: xor     edx, edx
+01f9e: mov     [rsp+250h+var_228], rbx
+01fa3: mov     [rsp+250h+var_230], rax
+01fa8: call    rdi
+01faa: mov     ecx, dword ptr [rbp+150h+var_190]
+01fad: xor     edi, edi
+01faf: mov     [rbp+150h+arg_18], ecx
+01fb5: test    eax, eax
+01fb7: js      loc_10001E04
+01fbd: add     rsi, rcx
+01fc0: mov     [rbp+150h+var_168], ecx
+01fc3: test    ecx, ecx

@@ -1,0 +1,53 @@
+# License
+
+Copyright (c) 2026 magniber-cigoues-research contributors
+
+Except where otherwise noted, this repository uses the following terms:
+
+## 1. Scripts (MIT License)
+
+All original source code in `scripts/` is licensed under the MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## 2. Original documentation (CC BY 4.0)
+
+Original documentation written for this project (`README.md`, `docs/*.md`,
+`data/README.md` and original explanatory text in `evidence/`) is licensed under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+<https://creativecommons.org/licenses/by/4.0/legalcode>
+
+Suggested attribution: "magniber-cigoues-research contributors, Magniber
+`.cigoues` 静态分析与恢复可行性研究 (2026-12-19), CC BY 4.0."
+
+## 3. Exclusions and third-party material
+
+- Victim ciphertexts, official Kontakt/Best Service PDFs, malware samples,
+  MalwareBazaar archives, public leaked RSA private keys, IDA databases and
+  local `ntdll.dll` copies are **not** distributed under this license and are
+  not included in this repository.
+- Third-party trademarks, product names and referenced publications remain the
+  property of their respective owners and are used for identification,
+  commentary and research attribution only.
+- Disassembly and decompilation excerpts in `evidence/ida/` are included solely
+  for security research, interoperability analysis and reproducibility. They do
+  not grant any rights to the underlying third-party software beyond applicable
+  law, and are not relicensed by this project.
+- Numeric measurements, hashes and JSON data in `evidence/` may be used for
+  verification and research with attribution to this repository.

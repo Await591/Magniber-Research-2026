@@ -1,0 +1,45 @@
+--- call at 00a58 in func 00104
+00a3c: call    sub_10000E30
+00a41: xor     eax, eax
+00a43: lea     rdi, [rbp+460h+var_428]
+00a47: lea     ecx, [rax+34h]
+00a4a: mov     r14d, ebx
+00a4d: rep stosb
+00a4f: test    ebx, ebx
+00a51: jz      short loc_10000A8A
+00a53: mov     edx, r11d
+00a56: mov     ecx, ebx
+00a5d: movzx   eax, al
+00a60: mov     ecx, eax
+00a62: movzx   edx, word ptr [rbp+rax*2+460h+var_4A0]
+00a67: test    dx, dx
+--- call at 01b5e in func 019b0
+01b38: js      loc_10001E04
+01b3e: mov     r12, [rbp+150h+var_1A0]
+01b42: mov     rcx, [rbp+150h+var_1B0]
+01b46: xor     eax, eax
+01b48: mov     rdi, r12
+01b4b: lea     r14d, [rax+1]
+01b4f: rep stosb
+01b51: mov     rdi, r12
+01b54: mov     edx, 0Ah
+01b59: mov     ecx, 0FAh
+01b63: add     al, 3
+01b65: mov     [rdi], al
+01b67: add     rdi, r14
+01b6a: sub     rbx, r14
+--- call at 01bd1 in func 019b0
+01bad: test    eax, eax
+01baf: js      loc_10001E04
+01bb5: mov     r15, [rbp+150h+var_178]
+01bb9: mov     rcx, [rbp+150h+var_188]
+01bbd: xor     eax, eax
+01bbf: mov     rdi, r15
+01bc2: rep stosb
+01bc4: mov     rdi, r15
+01bc7: mov     edx, 0Ah
+01bcc: mov     ecx, 0FAh
+01bd6: add     al, 3
+01bd8: mov     [rdi], al
+01bda: add     rdi, r14
+01bdd: sub     rbx, r14
